@@ -5,13 +5,20 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:15:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:34:23 +0000</lastBuildDate>
     <item>
-      <title>Where to begin understanding the proof of the Riemann Hypothesis — answer reached score 16</title>
+      <title>A notational typo in Arithmetices principia, nova methodo exposita — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/518309</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518309</guid>
+      <pubDate>Mon, 30 Nov 2026 08:34:23 +0000</pubDate>
+      <description>Answer by Carlo Beenakker. Score when last checked: 10. Originally posted: 2026-11-29T18:47:49Z.</description>
+    </item>
+    <item>
+      <title>Where to begin understanding the proof of the Riemann Hypothesis — answer reached score 17</title>
       <link>https://mathoverflow.net/a/518203</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518203</guid>
       <pubDate>Fri, 27 Nov 2026 18:59:14 +0000</pubDate>
-      <description>Answer by Sam Hopkins. Score when last checked: 16. Originally posted: 2026-11-25T17:18:06Z.</description>
+      <description>Answer by Sam Hopkins. Score when last checked: 17. Originally posted: 2026-11-25T17:18:06Z.</description>
     </item>
     <item>
       <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 23</title>
@@ -189,18 +196,18 @@
       <description>Answer by Lucia. Score when last checked: 41. Originally posted: 2026-11-22T03:35:13Z.</description>
     </item>
     <item>
-      <title>Should AI-assisted landmark results be awarded and recognized in the traditional way? — answer reached score 12</title>
+      <title>Should AI-assisted landmark results be awarded and recognized in the traditional way? — answer reached score 11</title>
       <link>https://mathoverflow.net/a/518062</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518062</guid>
       <pubDate>Sun, 22 Nov 2026 03:15:19 +0000</pubDate>
-      <description>Answer by Bogdan Grechuk. Score when last checked: 12. Originally posted: 2026-11-21T21:50:18Z.</description>
+      <description>Answer by Bogdan Grechuk. Score when last checked: 11. Originally posted: 2026-11-21T21:50:18Z.</description>
     </item>
     <item>
-      <title>Should AI-assisted landmark results be awarded and recognized in the traditional way? — answer reached score 40</title>
+      <title>Should AI-assisted landmark results be awarded and recognized in the traditional way? — answer reached score 42</title>
       <link>https://mathoverflow.net/a/518052</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518052</guid>
       <pubDate>Sat, 21 Nov 2026 17:32:01 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 40. Originally posted: 2026-11-21T11:04:53Z.</description>
+      <description>Answer by David White. Score when last checked: 42. Originally posted: 2026-11-21T11:04:53Z.</description>
     </item>
     <item>
       <title>How to "humanly understand" enormous AI math output? — answer reached score 19</title>
@@ -224,11 +231,11 @@
       <description>Answer by Will Sawin. Score when last checked: 44. Originally posted: 2026-11-20T17:23:36Z.</description>
     </item>
     <item>
-      <title>How to "humanly understand" enormous AI math output? — answer reached score 50</title>
+      <title>How to "humanly understand" enormous AI math output? — answer reached score 51</title>
       <link>https://mathoverflow.net/a/518036</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518036</guid>
       <pubDate>Fri, 20 Nov 2026 20:19:24 +0000</pubDate>
-      <description>Answer by Timothy Chow. Score when last checked: 50. Originally posted: 2026-11-20T16:42:38Z.</description>
+      <description>Answer by Timothy Chow. Score when last checked: 51. Originally posted: 2026-11-20T16:42:38Z.</description>
     </item>
     <item>
       <title>Is this a counterexample to a theorem on total perfect codes? — answer reached score 12</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:516224</guid>
       <pubDate>Wed, 21 Oct 2026 15:14:36 +0000</pubDate>
       <description>Answer by D.-C. Cisinski. Score when last checked: 22. Originally posted: 2026-10-21T06:53:43Z.</description>
-    </item>
-    <item>
-      <title>Reliability of Anthropic's Lean verifications — answer reached score 32</title>
-      <link>https://mathoverflow.net/a/516219</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:516219</guid>
-      <pubDate>Wed, 21 Oct 2026 04:47:21 +0000</pubDate>
-      <description>Answer by Timothy Chow. Score when last checked: 32. Originally posted: 2026-10-20T22:56:34Z.</description>
     </item>
   </channel>
 </rss>
