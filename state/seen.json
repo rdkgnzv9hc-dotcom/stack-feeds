@@ -1163,7 +1163,7 @@
       "229165": "2026-11-25T12:55:27.999092Z",
       "229175": "2026-11-26T23:54:37.025445Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "history-high-score": {
     "entries": [
@@ -1313,7 +1313,7 @@
       "80460": "2026-11-23T21:25:08.981891Z",
       "80469": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1683,7 +1683,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "law-high-score": {
     "entries": [
@@ -2801,7 +2801,7 @@
       "117039": "2026-11-25T12:55:27.999092Z",
       "117043": "2026-11-25T12:55:27.999092Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "math-high-score": {
     "entries": [
@@ -3468,7 +3468,7 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3480,7 +3480,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "518308",
         "question_title": "A notational typo in Arithmetices principia, nova methodo exposita",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-11-25T17:18:06Z",
@@ -3500,7 +3500,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -3510,7 +3510,7 @@
         "owner": "Timothy Chow",
         "question_id": "518197",
         "question_title": "What are the implications of a proof that $VP \\neq VNP$?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-25T16:03:26Z",
@@ -3530,7 +3530,7 @@
         "owner": "Wojowu",
         "question_id": "518197",
         "question_title": "What are the implications of a proof that $VP \\neq VNP$?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-11-24T14:31:19Z",
@@ -3550,7 +3550,7 @@
         "owner": "David White",
         "question_id": "518156",
         "question_title": "Is there an established community errata list for mathematics textbooks?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-24T10:42:30Z",
@@ -3710,7 +3710,7 @@
         "owner": "Jim Belk",
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 40
+        "score": 41
       },
       {
         "answer_created": "2026-11-22T03:51:11Z",
@@ -3740,7 +3740,7 @@
         "owner": "Lucia",
         "question_id": "518068",
         "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 41
+        "score": 42
       },
       {
         "answer_created": "2026-11-21T21:50:18Z",
@@ -5147,7 +5147,7 @@
       "518225": "2026-11-26T23:54:37.025445Z",
       "518309": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5297,7 +5297,7 @@
       "143156": "2026-11-09T17:29:14.133890Z",
       "143198": "2026-11-13T22:37:49.098737Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5319,7 +5319,7 @@
         "owner": "controlgroup",
         "question_id": "879000",
         "question_title": "Why is it so hard to lift a wet bar of soap off a smooth tiled floor?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-11-16T17:22:30Z",
@@ -6436,7 +6436,7 @@
       "879004": "2026-11-30T08:34:23.017759Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6476,7 +6476,7 @@
       "94790": "2026-09-11T17:35:15.780317Z",
       "95040": "2026-10-08T09:32:23.155290Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6488,7 +6488,7 @@
         "owner": "Valorum",
         "question_id": "307629",
         "question_title": "Twilight Zone. Woman marries man returned from the dead",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-29T06:26:11Z",
@@ -6498,7 +6498,7 @@
         "owner": "user14111",
         "question_id": "307644",
         "question_title": "Silverberg(?) science fiction story about humans introducing technology to an alien civilisation, then bombing the planet when it develops too quickly",
-        "score": 17
+        "score": 19
       },
       {
         "answer_created": "2026-11-26T16:52:49Z",
@@ -7652,7 +7652,7 @@
       "307630": "2026-11-30T08:34:23.017759Z",
       "307648": "2026-11-29T17:51:24.530443Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "space-high-score": {
     "entries": [
@@ -8176,7 +8176,7 @@
       "70798": "2026-11-12T02:59:03.196685Z",
       "70800": "2026-11-14T03:15:22.211193Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8218,7 +8218,7 @@
         "owner": "Trioxidane",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 7
+        "score": 16
       },
       {
         "answer_created": "2026-11-28T09:45:39Z",
@@ -8228,7 +8228,7 @@
         "owner": "Vesper",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-11-27T03:19:39Z",
@@ -8258,7 +8258,7 @@
         "owner": "30Keydet",
         "question_id": "276136",
         "question_title": "A victorious nation has just signed a unfair peace treaty favouring the losers, I need a reason why the treaty has not been revoked every election",
-        "score": 9
+        "score": 10
       },
       {
         "answer_created": "2026-11-27T08:59:43Z",
@@ -9078,7 +9078,7 @@
         "owner": "Igor G",
         "question_id": "274840",
         "question_title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-10-26T12:56:58Z",
@@ -9526,6 +9526,6 @@
       "276154": "2026-11-29T08:47:18.074136Z",
       "276156": "2026-11-29T08:47:18.074136Z"
     },
-    "last_checked": "2026-11-30T08:34:23.017759Z"
+    "last_checked": "2026-11-30T22:35:32.566032Z"
   }
 }
