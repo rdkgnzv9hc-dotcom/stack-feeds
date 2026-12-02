@@ -2,6 +2,26 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-01T12:27:28Z",
+        "answer_id": "229217",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://academia.stackexchange.com/a/229217",
+        "owner": "user1729",
+        "question_id": "229204",
+        "question_title": "Citing my own work in a supposedly anonymous review",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-11-28T17:02:48Z",
+        "answer_id": "229193",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://academia.stackexchange.com/a/229193",
+        "owner": "Buffy",
+        "question_id": "229192",
+        "question_title": "How do professors view someone who had to retake a lot of classes but has good grades (because of retakes)?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-11-25T18:55:22Z",
         "answer_id": "229175",
         "first_seen": "2026-11-26T23:54:37.025445Z",
@@ -980,26 +1000,6 @@
         "question_id": "227525",
         "question_title": "Possible fake author, should a journal be concerned?",
         "score": 32
-      },
-      {
-        "answer_created": "2026-08-20T08:46:47Z",
-        "answer_id": "227524",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227524",
-        "owner": "Especially Lime",
-        "question_id": "227523",
-        "question_title": "Publishing collaborative results as a sole author",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-08-19T06:06:04Z",
-        "answer_id": "227515",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227515",
-        "owner": "Greg Martin",
-        "question_id": "227501",
-        "question_title": "Is custom an acceptable reason to remove an agreed upon author from a publication?",
-        "score": 13
       }
     ],
     "known": {
@@ -1161,9 +1161,11 @@
       "229162": "2026-11-25T22:32:16.327433Z",
       "229164": "2026-11-26T05:04:00.940133Z",
       "229165": "2026-11-25T12:55:27.999092Z",
-      "229175": "2026-11-26T23:54:37.025445Z"
+      "229175": "2026-11-26T23:54:37.025445Z",
+      "229193": "2026-12-02T10:53:21.310261Z",
+      "229217": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "history-high-score": {
     "entries": [
@@ -1175,7 +1177,7 @@
         "owner": "Martheen",
         "question_id": "80462",
         "question_title": "What is the original source for the Judge that sat in his own stocks?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-21T07:24:56Z",
@@ -1313,7 +1315,7 @@
       "80460": "2026-11-23T21:25:08.981891Z",
       "80469": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1325,7 +1327,7 @@
         "owner": "njuffa",
         "question_id": "19779",
         "question_title": "Is \"Harry Burkill\" the same person as Gerd Edzard Harry Reuter?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-06T00:24:28Z",
@@ -1683,10 +1685,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-11-29T20:30:27Z",
+        "answer_id": "117064",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://law.stackexchange.com/a/117064",
+        "owner": "Dale M",
+        "question_id": "117060",
+        "question_title": "Can American companies adopt the South African scholarship model?",
+        "score": 12
+      },
       {
         "answer_created": "2026-11-23T22:08:57Z",
         "answer_id": "117043",
@@ -1775,7 +1787,7 @@
         "owner": "JBentley",
         "question_id": "116992",
         "question_title": "Is a retroactive term limit law constitutional?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-11-13T01:03:43Z",
@@ -1805,7 +1817,7 @@
         "owner": "ohwilleke",
         "question_id": "116952",
         "question_title": "Can a corporation be granted legal personhood, become a naturalized citizen, and vote in a U.S. election?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-11-04T18:22:33Z",
@@ -1875,7 +1887,7 @@
         "owner": "user130211",
         "question_id": "116902",
         "question_title": "Will you be asked to go to the police station if you are declared missing and police stop you at a routine traffic stop?",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-10-30T15:50:09Z",
@@ -2676,16 +2688,6 @@
         "question_id": "115110",
         "question_title": "Niger just banned the A in LGBTQIA+. In practice, what does this mean and what exactly is banned?",
         "score": 22
-      },
-      {
-        "answer_created": "2026-07-17T12:19:52Z",
-        "answer_id": "115114",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115114",
-        "owner": "Jen",
-        "question_id": "115110",
-        "question_title": "Niger just banned the A in LGBTQIA+. In practice, what does this mean and what exactly is banned?",
-        "score": 17
       }
     ],
     "known": {
@@ -2799,9 +2801,10 @@
       "117018": "2026-11-17T22:24:06.476643Z",
       "117027": "2026-11-20T03:15:17.995541Z",
       "117039": "2026-11-25T12:55:27.999092Z",
-      "117043": "2026-11-25T12:55:27.999092Z"
+      "117043": "2026-11-25T12:55:27.999092Z",
+      "117064": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "math-high-score": {
     "entries": [
@@ -3468,10 +3471,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-01T15:44:29Z",
+        "answer_id": "518351",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://mathoverflow.net/a/518351",
+        "owner": "Joel David Hamkins",
+        "question_id": "518347",
+        "question_title": "Belief in some fragment of ZFC but not its entirety",
+        "score": 17
+      },
       {
         "answer_created": "2026-11-30T02:07:59Z",
         "answer_id": "518316",
@@ -3480,7 +3493,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "312656",
         "question_title": "Is there a set $S\\subseteq [0,1]$ with $|S|=2^{\\aleph_0}$ and distinct pairwise distances?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-09-12T13:50:25Z",
@@ -3490,7 +3503,7 @@
         "owner": "a3nm",
         "question_id": "513540",
         "question_title": "Should we trust AI-generated formal proofs in Lean 4?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-29T18:47:49Z",
@@ -3500,7 +3513,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "518308",
         "question_title": "A notational typo in Arithmetices principia, nova methodo exposita",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-25T17:18:06Z",
@@ -3520,7 +3533,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 25
+        "score": 28
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -3550,7 +3563,7 @@
         "owner": "Wojowu",
         "question_id": "518197",
         "question_title": "What are the implications of a proof that $VP \\neq VNP$?",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-11-24T14:31:19Z",
@@ -3580,7 +3593,7 @@
         "owner": "Alessandro Della Corte",
         "question_id": "518147",
         "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
-        "score": 30
+        "score": 29
       },
       {
         "answer_created": "2026-11-24T10:05:14Z",
@@ -3590,7 +3603,7 @@
         "owner": "Jonny Evans",
         "question_id": "518147",
         "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
-        "score": 34
+        "score": 35
       },
       {
         "answer_created": "2026-11-23T14:16:54Z",
@@ -3620,7 +3633,7 @@
         "owner": "Timothy Chow",
         "question_id": "518109",
         "question_title": "After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-09-11T10:10:06Z",
@@ -3660,7 +3673,7 @@
         "owner": "Chris Bailey",
         "question_id": "518109",
         "question_title": "After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-11-23T01:13:49Z",
@@ -3670,7 +3683,7 @@
         "owner": "Miroslav Ol\u0161\u00e1k",
         "question_id": "518109",
         "question_title": "After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
-        "score": 34
+        "score": 35
       },
       {
         "answer_created": "2026-11-22T21:34:26Z",
@@ -4461,16 +4474,6 @@
         "question_id": "516229",
         "question_title": "Do these two two-variable functions cover all sufficiently large positive integers?",
         "score": 15
-      },
-      {
-        "answer_created": "2026-10-22T01:16:30Z",
-        "answer_id": "516250",
-        "first_seen": "2026-10-22T22:24:12.632029Z",
-        "link": "https://mathoverflow.net/a/516250",
-        "owner": "Piotr Hajlasz",
-        "question_id": "516206",
-        "question_title": "Reliability of Anthropic's Lean verifications",
-        "score": 15
       }
     ],
     "known": {
@@ -5147,9 +5150,10 @@
       "518212": "2026-11-26T15:17:05.538831Z",
       "518225": "2026-11-26T23:54:37.025445Z",
       "518309": "2026-11-30T08:34:23.017759Z",
-      "518316": "2026-12-01T11:50:57.123782Z"
+      "518316": "2026-12-01T11:50:57.123782Z",
+      "518351": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5299,10 +5303,20 @@
       "143156": "2026-11-09T17:29:14.133890Z",
       "143198": "2026-11-13T22:37:49.098737Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-11-28T16:58:09Z",
+        "answer_id": "879001",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://physics.stackexchange.com/a/879001",
+        "owner": "Andrew Steane",
+        "question_id": "879000",
+        "question_title": "Why is it so hard to lift a wet bar of soap off a smooth tiled floor?",
+        "score": 11
+      },
       {
         "answer_created": "2026-11-29T17:40:34Z",
         "answer_id": "879028",
@@ -5311,7 +5325,7 @@
         "owner": "Dale",
         "question_id": "879027",
         "question_title": "Is force responsible for acceleration, or is the transfer of energy the key requirement for acceleration",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-11-28T18:24:53Z",
@@ -5321,7 +5335,7 @@
         "owner": "controlgroup",
         "question_id": "879000",
         "question_title": "Why is it so hard to lift a wet bar of soap off a smooth tiled floor?",
-        "score": 14
+        "score": 17
       },
       {
         "answer_created": "2026-11-16T17:22:30Z",
@@ -6292,16 +6306,6 @@
         "question_id": "874457",
         "question_title": "Could an empty universe have a bumpy spacetime?",
         "score": 16
-      },
-      {
-        "answer_created": "2026-07-21T16:57:11Z",
-        "answer_id": "874408",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874408",
-        "owner": "BowlOfRed",
-        "question_id": "874405",
-        "question_title": "What is the material property of paper that makes it maintain its Gaussian curvature?",
-        "score": 14
       }
     ],
     "known": {
@@ -6435,13 +6439,24 @@
       "878813": "2026-11-23T21:25:08.981891Z",
       "878870": "2026-11-24T06:03:23.635804Z",
       "878879": "2026-11-26T05:04:00.940133Z",
+      "879001": "2026-12-02T10:53:21.310261Z",
       "879004": "2026-11-30T08:34:23.017759Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "politics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-11-30T07:01:22Z",
+        "answer_id": "95166",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://politics.stackexchange.com/a/95166",
+        "owner": "James K",
+        "question_id": "95165",
+        "question_title": "What's the Fabian Society, what does it stand for and how much power does it wield?",
+        "score": 26
+      },
       {
         "answer_created": "2026-10-07T03:07:35Z",
         "answer_id": "95040",
@@ -6476,12 +6491,33 @@
     "known": {
       "94780": "2026-09-11T17:35:15.780317Z",
       "94790": "2026-09-11T17:35:15.780317Z",
-      "95040": "2026-10-08T09:32:23.155290Z"
+      "95040": "2026-10-08T09:32:23.155290Z",
+      "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-01T04:15:01Z",
+        "answer_id": "307666",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://scifi.stackexchange.com/a/307666",
+        "owner": "user14111",
+        "question_id": "307663",
+        "question_title": "Each successive attacker is a more sophisticated creature/mutation than the last, adapting to overcome the crew's defenses",
+        "score": 17
+      },
+      {
+        "answer_created": "2026-11-30T20:09:15Z",
+        "answer_id": "307661",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://scifi.stackexchange.com/a/307661",
+        "owner": "\u041c\u0430\u043a\u0441\u0438\u043c \u0417\u0430\u0438\u043a\u0438\u043d",
+        "question_id": "307655",
+        "question_title": "Science fiction story about a ship's AI that spent centuries rebuilding a destroyed spaceship and trying to resurrect its crew",
+        "score": 28
+      },
       {
         "answer_created": "2026-11-28T09:04:24Z",
         "answer_id": "307630",
@@ -6490,7 +6526,7 @@
         "owner": "Valorum",
         "question_id": "307629",
         "question_title": "Twilight Zone. Woman marries man returned from the dead",
-        "score": 12
+        "score": 17
       },
       {
         "answer_created": "2026-11-29T06:26:11Z",
@@ -7200,7 +7236,7 @@
         "owner": "Rand al'Thor",
         "question_id": "305972",
         "question_title": "Why didn't Frodo even suspect the Black Riders were the Ringwraiths?",
-        "score": 54
+        "score": 55
       },
       {
         "answer_created": "2026-09-17T08:59:08Z",
@@ -7210,7 +7246,7 @@
         "owner": "Michael",
         "question_id": "305972",
         "question_title": "Why didn't Frodo even suspect the Black Riders were the Ringwraiths?",
-        "score": 30
+        "score": 31
       },
       {
         "answer_created": "2026-09-14T23:28:41Z",
@@ -7461,26 +7497,6 @@
         "question_id": "89127",
         "question_title": "What, if anything, is the name FRIDAY an acronym for?",
         "score": 11
-      },
-      {
-        "answer_created": "2026-08-19T05:47:17Z",
-        "answer_id": "305669",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305669",
-        "owner": "cometaryorbit",
-        "question_id": "305668",
-        "question_title": "Identifying an alien, otherworldly entity in Tolkien's legendarium",
-        "score": 49
-      },
-      {
-        "answer_created": "2026-08-18T19:40:08Z",
-        "answer_id": "305663",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305663",
-        "owner": "Andrew",
-        "question_id": "305662",
-        "question_title": "Looking for a near-future SF novel from 20+/- years ago that included a book-shredding-and-scanning subplot",
-        "score": 30
       }
     ],
     "known": {
@@ -7652,9 +7668,11 @@
       "307594": "2026-11-27T08:33:25.007294Z",
       "307611": "2026-11-29T00:39:23.857358Z",
       "307630": "2026-11-30T08:34:23.017759Z",
-      "307648": "2026-11-29T17:51:24.530443Z"
+      "307648": "2026-11-29T17:51:24.530443Z",
+      "307661": "2026-12-02T10:53:21.310261Z",
+      "307666": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "space-high-score": {
     "entries": [
@@ -8178,10 +8196,40 @@
       "70798": "2026-11-12T02:59:03.196685Z",
       "70800": "2026-11-14T03:15:22.211193Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-01T11:29:47Z",
+        "answer_id": "276174",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276174",
+        "owner": "AlexP",
+        "question_id": "276173",
+        "question_title": "Are exaggeratedly large cuspids a plausible Fisherian runaway trait in a closely humanoid species?",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-11-30T17:52:37Z",
+        "answer_id": "276170",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276170",
+        "owner": "Robert Rapplean",
+        "question_id": "276152",
+        "question_title": "Why would healing potions cause pain?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-11-30T09:14:52Z",
+        "answer_id": "276165",
+        "first_seen": "2026-12-02T10:53:21.310261Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276165",
+        "owner": "Parrotmaster",
+        "question_id": "276152",
+        "question_title": "Why would healing potions cause pain?",
+        "score": 5
+      },
       {
         "answer_created": "2026-11-28T09:21:23Z",
         "answer_id": "276153",
@@ -8190,7 +8238,7 @@
         "owner": "L.Dutch",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-11-27T20:44:38Z",
@@ -8230,7 +8278,7 @@
         "owner": "Trioxidane",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 21
+        "score": 27
       },
       {
         "answer_created": "2026-11-28T09:45:39Z",
@@ -8240,7 +8288,7 @@
         "owner": "Vesper",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-11-27T03:19:39Z",
@@ -8250,7 +8298,7 @@
         "owner": "Martheen",
         "question_id": "276136",
         "question_title": "A victorious nation has just signed a unfair peace treaty favouring the losers, I need a reason why the treaty has not been revoked every election",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-11-27T18:55:32Z",
@@ -8260,7 +8308,7 @@
         "owner": "Ted Wrigley",
         "question_id": "276136",
         "question_title": "A victorious nation has just signed a unfair peace treaty favouring the losers, I need a reason why the treaty has not been revoked every election",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-27T13:47:25Z",
@@ -8270,7 +8318,7 @@
         "owner": "30Keydet",
         "question_id": "276136",
         "question_title": "A victorious nation has just signed a unfair peace treaty favouring the losers, I need a reason why the treaty has not been revoked every election",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-27T08:59:43Z",
@@ -8760,7 +8808,7 @@
         "owner": "L.Dutch",
         "question_id": "274983",
         "question_title": "Armor for a species that never stops growing",
-        "score": 26
+        "score": 27
       },
       {
         "answer_created": "2026-11-08T01:18:17Z",
@@ -9151,36 +9199,6 @@
         "question_id": "274840",
         "question_title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
         "score": 11
-      },
-      {
-        "answer_created": "2026-10-26T10:05:09Z",
-        "answer_id": "274853",
-        "first_seen": "2026-10-26T19:19:29.537291Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274853",
-        "owner": "Vectornaut",
-        "question_id": "274842",
-        "question_title": "How do the Guestarians know?",
-        "score": 22
-      },
-      {
-        "answer_created": "2026-10-26T00:47:44Z",
-        "answer_id": "274846",
-        "first_seen": "2026-10-26T19:19:29.537291Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274846",
-        "owner": "JBH",
-        "question_id": "274842",
-        "question_title": "How do the Guestarians know?",
-        "score": 7
-      },
-      {
-        "answer_created": "2026-10-25T09:12:22Z",
-        "answer_id": "274838",
-        "first_seen": "2026-10-26T19:19:29.537291Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274838",
-        "owner": "James K",
-        "question_id": "274829",
-        "question_title": "Planet with cycle: Day \u2014 Night \u2014 Dusk \u2014 Night",
-        "score": 5
       }
     ],
     "known": {
@@ -9527,8 +9545,11 @@
       "276148": "2026-11-30T08:34:23.017759Z",
       "276153": "2026-12-01T11:50:57.123782Z",
       "276154": "2026-11-29T08:47:18.074136Z",
-      "276156": "2026-11-29T08:47:18.074136Z"
+      "276156": "2026-11-29T08:47:18.074136Z",
+      "276165": "2026-12-02T10:53:21.310261Z",
+      "276170": "2026-12-02T10:53:21.310261Z",
+      "276174": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-01T11:50:57.123782Z"
+    "last_checked": "2026-12-02T10:53:21.310261Z"
   }
 }

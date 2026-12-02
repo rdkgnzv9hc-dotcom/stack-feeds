@@ -5,20 +5,27 @@
     <link>https://physics.stackexchange.com</link>
     <description>Answers from physics that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:50:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:53:21 +0000</lastBuildDate>
     <item>
-      <title>Is force responsible for acceleration, or is the transfer of energy the key requirement for acceleration — answer reached score 13</title>
+      <title>Why is it so hard to lift a wet bar of soap off a smooth tiled floor? — answer reached score 11</title>
+      <link>https://physics.stackexchange.com/a/879001</link>
+      <guid isPermaLink="false">stackexchange:physics:answer:879001</guid>
+      <pubDate>Wed, 02 Dec 2026 10:53:21 +0000</pubDate>
+      <description>Answer by Andrew Steane. Score when last checked: 11. Originally posted: 2026-11-28T16:58:09Z.</description>
+    </item>
+    <item>
+      <title>Is force responsible for acceleration, or is the transfer of energy the key requirement for acceleration — answer reached score 14</title>
       <link>https://physics.stackexchange.com/a/879028</link>
       <guid isPermaLink="false">stackexchange:physics:answer:879028</guid>
       <pubDate>Mon, 30 Nov 2026 08:34:23 +0000</pubDate>
-      <description>Answer by Dale. Score when last checked: 13. Originally posted: 2026-11-29T17:40:34Z.</description>
+      <description>Answer by Dale. Score when last checked: 14. Originally posted: 2026-11-29T17:40:34Z.</description>
     </item>
     <item>
-      <title>Why is it so hard to lift a wet bar of soap off a smooth tiled floor? — answer reached score 14</title>
+      <title>Why is it so hard to lift a wet bar of soap off a smooth tiled floor? — answer reached score 17</title>
       <link>https://physics.stackexchange.com/a/879004</link>
       <guid isPermaLink="false">stackexchange:physics:answer:879004</guid>
       <pubDate>Mon, 30 Nov 2026 08:34:23 +0000</pubDate>
-      <description>Answer by controlgroup. Score when last checked: 14. Originally posted: 2026-11-28T18:24:53Z.</description>
+      <description>Answer by controlgroup. Score when last checked: 17. Originally posted: 2026-11-28T18:24:53Z.</description>
     </item>
     <item>
       <title>Is Yang–Mills theory a model or a framework? — answer reached score 10</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:physics:answer:874458</guid>
       <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
       <description>Answer by Michael Seifert. Score when last checked: 16. Originally posted: 2026-07-23T19:21:44Z.</description>
-    </item>
-    <item>
-      <title>What is the material property of paper that makes it maintain its Gaussian curvature? — answer reached score 14</title>
-      <link>https://physics.stackexchange.com/a/874408</link>
-      <guid isPermaLink="false">stackexchange:physics:answer:874408</guid>
-      <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
-      <description>Answer by BowlOfRed. Score when last checked: 14. Originally posted: 2026-07-21T16:57:11Z.</description>
     </item>
   </channel>
 </rss>
