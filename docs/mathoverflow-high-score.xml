@@ -5,13 +5,20 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:53:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:25:22 +0000</lastBuildDate>
     <item>
-      <title>Belief in some fragment of ZFC but not its entirety — answer reached score 17</title>
+      <title>What is the general feeling for Hilbert's 10th problem for Q? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/515781</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:515781</guid>
+      <pubDate>Thu, 03 Dec 2026 13:25:22 +0000</pubDate>
+      <description>Answer by Hodge-Tate. Score when last checked: 10. Originally posted: 2026-10-06T23:03:17Z.</description>
+    </item>
+    <item>
+      <title>Belief in some fragment of ZFC but not its entirety — answer reached score 23</title>
       <link>https://mathoverflow.net/a/518351</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518351</guid>
       <pubDate>Wed, 02 Dec 2026 10:53:21 +0000</pubDate>
-      <description>Answer by Joel David Hamkins. Score when last checked: 17. Originally posted: 2026-12-01T15:44:29Z.</description>
+      <description>Answer by Joel David Hamkins. Score when last checked: 23. Originally posted: 2026-12-01T15:44:29Z.</description>
     </item>
     <item>
       <title>Is there a set $S\subseteq [0,1]$ with $|S|=2^{\aleph_0}$ and distinct pairwise distances? — answer reached score 11</title>
@@ -28,25 +35,25 @@
       <description>Answer by a3nm. Score when last checked: 12. Originally posted: 2026-09-12T13:50:25Z.</description>
     </item>
     <item>
-      <title>A notational typo in Arithmetices principia, nova methodo exposita — answer reached score 16</title>
+      <title>A notational typo in Arithmetices principia, nova methodo exposita — answer reached score 17</title>
       <link>https://mathoverflow.net/a/518309</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518309</guid>
       <pubDate>Mon, 30 Nov 2026 08:34:23 +0000</pubDate>
-      <description>Answer by Carlo Beenakker. Score when last checked: 16. Originally posted: 2026-11-29T18:47:49Z.</description>
+      <description>Answer by Carlo Beenakker. Score when last checked: 17. Originally posted: 2026-11-29T18:47:49Z.</description>
     </item>
     <item>
-      <title>Where to begin understanding the proof of the Riemann Hypothesis — answer reached score 17</title>
+      <title>Where to begin understanding the proof of the Riemann Hypothesis — answer reached score 18</title>
       <link>https://mathoverflow.net/a/518203</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518203</guid>
       <pubDate>Fri, 27 Nov 2026 18:59:14 +0000</pubDate>
-      <description>Answer by Sam Hopkins. Score when last checked: 17. Originally posted: 2026-11-25T17:18:06Z.</description>
+      <description>Answer by Sam Hopkins. Score when last checked: 18. Originally posted: 2026-11-25T17:18:06Z.</description>
     </item>
     <item>
-      <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 28</title>
+      <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 29</title>
       <link>https://mathoverflow.net/a/518225</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518225</guid>
       <pubDate>Thu, 26 Nov 2026 23:54:37 +0000</pubDate>
-      <description>Answer by Wojowu. Score when last checked: 28. Originally posted: 2026-11-26T13:13:43Z.</description>
+      <description>Answer by Wojowu. Score when last checked: 29. Originally posted: 2026-11-26T13:13:43Z.</description>
     </item>
     <item>
       <title>What are the implications of a proof that $VP \neq VNP$? — answer reached score 16</title>
@@ -224,11 +231,11 @@
       <description>Answer by Bogdan Grechuk. Score when last checked: 11. Originally posted: 2026-11-21T21:50:18Z.</description>
     </item>
     <item>
-      <title>Should AI-assisted landmark results be awarded and recognized in the traditional way? — answer reached score 42</title>
+      <title>Should AI-assisted landmark results be awarded and recognized in the traditional way? — answer reached score 43</title>
       <link>https://mathoverflow.net/a/518052</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518052</guid>
       <pubDate>Sat, 21 Nov 2026 17:32:01 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 42. Originally posted: 2026-11-21T11:04:53Z.</description>
+      <description>Answer by David White. Score when last checked: 43. Originally posted: 2026-11-21T11:04:53Z.</description>
     </item>
     <item>
       <title>How to "humanly understand" enormous AI math output? — answer reached score 19</title>
@@ -245,11 +252,11 @@
       <description>Answer by KDQ. Score when last checked: 12. Originally posted: 2026-11-20T12:44:47Z.</description>
     </item>
     <item>
-      <title>How to "humanly understand" enormous AI math output? — answer reached score 44</title>
+      <title>How to "humanly understand" enormous AI math output? — answer reached score 45</title>
       <link>https://mathoverflow.net/a/518037</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518037</guid>
       <pubDate>Fri, 20 Nov 2026 20:19:24 +0000</pubDate>
-      <description>Answer by Will Sawin. Score when last checked: 44. Originally posted: 2026-11-20T17:23:36Z.</description>
+      <description>Answer by Will Sawin. Score when last checked: 45. Originally posted: 2026-11-20T17:23:36Z.</description>
     </item>
     <item>
       <title>How to "humanly understand" enormous AI math output? — answer reached score 51</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:516295</guid>
       <pubDate>Fri, 23 Oct 2026 18:21:41 +0000</pubDate>
       <description>Answer by Pace Nielsen. Score when last checked: 12. Originally posted: 2026-10-22T23:21:12Z.</description>
-    </item>
-    <item>
-      <title>Do these two two-variable functions cover all sufficiently large positive integers? — answer reached score 15</title>
-      <link>https://mathoverflow.net/a/516234</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:516234</guid>
-      <pubDate>Fri, 23 Oct 2026 07:32:43 +0000</pubDate>
-      <description>Answer by GH from MO. Score when last checked: 15. Originally posted: 2026-10-21T12:55:29Z.</description>
     </item>
   </channel>
 </rss>

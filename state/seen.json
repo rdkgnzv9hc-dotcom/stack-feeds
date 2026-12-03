@@ -2,6 +2,56 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-02T10:47:27Z",
+        "answer_id": "229232",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://academia.stackexchange.com/a/229232",
+        "owner": "Christian Hennig",
+        "question_id": "229204",
+        "question_title": "Citing my own work in a supposedly anonymous review",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-01T14:17:10Z",
+        "answer_id": "229224",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://academia.stackexchange.com/a/229224",
+        "owner": "Konstantinos Gaitanas",
+        "question_id": "229198",
+        "question_title": "Arxiv rejections",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-01T13:39:37Z",
+        "answer_id": "229222",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://academia.stackexchange.com/a/229222",
+        "owner": "Wrzlprmft",
+        "question_id": "229204",
+        "question_title": "Citing my own work in a supposedly anonymous review",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-01T13:30:41Z",
+        "answer_id": "229221",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://academia.stackexchange.com/a/229221",
+        "owner": "deee",
+        "question_id": "229219",
+        "question_title": "How many hours per day do I need to spend on my dissertation?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-01T12:55:39Z",
+        "answer_id": "229218",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://academia.stackexchange.com/a/229218",
+        "owner": "Captain Emacs",
+        "question_id": "229216",
+        "question_title": "Can a recommendation letter advise against admitting a candidate?",
+        "score": 15
+      },
+      {
         "answer_created": "2026-12-01T12:27:28Z",
         "answer_id": "229217",
         "first_seen": "2026-12-02T10:53:21.310261Z",
@@ -9,7 +59,7 @@
         "owner": "user1729",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 10
+        "score": 15
       },
       {
         "answer_created": "2026-11-28T17:02:48Z",
@@ -19,7 +69,7 @@
         "owner": "Buffy",
         "question_id": "229192",
         "question_title": "How do professors view someone who had to retake a lot of classes but has good grades (because of retakes)?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-25T18:55:22Z",
@@ -950,56 +1000,6 @@
         "question_id": "227587",
         "question_title": "Is it moral to use an LLM to assist proofs in a math/stats PhD dissertation?",
         "score": 26
-      },
-      {
-        "answer_created": "2026-08-23T15:42:46Z",
-        "answer_id": "227555",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227555",
-        "owner": "David White",
-        "question_id": "227545",
-        "question_title": "arXiv submission on hold for almost three months in total \u2014 is this normal?",
-        "score": 16
-      },
-      {
-        "answer_created": "2026-08-22T01:01:25Z",
-        "answer_id": "227542",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227542",
-        "owner": "Anyon",
-        "question_id": "227540",
-        "question_title": "How to decide if a journal is reputable?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-08-21T16:42:04Z",
-        "answer_id": "227538",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227538",
-        "owner": "Dr. Snoopy",
-        "question_id": "227535",
-        "question_title": "Should I mention my long childcare leave on my CV?",
-        "score": 23
-      },
-      {
-        "answer_created": "2026-08-20T11:16:07Z",
-        "answer_id": "227527",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227527",
-        "owner": "Peter Flom",
-        "question_id": "227522",
-        "question_title": "Can I become an independent researcher on algebra and number theory?",
-        "score": 14
-      },
-      {
-        "answer_created": "2026-08-20T09:08:04Z",
-        "answer_id": "227526",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227526",
-        "owner": "Ian Sudbery",
-        "question_id": "227525",
-        "question_title": "Possible fake author, should a journal be concerned?",
-        "score": 32
       }
     ],
     "known": {
@@ -1163,12 +1163,27 @@
       "229165": "2026-11-25T12:55:27.999092Z",
       "229175": "2026-11-26T23:54:37.025445Z",
       "229193": "2026-12-02T10:53:21.310261Z",
-      "229217": "2026-12-02T10:53:21.310261Z"
+      "229217": "2026-12-02T10:53:21.310261Z",
+      "229218": "2026-12-03T13:25:22.999535Z",
+      "229221": "2026-12-03T13:25:22.999535Z",
+      "229222": "2026-12-03T13:25:22.999535Z",
+      "229224": "2026-12-03T13:25:22.999535Z",
+      "229232": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "history-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-11-30T18:26:47Z",
+        "answer_id": "81490",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://history.stackexchange.com/a/81490",
+        "owner": "Dario Quint",
+        "question_id": "81488",
+        "question_title": "Are there examples of battles fought by the Ancient Greeks where one side lost or suffered significant setback due to battlefield looting?",
+        "score": 18
+      },
       {
         "answer_created": "2026-11-23T04:14:50Z",
         "answer_id": "80469",
@@ -1313,9 +1328,10 @@
       "80398": "2026-10-30T23:46:46.068082Z",
       "80439": "2026-11-12T11:10:04.506282Z",
       "80460": "2026-11-23T21:25:08.981891Z",
-      "80469": "2026-11-25T22:32:16.327433Z"
+      "80469": "2026-11-25T22:32:16.327433Z",
+      "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1685,7 +1701,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "law-high-score": {
     "entries": [
@@ -1697,7 +1713,7 @@
         "owner": "Dale M",
         "question_id": "117060",
         "question_title": "Can American companies adopt the South African scholarship model?",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-11-23T22:08:57Z",
@@ -2804,7 +2820,7 @@
       "117043": "2026-11-25T12:55:27.999092Z",
       "117064": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "math-high-score": {
     "entries": [
@@ -3471,10 +3487,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-10-06T23:03:17Z",
+        "answer_id": "515781",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://mathoverflow.net/a/515781",
+        "owner": "Hodge-Tate",
+        "question_id": "158514",
+        "question_title": "What is the general feeling for Hilbert's 10th problem for Q?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-01T15:44:29Z",
         "answer_id": "518351",
@@ -3483,7 +3509,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "518347",
         "question_title": "Belief in some fragment of ZFC but not its entirety",
-        "score": 17
+        "score": 23
       },
       {
         "answer_created": "2026-11-30T02:07:59Z",
@@ -3513,7 +3539,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "518308",
         "question_title": "A notational typo in Arithmetices principia, nova methodo exposita",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-25T17:18:06Z",
@@ -3523,7 +3549,7 @@
         "owner": "Sam Hopkins",
         "question_id": "518068",
         "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-26T13:13:43Z",
@@ -3533,7 +3559,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 28
+        "score": 29
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -3793,7 +3819,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 42
+        "score": 43
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -3823,7 +3849,7 @@
         "owner": "Will Sawin",
         "question_id": "518033",
         "question_title": "How to \"humanly understand\" enormous AI math output?",
-        "score": 44
+        "score": 45
       },
       {
         "answer_created": "2026-11-20T16:42:38Z",
@@ -4464,16 +4490,6 @@
         "question_id": "516292",
         "question_title": "Determine if there are infinite prime pairs $(p, q)$, such that $p^2+q^2$ is prime",
         "score": 12
-      },
-      {
-        "answer_created": "2026-10-21T12:55:29Z",
-        "answer_id": "516234",
-        "first_seen": "2026-10-23T07:32:43.796099Z",
-        "link": "https://mathoverflow.net/a/516234",
-        "owner": "GH from MO",
-        "question_id": "516229",
-        "question_title": "Do these two two-variable functions cover all sufficiently large positive integers?",
-        "score": 15
       }
     ],
     "known": {
@@ -5018,6 +5034,7 @@
       "515740": "2026-10-06T19:29:18.695762Z",
       "515750": "2026-10-08T05:30:50.748991Z",
       "515770": "2026-10-07T22:28:11.862922Z",
+      "515781": "2026-12-03T13:25:22.999535Z",
       "515791": "2026-10-08T00:40:26.151510Z",
       "515797": "2026-10-07T15:40:44.107584Z",
       "515826": "2026-10-08T13:34:49.601083Z",
@@ -5153,7 +5170,7 @@
       "518316": "2026-12-01T11:50:57.123782Z",
       "518351": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5303,10 +5320,20 @@
       "143156": "2026-11-09T17:29:14.133890Z",
       "143198": "2026-11-13T22:37:49.098737Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-11-29T14:16:07Z",
+        "answer_id": "879024",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://physics.stackexchange.com/a/879024",
+        "owner": "ProfRob",
+        "question_id": "879023",
+        "question_title": "Can neutrinos stop moving at absolute zero?",
+        "score": 10
+      },
       {
         "answer_created": "2026-11-28T16:58:09Z",
         "answer_id": "879001",
@@ -6296,16 +6323,6 @@
         "question_id": "874457",
         "question_title": "Could an empty universe have a bumpy spacetime?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-07-23T19:21:44Z",
-        "answer_id": "874458",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874458",
-        "owner": "Michael Seifert",
-        "question_id": "874457",
-        "question_title": "Could an empty universe have a bumpy spacetime?",
-        "score": 16
       }
     ],
     "known": {
@@ -6441,9 +6458,10 @@
       "878879": "2026-11-26T05:04:00.940133Z",
       "879001": "2026-12-02T10:53:21.310261Z",
       "879004": "2026-11-30T08:34:23.017759Z",
+      "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6455,7 +6473,7 @@
         "owner": "James K",
         "question_id": "95165",
         "question_title": "What's the Fabian Society, what does it stand for and how much power does it wield?",
-        "score": 26
+        "score": 29
       },
       {
         "answer_created": "2026-10-07T03:07:35Z",
@@ -6494,10 +6512,40 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-01T22:06:39Z",
+        "answer_id": "307675",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://scifi.stackexchange.com/a/307675",
+        "owner": "Dragan Milosevic",
+        "question_id": "307668",
+        "question_title": "Short story: Young couple behind on rent, landlord Drake, time rift on stairwell leading to a prehistoric lake with club-throwing little men",
+        "score": 16
+      },
+      {
+        "answer_created": "2026-12-01T17:00:38Z",
+        "answer_id": "307670",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://scifi.stackexchange.com/a/307670",
+        "owner": "soumyajyoti mukherjee",
+        "question_id": "307658",
+        "question_title": "I'm looking for a Scifi standalone book where at the end the FTL stops working",
+        "score": 17
+      },
+      {
+        "answer_created": "2026-11-27T20:58:29Z",
+        "answer_id": "307626",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://scifi.stackexchange.com/a/307626",
+        "owner": "Valorum",
+        "question_id": "307625",
+        "question_title": "Science fiction novel with femtobots, the internet, and a children's crusade",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-01T04:15:01Z",
         "answer_id": "307666",
@@ -6506,7 +6554,7 @@
         "owner": "user14111",
         "question_id": "307663",
         "question_title": "Each successive attacker is a more sophisticated creature/mutation than the last, adapting to overcome the crew's defenses",
-        "score": 17
+        "score": 20
       },
       {
         "answer_created": "2026-11-30T20:09:15Z",
@@ -6516,7 +6564,7 @@
         "owner": "\u041c\u0430\u043a\u0441\u0438\u043c \u0417\u0430\u0438\u043a\u0438\u043d",
         "question_id": "307655",
         "question_title": "Science fiction story about a ship's AI that spent centuries rebuilding a destroyed spaceship and trying to resurrect its crew",
-        "score": 28
+        "score": 31
       },
       {
         "answer_created": "2026-11-28T09:04:24Z",
@@ -6526,7 +6574,7 @@
         "owner": "Valorum",
         "question_id": "307629",
         "question_title": "Twilight Zone. Woman marries man returned from the dead",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-29T06:26:11Z",
@@ -6536,7 +6584,7 @@
         "owner": "user14111",
         "question_id": "307644",
         "question_title": "Silverberg(?) science fiction story about humans introducing technology to an alien civilisation, then bombing the planet when it develops too quickly",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-11-26T16:52:49Z",
@@ -7467,36 +7515,6 @@
         "question_id": "305712",
         "question_title": "Two aliens and a metaphorical prospector",
         "score": 21
-      },
-      {
-        "answer_created": "2026-08-22T16:50:22Z",
-        "answer_id": "305710",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305710",
-        "owner": "Lexible",
-        "question_id": "305709",
-        "question_title": "Do locked / hidden character class options, for initial character creation and gated behind stat requirements, only happen in LitRPGs?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-08-21T13:26:28Z",
-        "answer_id": "305696",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305696",
-        "owner": "FuzzyBoots",
-        "question_id": "305695",
-        "question_title": "Are the Gopis of Lloyd Alexander's \"The Iron Ring\" partially-cow women, or just milkmaids?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-08-21T09:00:21Z",
-        "answer_id": "305688",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305688",
-        "owner": "galacticninja",
-        "question_id": "89127",
-        "question_title": "What, if anything, is the name FRIDAY an acronym for?",
-        "score": 11
       }
     ],
     "known": {
@@ -7667,15 +7685,28 @@
       "307583": "2026-11-25T12:55:27.999092Z",
       "307594": "2026-11-27T08:33:25.007294Z",
       "307611": "2026-11-29T00:39:23.857358Z",
+      "307626": "2026-12-03T13:25:22.999535Z",
       "307630": "2026-11-30T08:34:23.017759Z",
       "307648": "2026-11-29T17:51:24.530443Z",
       "307661": "2026-12-02T10:53:21.310261Z",
-      "307666": "2026-12-02T10:53:21.310261Z"
+      "307666": "2026-12-02T10:53:21.310261Z",
+      "307670": "2026-12-03T13:25:22.999535Z",
+      "307675": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "space-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-11-29T10:50:23Z",
+        "answer_id": "70817",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://space.stackexchange.com/a/70817",
+        "owner": "Yastreb",
+        "question_id": "40254",
+        "question_title": "Which object has been on other planet(s) or other natural bodies the most times? What if orbits count?",
+        "score": 5
+      },
       {
         "answer_created": "2026-11-04T14:12:29Z",
         "answer_id": "70785",
@@ -8194,12 +8225,63 @@
       "70788": "2026-11-05T12:20:59.315035Z",
       "70796": "2026-11-14T03:15:22.211193Z",
       "70798": "2026-11-12T02:59:03.196685Z",
-      "70800": "2026-11-14T03:15:22.211193Z"
+      "70800": "2026-11-14T03:15:22.211193Z",
+      "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-03T00:14:43Z",
+        "answer_id": "276181",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276181",
+        "owner": "Escaped dental patient.",
+        "question_id": "276178",
+        "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-02T18:27:50Z",
+        "answer_id": "276180",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276180",
+        "owner": "g s",
+        "question_id": "276178",
+        "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-02T18:13:04Z",
+        "answer_id": "276179",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276179",
+        "owner": "Navicula",
+        "question_id": "276178",
+        "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
+        "score": 17
+      },
+      {
+        "answer_created": "2026-11-30T16:54:08Z",
+        "answer_id": "276168",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276168",
+        "owner": "The Square-Cube Law",
+        "question_id": "276152",
+        "question_title": "Why would healing potions cause pain?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-11-20T22:40:53Z",
+        "answer_id": "275108",
+        "first_seen": "2026-12-03T13:25:22.999535Z",
+        "link": "https://worldbuilding.stackexchange.com/a/275108",
+        "owner": "Nosajimiki",
+        "question_id": "275102",
+        "question_title": "How does my fictional organization get itself out of this legal pickle?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-01T11:29:47Z",
         "answer_id": "276174",
@@ -8208,7 +8290,7 @@
         "owner": "AlexP",
         "question_id": "276173",
         "question_title": "Are exaggeratedly large cuspids a plausible Fisherian runaway trait in a closely humanoid species?",
-        "score": 6
+        "score": 11
       },
       {
         "answer_created": "2026-11-30T17:52:37Z",
@@ -8218,7 +8300,7 @@
         "owner": "Robert Rapplean",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-11-30T09:14:52Z",
@@ -8228,7 +8310,7 @@
         "owner": "Parrotmaster",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-11-28T09:21:23Z",
@@ -8278,7 +8360,7 @@
         "owner": "Trioxidane",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 27
+        "score": 29
       },
       {
         "answer_created": "2026-11-28T09:45:39Z",
@@ -8288,7 +8370,7 @@
         "owner": "Vesper",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 9
+        "score": 10
       },
       {
         "answer_created": "2026-11-27T03:19:39Z",
@@ -8358,7 +8440,7 @@
         "owner": "Chronocidal",
         "question_id": "275102",
         "question_title": "How does my fictional organization get itself out of this legal pickle?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-11-21T03:18:32Z",
@@ -8368,7 +8450,7 @@
         "owner": "JBH",
         "question_id": "275102",
         "question_title": "How does my fictional organization get itself out of this legal pickle?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-11-08T13:29:46Z",
@@ -9149,56 +9231,6 @@
         "question_id": "274842",
         "question_title": "How do the Guestarians know?",
         "score": 6
-      },
-      {
-        "answer_created": "2026-10-26T09:53:31Z",
-        "answer_id": "274852",
-        "first_seen": "2026-10-27T10:34:31.801982Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274852",
-        "owner": "Radovan Garab\u00edk",
-        "question_id": "274842",
-        "question_title": "How do the Guestarians know?",
-        "score": 7
-      },
-      {
-        "answer_created": "2026-08-01T03:39:40Z",
-        "answer_id": "274200",
-        "first_seen": "2026-10-27T05:05:17.914693Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274200",
-        "owner": "Escaped dental patient.",
-        "question_id": "274198",
-        "question_title": "What is a way to protect teeth from rock?",
-        "score": 5
-      },
-      {
-        "answer_created": "2026-07-30T11:48:05Z",
-        "answer_id": "274190",
-        "first_seen": "2026-10-27T05:05:17.914693Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274190",
-        "owner": "lupe",
-        "question_id": "274182",
-        "question_title": "How to design a biological whip-like tail that doesn't break itself?",
-        "score": 5
-      },
-      {
-        "answer_created": "2026-10-25T23:36:33Z",
-        "answer_id": "274845",
-        "first_seen": "2026-10-26T23:53:24.926682Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274845",
-        "owner": "g s",
-        "question_id": "274841",
-        "question_title": "Can I make power armor that is resistant to magnetic fields?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-10-26T12:55:56Z",
-        "answer_id": "274854",
-        "first_seen": "2026-10-26T19:19:29.537291Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274854",
-        "owner": "QuestionablePresence",
-        "question_id": "274840",
-        "question_title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
-        "score": 11
       }
     ],
     "known": {
@@ -9532,6 +9564,7 @@
       "275090": "2026-11-21T02:14:51.512859Z",
       "275091": "2026-11-20T20:19:24.908611Z",
       "275105": "2026-11-21T09:53:31.824615Z",
+      "275108": "2026-12-03T13:25:22.999535Z",
       "275110": "2026-11-21T23:16:11.678802Z",
       "275111": "2026-11-22T19:40:04.479727Z",
       "275124": "2026-11-25T12:55:27.999092Z",
@@ -9547,9 +9580,13 @@
       "276154": "2026-11-29T08:47:18.074136Z",
       "276156": "2026-11-29T08:47:18.074136Z",
       "276165": "2026-12-02T10:53:21.310261Z",
+      "276168": "2026-12-03T13:25:22.999535Z",
       "276170": "2026-12-02T10:53:21.310261Z",
-      "276174": "2026-12-02T10:53:21.310261Z"
+      "276174": "2026-12-02T10:53:21.310261Z",
+      "276179": "2026-12-03T13:25:22.999535Z",
+      "276180": "2026-12-03T13:25:22.999535Z",
+      "276181": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-02T10:53:21.310261Z"
+    "last_checked": "2026-12-03T13:25:22.999535Z"
   }
 }
