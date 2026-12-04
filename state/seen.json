@@ -9,7 +9,7 @@
         "owner": "Kimball",
         "question_id": "229216",
         "question_title": "Can a recommendation letter advise against admitting a candidate?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-02T10:47:27Z",
@@ -19,7 +19,7 @@
         "owner": "Christian Hennig",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 15
+        "score": 17
       },
       {
         "answer_created": "2026-12-01T14:17:10Z",
@@ -39,7 +39,7 @@
         "owner": "Wrzlprmft",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-01T13:30:41Z",
@@ -49,7 +49,7 @@
         "owner": "deee",
         "question_id": "229219",
         "question_title": "How many hours per day do I need to spend on my dissertation?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-01T12:55:39Z",
@@ -59,7 +59,7 @@
         "owner": "Captain Emacs",
         "question_id": "229216",
         "question_title": "Can a recommendation letter advise against admitting a candidate?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-01T12:27:28Z",
@@ -69,7 +69,7 @@
         "owner": "user1729",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-28T17:02:48Z",
@@ -79,7 +79,7 @@
         "owner": "Buffy",
         "question_id": "229192",
         "question_title": "How do professors view someone who had to retake a lot of classes but has good grades (because of retakes)?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-25T18:55:22Z",
@@ -1171,7 +1171,7 @@
       "229230": "2026-12-04T08:37:30.051901Z",
       "229232": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "history-high-score": {
     "entries": [
@@ -1332,7 +1332,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1702,7 +1702,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "law-high-score": {
     "entries": [
@@ -1714,7 +1714,7 @@
         "owner": "Nuclear Hoagie",
         "question_id": "117079",
         "question_title": "Does statute of limitations prevent someone from adopting a legal position as defense in court?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-02T19:50:22Z",
@@ -2823,7 +2823,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "math-high-score": {
     "entries": [
@@ -3490,10 +3490,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-02T20:15:11Z",
+        "answer_id": "518378",
+        "first_seen": "2026-12-04T17:58:05.728156Z",
+        "link": "https://mathoverflow.net/a/518378",
+        "owner": "Shahrooz Janbaz",
+        "question_id": "518376",
+        "question_title": "Graphs with dice",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-03T20:16:58Z",
         "answer_id": "518402",
@@ -3502,7 +3512,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -3512,7 +3522,7 @@
         "owner": "Zhenhua Liu",
         "question_id": "298600",
         "question_title": "PhD dissertations that solve an established open problem",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-10-06T23:03:17Z",
@@ -3812,7 +3822,7 @@
         "owner": "godelian",
         "question_id": "518045",
         "question_title": "Reference request: infinitary languages in the choiceless context",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-22T03:35:13Z",
@@ -4483,16 +4493,6 @@
         "question_id": "516302",
         "question_title": "Exceptional surgeries on figure eight knot (Section 4.8 of Thurston's notes)",
         "score": 11
-      },
-      {
-        "answer_created": "2026-10-23T10:33:12Z",
-        "answer_id": "516320",
-        "first_seen": "2026-10-23T18:21:41.590960Z",
-        "link": "https://mathoverflow.net/a/516320",
-        "owner": "Ali Enayat",
-        "question_id": "516305",
-        "question_title": "Resplendency vs recursive saturation in models of PA",
-        "score": 12
       }
     ],
     "known": {
@@ -5173,9 +5173,10 @@
       "518309": "2026-11-30T08:34:23.017759Z",
       "518316": "2026-12-01T11:50:57.123782Z",
       "518351": "2026-12-02T10:53:21.310261Z",
+      "518378": "2026-12-04T17:58:05.728156Z",
       "518402": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5325,7 +5326,7 @@
       "143156": "2026-11-09T17:29:14.133890Z",
       "143198": "2026-11-13T22:37:49.098737Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6466,7 +6467,7 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6478,7 +6479,7 @@
         "owner": "James K",
         "question_id": "95165",
         "question_title": "What's the Fabian Society, what does it stand for and how much power does it wield?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-10-07T03:07:35Z",
@@ -6517,10 +6518,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-03T23:21:47Z",
+        "answer_id": "307698",
+        "first_seen": "2026-12-04T17:58:05.728156Z",
+        "link": "https://scifi.stackexchange.com/a/307698",
+        "owner": "Valorum",
+        "question_id": "307697",
+        "question_title": "Why did Solvej Balle's \"On the Calculation of Volume\" win this plaudit?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-02T04:53:41Z",
         "answer_id": "307679",
@@ -6549,7 +6560,7 @@
         "owner": "Dragan Milosevic",
         "question_id": "307668",
         "question_title": "Short story: Young couple behind on rent, landlord Drake, time rift on stairwell leading to a prehistoric lake with club-throwing little men",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-01T17:00:38Z",
@@ -7510,16 +7521,6 @@
         "question_id": "305722",
         "question_title": "Do the comics ever address how much Green Lanterns get paid?",
         "score": 11
-      },
-      {
-        "answer_created": "2026-08-24T23:51:29Z",
-        "answer_id": "305733",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305733",
-        "owner": "Blaze",
-        "question_id": "305722",
-        "question_title": "Do the comics ever address how much Green Lanterns get paid?",
-        "score": 12
       }
     ],
     "known": {
@@ -7698,9 +7699,10 @@
       "307666": "2026-12-02T10:53:21.310261Z",
       "307670": "2026-12-03T13:25:22.999535Z",
       "307675": "2026-12-03T13:25:22.999535Z",
-      "307679": "2026-12-04T08:37:30.051901Z"
+      "307679": "2026-12-04T08:37:30.051901Z",
+      "307698": "2026-12-04T17:58:05.728156Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "space-high-score": {
     "entries": [
@@ -8235,7 +8237,7 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8247,7 +8249,7 @@
         "owner": "Escaped dental patient.",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-02T18:27:50Z",
@@ -8257,7 +8259,7 @@
         "owner": "g s",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-02T18:13:04Z",
@@ -8267,7 +8269,7 @@
         "owner": "Navicula",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 23
+        "score": 25
       },
       {
         "answer_created": "2026-11-30T16:54:08Z",
@@ -9594,6 +9596,6 @@
       "276180": "2026-12-03T13:25:22.999535Z",
       "276181": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-04T08:37:30.051901Z"
+    "last_checked": "2026-12-04T17:58:05.728156Z"
   }
 }
