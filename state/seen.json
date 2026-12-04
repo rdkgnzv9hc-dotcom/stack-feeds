@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-02T01:47:05Z",
+        "answer_id": "229230",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://academia.stackexchange.com/a/229230",
+        "owner": "Kimball",
+        "question_id": "229216",
+        "question_title": "Can a recommendation letter advise against admitting a candidate?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-02T10:47:27Z",
         "answer_id": "229232",
         "first_seen": "2026-12-03T13:25:22.999535Z",
@@ -9,7 +19,7 @@
         "owner": "Christian Hennig",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-12-01T14:17:10Z",
@@ -29,7 +39,7 @@
         "owner": "Wrzlprmft",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-12-01T13:30:41Z",
@@ -49,7 +59,7 @@
         "owner": "Captain Emacs",
         "question_id": "229216",
         "question_title": "Can a recommendation letter advise against admitting a candidate?",
-        "score": 15
+        "score": 19
       },
       {
         "answer_created": "2026-12-01T12:27:28Z",
@@ -59,7 +69,7 @@
         "owner": "user1729",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-28T17:02:48Z",
@@ -149,7 +159,7 @@
         "owner": "user1149748",
         "question_id": "229141",
         "question_title": "Examining a problematic PhD thesis",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-11-17T15:51:51Z",
@@ -990,16 +1000,6 @@
         "question_id": "227587",
         "question_title": "Is it moral to use an LLM to assist proofs in a math/stats PhD dissertation?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-08-29T06:21:45Z",
-        "answer_id": "227588",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227588",
-        "owner": "Joey Eremondi",
-        "question_id": "227587",
-        "question_title": "Is it moral to use an LLM to assist proofs in a math/stats PhD dissertation?",
-        "score": 26
       }
     ],
     "known": {
@@ -1168,9 +1168,10 @@
       "229221": "2026-12-03T13:25:22.999535Z",
       "229222": "2026-12-03T13:25:22.999535Z",
       "229224": "2026-12-03T13:25:22.999535Z",
+      "229230": "2026-12-04T08:37:30.051901Z",
       "229232": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "history-high-score": {
     "entries": [
@@ -1182,7 +1183,7 @@
         "owner": "Dario Quint",
         "question_id": "81488",
         "question_title": "Are there examples of battles fought by the Ancient Greeks where one side lost or suffered significant setback due to battlefield looting?",
-        "score": 18
+        "score": 20
       },
       {
         "answer_created": "2026-11-23T04:14:50Z",
@@ -1331,7 +1332,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1701,10 +1702,30 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-02T20:45:18Z",
+        "answer_id": "117083",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://law.stackexchange.com/a/117083",
+        "owner": "Nuclear Hoagie",
+        "question_id": "117079",
+        "question_title": "Does statute of limitations prevent someone from adopting a legal position as defense in court?",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-02T19:50:22Z",
+        "answer_id": "117081",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://law.stackexchange.com/a/117081",
+        "owner": "Dale M",
+        "question_id": "117079",
+        "question_title": "Does statute of limitations prevent someone from adopting a legal position as defense in court?",
+        "score": 10
+      },
       {
         "answer_created": "2026-11-29T20:30:27Z",
         "answer_id": "117064",
@@ -2684,26 +2705,6 @@
         "question_id": "115145",
         "question_title": "In Singapore, is it illegal to take close-up photos of someone's buttocks while they are in public?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-07-20T13:33:00Z",
-        "answer_id": "115134",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115134",
-        "owner": "EU Shield",
-        "question_id": "115129",
-        "question_title": "Should mobile app preferences be considered personal data under GDPR?",
-        "score": 15
-      },
-      {
-        "answer_created": "2026-07-17T19:15:56Z",
-        "answer_id": "115117",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115117",
-        "owner": "Therac",
-        "question_id": "115110",
-        "question_title": "Niger just banned the A in LGBTQIA+. In practice, what does this mean and what exactly is banned?",
-        "score": 22
       }
     ],
     "known": {
@@ -2818,9 +2819,11 @@
       "117027": "2026-11-20T03:15:17.995541Z",
       "117039": "2026-11-25T12:55:27.999092Z",
       "117043": "2026-11-25T12:55:27.999092Z",
-      "117064": "2026-12-02T10:53:21.310261Z"
+      "117064": "2026-12-02T10:53:21.310261Z",
+      "117081": "2026-12-04T08:37:30.051901Z",
+      "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "math-high-score": {
     "entries": [
@@ -3487,10 +3490,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-03T20:16:58Z",
+        "answer_id": "518402",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://mathoverflow.net/a/518402",
+        "owner": "Adam P. Goucher",
+        "question_id": "518288",
+        "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-08-12T03:12:22Z",
+        "answer_id": "514167",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://mathoverflow.net/a/514167",
+        "owner": "Zhenhua Liu",
+        "question_id": "298600",
+        "question_title": "PhD dissertations that solve an established open problem",
+        "score": 10
+      },
       {
         "answer_created": "2026-10-06T23:03:17Z",
         "answer_id": "515781",
@@ -3509,7 +3532,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "518347",
         "question_title": "Belief in some fragment of ZFC but not its entirety",
-        "score": 23
+        "score": 22
       },
       {
         "answer_created": "2026-11-30T02:07:59Z",
@@ -3619,7 +3642,7 @@
         "owner": "Alessandro Della Corte",
         "question_id": "518147",
         "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-11-24T10:05:14Z",
@@ -3629,7 +3652,7 @@
         "owner": "Jonny Evans",
         "question_id": "518147",
         "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
-        "score": 35
+        "score": 36
       },
       {
         "answer_created": "2026-11-23T14:16:54Z",
@@ -3819,7 +3842,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 43
+        "score": 44
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -4470,26 +4493,6 @@
         "question_id": "516305",
         "question_title": "Resplendency vs recursive saturation in models of PA",
         "score": 12
-      },
-      {
-        "answer_created": "2026-10-22T23:31:26Z",
-        "answer_id": "516296",
-        "first_seen": "2026-10-23T18:21:41.590960Z",
-        "link": "https://mathoverflow.net/a/516296",
-        "owner": "R\u00e5ttkungen",
-        "question_id": "516294",
-        "question_title": "Fox ideals are invariant under automorphisms reference request",
-        "score": 15
-      },
-      {
-        "answer_created": "2026-10-22T23:21:12Z",
-        "answer_id": "516295",
-        "first_seen": "2026-10-23T18:21:41.590960Z",
-        "link": "https://mathoverflow.net/a/516295",
-        "owner": "Pace Nielsen",
-        "question_id": "516292",
-        "question_title": "Determine if there are infinite prime pairs $(p, q)$, such that $p^2+q^2$ is prime",
-        "score": 12
       }
     ],
     "known": {
@@ -4872,6 +4875,7 @@
       "514130": "2026-09-11T17:43:24.207171Z",
       "514138": "2026-09-11T16:35:49.698347Z",
       "514149": "2026-09-11T17:43:24.207171Z",
+      "514167": "2026-12-04T08:37:30.051901Z",
       "514184": "2026-09-11T16:35:49.698347Z",
       "514185": "2026-09-11T17:43:24.207171Z",
       "514187": "2026-09-11T16:35:49.698347Z",
@@ -5168,9 +5172,10 @@
       "518225": "2026-11-26T23:54:37.025445Z",
       "518309": "2026-11-30T08:34:23.017759Z",
       "518316": "2026-12-01T11:50:57.123782Z",
-      "518351": "2026-12-02T10:53:21.310261Z"
+      "518351": "2026-12-02T10:53:21.310261Z",
+      "518402": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5320,7 +5325,7 @@
       "143156": "2026-11-09T17:29:14.133890Z",
       "143198": "2026-11-13T22:37:49.098737Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6461,7 +6466,7 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6512,10 +6517,30 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-02T04:53:41Z",
+        "answer_id": "307679",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://scifi.stackexchange.com/a/307679",
+        "owner": "Taladris",
+        "question_id": "307678",
+        "question_title": "What movies should I watch before Avengers: Doomsday?",
+        "score": 12
+      },
+      {
+        "answer_created": "2026-11-29T03:27:22Z",
+        "answer_id": "307647",
+        "first_seen": "2026-12-04T08:37:30.051901Z",
+        "link": "https://scifi.stackexchange.com/a/307647",
+        "owner": "gowenfawr",
+        "question_id": "307635",
+        "question_title": "Pulpy sci-fi novel with spacecraft duels, contact telepathy, and a genetically selective poison",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-01T22:06:39Z",
         "answer_id": "307675",
@@ -6524,7 +6549,7 @@
         "owner": "Dragan Milosevic",
         "question_id": "307668",
         "question_title": "Short story: Young couple behind on rent, landlord Drake, time rift on stairwell leading to a prehistoric lake with club-throwing little men",
-        "score": 16
+        "score": 18
       },
       {
         "answer_created": "2026-12-01T17:00:38Z",
@@ -6534,7 +6559,7 @@
         "owner": "soumyajyoti mukherjee",
         "question_id": "307658",
         "question_title": "I'm looking for a Scifi standalone book where at the end the FTL stops working",
-        "score": 17
+        "score": 20
       },
       {
         "answer_created": "2026-11-27T20:58:29Z",
@@ -6554,7 +6579,7 @@
         "owner": "user14111",
         "question_id": "307663",
         "question_title": "Each successive attacker is a more sophisticated creature/mutation than the last, adapting to overcome the crew's defenses",
-        "score": 20
+        "score": 22
       },
       {
         "answer_created": "2026-11-30T20:09:15Z",
@@ -6564,7 +6589,7 @@
         "owner": "\u041c\u0430\u043a\u0441\u0438\u043c \u0417\u0430\u0438\u043a\u0438\u043d",
         "question_id": "307655",
         "question_title": "Science fiction story about a ship's AI that spent centuries rebuilding a destroyed spaceship and trying to resurrect its crew",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-11-28T09:04:24Z",
@@ -7495,26 +7520,6 @@
         "question_id": "305722",
         "question_title": "Do the comics ever address how much Green Lanterns get paid?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-08-24T16:41:06Z",
-        "answer_id": "305724",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305724",
-        "owner": "Dan Efran",
-        "question_id": "305723",
-        "question_title": "What is the earliest example of a comic book superhero emotionally struggling with having killed another person?",
-        "score": 14
-      },
-      {
-        "answer_created": "2026-08-23T12:39:44Z",
-        "answer_id": "305713",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305713",
-        "owner": "Yaroslav  Kornachevskyi",
-        "question_id": "305712",
-        "question_title": "Two aliens and a metaphorical prospector",
-        "score": 21
       }
     ],
     "known": {
@@ -7687,13 +7692,15 @@
       "307611": "2026-11-29T00:39:23.857358Z",
       "307626": "2026-12-03T13:25:22.999535Z",
       "307630": "2026-11-30T08:34:23.017759Z",
+      "307647": "2026-12-04T08:37:30.051901Z",
       "307648": "2026-11-29T17:51:24.530443Z",
       "307661": "2026-12-02T10:53:21.310261Z",
       "307666": "2026-12-02T10:53:21.310261Z",
       "307670": "2026-12-03T13:25:22.999535Z",
-      "307675": "2026-12-03T13:25:22.999535Z"
+      "307675": "2026-12-03T13:25:22.999535Z",
+      "307679": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "space-high-score": {
     "entries": [
@@ -8228,7 +8235,7 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8240,7 +8247,7 @@
         "owner": "Escaped dental patient.",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 5
+        "score": 12
       },
       {
         "answer_created": "2026-12-02T18:27:50Z",
@@ -8250,7 +8257,7 @@
         "owner": "g s",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-12-02T18:13:04Z",
@@ -8260,7 +8267,7 @@
         "owner": "Navicula",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 17
+        "score": 23
       },
       {
         "answer_created": "2026-11-30T16:54:08Z",
@@ -8440,7 +8447,7 @@
         "owner": "Chronocidal",
         "question_id": "275102",
         "question_title": "How does my fictional organization get itself out of this legal pickle?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-21T03:18:32Z",
@@ -9587,6 +9594,6 @@
       "276180": "2026-12-03T13:25:22.999535Z",
       "276181": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-03T13:25:22.999535Z"
+    "last_checked": "2026-12-04T08:37:30.051901Z"
   }
 }
