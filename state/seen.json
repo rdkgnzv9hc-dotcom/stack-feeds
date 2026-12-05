@@ -89,7 +89,7 @@
         "owner": "Buffy",
         "question_id": "229173",
         "question_title": "Is it appropriate to link to explainer videos in a journal submission cover letter?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-24T19:53:11Z",
@@ -109,7 +109,7 @@
         "owner": "Buffy",
         "question_id": "229161",
         "question_title": "Can you keep doing postdocs forever and finally get a permament position, or do some unlucky people never land one?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-24T20:08:25Z",
@@ -119,7 +119,7 @@
         "owner": "paul garrett",
         "question_id": "229161",
         "question_title": "Can you keep doing postdocs forever and finally get a permament position, or do some unlucky people never land one?",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-11-06T14:52:05Z",
@@ -1171,7 +1171,7 @@
       "229230": "2026-12-04T08:37:30.051901Z",
       "229232": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "history-high-score": {
     "entries": [
@@ -1332,7 +1332,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1702,7 +1702,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "law-high-score": {
     "entries": [
@@ -2823,7 +2823,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "math-high-score": {
     "entries": [
@@ -3490,7 +3490,7 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3512,7 +3512,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -3542,7 +3542,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "518347",
         "question_title": "Belief in some fragment of ZFC but not its entirety",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-11-30T02:07:59Z",
@@ -5176,7 +5176,7 @@
       "518378": "2026-12-04T17:58:05.728156Z",
       "518402": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5326,7 +5326,7 @@
       "143156": "2026-11-09T17:29:14.133890Z",
       "143198": "2026-11-13T22:37:49.098737Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6467,7 +6467,7 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6518,7 +6518,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6540,7 +6540,7 @@
         "owner": "Taladris",
         "question_id": "307678",
         "question_title": "What movies should I watch before Avengers: Doomsday?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-11-29T03:27:22Z",
@@ -6590,7 +6590,7 @@
         "owner": "user14111",
         "question_id": "307663",
         "question_title": "Each successive attacker is a more sophisticated creature/mutation than the last, adapting to overcome the crew's defenses",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-11-30T20:09:15Z",
@@ -7702,7 +7702,7 @@
       "307679": "2026-12-04T08:37:30.051901Z",
       "307698": "2026-12-04T17:58:05.728156Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "space-high-score": {
     "entries": [
@@ -8237,7 +8237,7 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9598,6 +9598,6 @@
       "276183": "2026-12-05T00:58:08.887283Z",
       "276184": "2026-12-05T00:58:08.887283Z"
     },
-    "last_checked": "2026-12-05T00:58:08.887283Z"
+    "last_checked": "2026-12-05T09:04:32.407000Z"
   }
 }
