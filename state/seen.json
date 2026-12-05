@@ -1171,7 +1171,7 @@
       "229230": "2026-12-04T08:37:30.051901Z",
       "229232": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "history-high-score": {
     "entries": [
@@ -1332,7 +1332,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1702,7 +1702,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "law-high-score": {
     "entries": [
@@ -2823,7 +2823,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "math-high-score": {
     "entries": [
@@ -3490,7 +3490,7 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3512,7 +3512,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 14
+        "score": 16
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -5176,10 +5176,20 @@
       "518378": "2026-12-04T17:58:05.728156Z",
       "518402": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "philosophy-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-03T15:58:12Z",
+        "answer_id": "144986",
+        "first_seen": "2026-12-05T17:59:05.204852Z",
+        "link": "https://philosophy.stackexchange.com/a/144986",
+        "owner": "Ilmari Karonen",
+        "question_id": "144937",
+        "question_title": "What can differences in Wikipedia's first-link networks tell us about a culture's conceptual scheme?",
+        "score": 17
+      },
       {
         "answer_created": "2026-11-09T13:51:55Z",
         "answer_id": "143198",
@@ -5324,9 +5334,10 @@
       "142664": "2026-10-21T23:19:36.332792Z",
       "142773": "2026-10-23T18:21:41.590960Z",
       "143156": "2026-11-09T17:29:14.133890Z",
-      "143198": "2026-11-13T22:37:49.098737Z"
+      "143198": "2026-11-13T22:37:49.098737Z",
+      "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6467,7 +6478,7 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6518,7 +6529,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6530,7 +6541,7 @@
         "owner": "Valorum",
         "question_id": "307697",
         "question_title": "Why did Solvej Balle's \"On the Calculation of Volume\" win this plaudit?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-02T04:53:41Z",
@@ -7702,7 +7713,7 @@
       "307679": "2026-12-04T08:37:30.051901Z",
       "307698": "2026-12-04T17:58:05.728156Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "space-high-score": {
     "entries": [
@@ -8237,10 +8248,20 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-04T16:55:56Z",
+        "answer_id": "276190",
+        "first_seen": "2026-12-05T17:59:05.204852Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276190",
+        "owner": "controlgroup",
+        "question_id": "276189",
+        "question_title": "DNA-altering viruses?",
+        "score": 6
+      },
       {
         "answer_created": "2026-12-03T12:29:14Z",
         "answer_id": "276184",
@@ -8249,7 +8270,7 @@
         "owner": "Trioxidane",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-03T06:44:44Z",
@@ -8289,7 +8310,7 @@
         "owner": "Navicula",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 27
+        "score": 28
       },
       {
         "answer_created": "2026-11-30T16:54:08Z",
@@ -9230,16 +9251,6 @@
         "question_id": "274842",
         "question_title": "How do the Guestarians know?",
         "score": 7
-      },
-      {
-        "answer_created": "2026-10-27T12:44:01Z",
-        "answer_id": "274869",
-        "first_seen": "2026-10-28T08:32:23.417089Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274869",
-        "owner": "Trioxidane",
-        "question_id": "274840",
-        "question_title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
-        "score": 7
       }
     ],
     "known": {
@@ -9596,8 +9607,9 @@
       "276180": "2026-12-03T13:25:22.999535Z",
       "276181": "2026-12-03T13:25:22.999535Z",
       "276183": "2026-12-05T00:58:08.887283Z",
-      "276184": "2026-12-05T00:58:08.887283Z"
+      "276184": "2026-12-05T00:58:08.887283Z",
+      "276190": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-05T09:04:32.407000Z"
+    "last_checked": "2026-12-05T17:59:05.204852Z"
   }
 }
