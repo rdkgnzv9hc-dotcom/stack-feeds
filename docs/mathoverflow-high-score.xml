@@ -5,13 +5,20 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:04:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:32:49 +0000</lastBuildDate>
     <item>
       <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 13</title>
+      <link>https://mathoverflow.net/a/518456</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518456</guid>
+      <pubDate>Sun, 06 Dec 2026 07:32:49 +0000</pubDate>
+      <description>Answer by Gerry Myerson. Score when last checked: 13. Originally posted: 2026-12-05T21:40:24Z.</description>
+    </item>
+    <item>
+      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 18</title>
       <link>https://mathoverflow.net/a/518452</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518452</guid>
       <pubDate>Sun, 06 Dec 2026 00:04:47 +0000</pubDate>
-      <description>Answer by Philip Weiss. Score when last checked: 13. Originally posted: 2026-12-05T19:42:52Z.</description>
+      <description>Answer by Philip Weiss. Score when last checked: 18. Originally posted: 2026-12-05T19:42:52Z.</description>
     </item>
     <item>
       <title>Graphs with dice — answer reached score 14</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:516364</guid>
       <pubDate>Sun, 25 Oct 2026 22:33:18 +0000</pubDate>
       <description>Answer by Stanley Yao Xiao. Score when last checked: 15. Originally posted: 2026-10-24T20:32:26Z.</description>
-    </item>
-    <item>
-      <title>Applications of the $\operatorname{li}(x)$ function besides $\pi(x)$ — answer reached score 17</title>
-      <link>https://mathoverflow.net/a/516226</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:516226</guid>
-      <pubDate>Sat, 24 Oct 2026 20:49:54 +0000</pubDate>
-      <description>Answer by Carlo Beenakker. Score when last checked: 17. Originally posted: 2026-10-21T10:03:27Z.</description>
     </item>
   </channel>
 </rss>
