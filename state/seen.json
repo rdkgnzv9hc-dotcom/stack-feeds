@@ -1172,7 +1172,7 @@
       "229232": "2026-12-03T13:25:22.999535Z",
       "229245": "2026-12-06T17:09:12.224575Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "history-high-score": {
     "entries": [
@@ -1333,7 +1333,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1703,7 +1703,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "law-high-score": {
     "entries": [
@@ -2824,7 +2824,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "math-high-score": {
     "entries": [
@@ -3491,10 +3491,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-06T01:22:03Z",
+        "answer_id": "518461",
+        "first_seen": "2026-12-06T23:22:19.728018Z",
+        "link": "https://mathoverflow.net/a/518461",
+        "owner": "Benjamin Steinberg",
+        "question_id": "518451",
+        "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-05T20:05:12Z",
         "answer_id": "518453",
@@ -3503,7 +3513,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-10-07T14:59:06Z",
@@ -3523,7 +3533,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 18
+        "score": 21
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3533,7 +3543,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 20
+        "score": 30
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -4484,16 +4494,6 @@
         "question_id": "516336",
         "question_title": "Are there AI-generated mathematical papers devoted to developing a general theory rather than solving a specific problem?",
         "score": 14
-      },
-      {
-        "answer_created": "2026-10-23T20:38:06Z",
-        "answer_id": "516335",
-        "first_seen": "2026-10-26T19:19:29.537291Z",
-        "link": "https://mathoverflow.net/a/516335",
-        "owner": "Sanchayan Dutta",
-        "question_id": "516212",
-        "question_title": "Applications of the $\\operatorname{li}(x)$ function besides $\\pi(x)$",
-        "score": 11
       }
     ],
     "known": {
@@ -5179,9 +5179,10 @@
       "518402": "2026-12-04T08:37:30.051901Z",
       "518452": "2026-12-06T00:04:47.903923Z",
       "518453": "2026-12-06T17:09:12.224575Z",
-      "518456": "2026-12-06T07:32:49.087124Z"
+      "518456": "2026-12-06T07:32:49.087124Z",
+      "518461": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5342,10 +5343,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-06T11:32:12Z",
+        "answer_id": "879141",
+        "first_seen": "2026-12-06T23:22:19.728018Z",
+        "link": "https://physics.stackexchange.com/a/879141",
+        "owner": "Steeven",
+        "question_id": "879140",
+        "question_title": "Why does it always take exactly 12 minutes to cook rice?",
+        "score": 10
+      },
       {
         "answer_created": "2026-11-29T14:16:07Z",
         "answer_id": "879024",
@@ -6335,16 +6346,6 @@
         "question_id": "874472",
         "question_title": "Is it more natural to think of the current density differential form $J$ as a 1-form or a $(D-1)$-form?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-07-23T19:23:18Z",
-        "answer_id": "874459",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874459",
-        "owner": "N\u00edck",
-        "question_id": "874457",
-        "question_title": "Could an empty universe have a bumpy spacetime?",
-        "score": 10
       }
     ],
     "known": {
@@ -6481,9 +6482,10 @@
       "879001": "2026-12-02T10:53:21.310261Z",
       "879004": "2026-11-30T08:34:23.017759Z",
       "879024": "2026-12-03T13:25:22.999535Z",
-      "879028": "2026-11-30T08:34:23.017759Z"
+      "879028": "2026-11-30T08:34:23.017759Z",
+      "879141": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6534,10 +6536,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-05T13:37:50Z",
+        "answer_id": "307714",
+        "first_seen": "2026-12-06T23:22:19.728018Z",
+        "link": "https://scifi.stackexchange.com/a/307714",
+        "owner": "Andrew",
+        "question_id": "307710",
+        "question_title": "Novella or serial story from the late 70s\u201380s about a genetically engineered sheriff on a planet that adopted old American West culture",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-03T23:21:47Z",
         "answer_id": "307698",
@@ -7527,16 +7539,6 @@
         "question_id": "305746",
         "question_title": "Origin of this guide to which Dune books a reader would like",
         "score": 25
-      },
-      {
-        "answer_created": "2026-08-25T06:21:45Z",
-        "answer_id": "305737",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305737",
-        "owner": "J-J-J",
-        "question_id": "305722",
-        "question_title": "Do the comics ever address how much Green Lanterns get paid?",
-        "score": 11
       }
     ],
     "known": {
@@ -7716,9 +7718,10 @@
       "307670": "2026-12-03T13:25:22.999535Z",
       "307675": "2026-12-03T13:25:22.999535Z",
       "307679": "2026-12-04T08:37:30.051901Z",
-      "307698": "2026-12-04T17:58:05.728156Z"
+      "307698": "2026-12-04T17:58:05.728156Z",
+      "307714": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "space-high-score": {
     "entries": [
@@ -8253,7 +8256,7 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9616,6 +9619,6 @@
       "276190": "2026-12-05T17:59:05.204852Z",
       "276191": "2026-12-06T00:04:47.903923Z"
     },
-    "last_checked": "2026-12-06T17:09:12.224575Z"
+    "last_checked": "2026-12-06T23:22:19.728018Z"
   }
 }

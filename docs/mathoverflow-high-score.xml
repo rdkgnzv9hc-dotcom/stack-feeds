@@ -5,13 +5,20 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:09:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:22:19 +0000</lastBuildDate>
     <item>
-      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 11</title>
+      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/518461</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518461</guid>
+      <pubDate>Sun, 06 Dec 2026 23:22:19 +0000</pubDate>
+      <description>Answer by Benjamin Steinberg. Score when last checked: 10. Originally posted: 2026-12-06T01:22:03Z.</description>
+    </item>
+    <item>
+      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 13</title>
       <link>https://mathoverflow.net/a/518453</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518453</guid>
       <pubDate>Sun, 06 Dec 2026 17:09:12 +0000</pubDate>
-      <description>Answer by Philip Weiss. Score when last checked: 11. Originally posted: 2026-12-05T20:05:12Z.</description>
+      <description>Answer by Philip Weiss. Score when last checked: 13. Originally posted: 2026-12-05T20:05:12Z.</description>
     </item>
     <item>
       <title>Large and Larger Sieve- Why Sieve — answer reached score 10</title>
@@ -21,18 +28,18 @@
       <description>Answer by Anurag Sahay. Score when last checked: 10. Originally posted: 2026-10-07T14:59:06Z.</description>
     </item>
     <item>
-      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 18</title>
+      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 21</title>
       <link>https://mathoverflow.net/a/518456</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518456</guid>
       <pubDate>Sun, 06 Dec 2026 07:32:49 +0000</pubDate>
-      <description>Answer by Gerry Myerson. Score when last checked: 18. Originally posted: 2026-12-05T21:40:24Z.</description>
+      <description>Answer by Gerry Myerson. Score when last checked: 21. Originally posted: 2026-12-05T21:40:24Z.</description>
     </item>
     <item>
-      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 20</title>
+      <title>Which algebraic structures have surprisingly complicated identity elements? — answer reached score 30</title>
       <link>https://mathoverflow.net/a/518452</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518452</guid>
       <pubDate>Sun, 06 Dec 2026 00:04:47 +0000</pubDate>
-      <description>Answer by Philip Weiss. Score when last checked: 20. Originally posted: 2026-12-05T19:42:52Z.</description>
+      <description>Answer by Philip Weiss. Score when last checked: 30. Originally posted: 2026-12-05T19:42:52Z.</description>
     </item>
     <item>
       <title>Graphs with dice — answer reached score 14</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:516338</guid>
       <pubDate>Mon, 26 Oct 2026 19:19:29 +0000</pubDate>
       <description>Answer by Matt F.. Score when last checked: 14. Originally posted: 2026-10-23T23:30:58Z.</description>
-    </item>
-    <item>
-      <title>Applications of the $\operatorname{li}(x)$ function besides $\pi(x)$ — answer reached score 11</title>
-      <link>https://mathoverflow.net/a/516335</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:516335</guid>
-      <pubDate>Mon, 26 Oct 2026 19:19:29 +0000</pubDate>
-      <description>Answer by Sanchayan Dutta. Score when last checked: 11. Originally posted: 2026-10-23T20:38:06Z.</description>
     </item>
   </channel>
 </rss>
