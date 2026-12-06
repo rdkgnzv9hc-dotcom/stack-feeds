@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-04T00:07:57Z",
+        "answer_id": "229245",
+        "first_seen": "2026-12-06T17:09:12.224575Z",
+        "link": "https://academia.stackexchange.com/a/229245",
+        "owner": "niemc",
+        "question_id": "229241",
+        "question_title": "How do I physically and mentally make myself sit down and study?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-02T01:47:05Z",
         "answer_id": "229230",
         "first_seen": "2026-12-04T08:37:30.051901Z",
@@ -990,16 +1000,6 @@
         "question_id": "227633",
         "question_title": "Temporarily leaving to observe the changes in the field?",
         "score": 40
-      },
-      {
-        "answer_created": "2026-08-29T12:02:03Z",
-        "answer_id": "227590",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227590",
-        "owner": "Buffy",
-        "question_id": "227587",
-        "question_title": "Is it moral to use an LLM to assist proofs in a math/stats PhD dissertation?",
-        "score": 13
       }
     ],
     "known": {
@@ -1169,9 +1169,10 @@
       "229222": "2026-12-03T13:25:22.999535Z",
       "229224": "2026-12-03T13:25:22.999535Z",
       "229230": "2026-12-04T08:37:30.051901Z",
-      "229232": "2026-12-03T13:25:22.999535Z"
+      "229232": "2026-12-03T13:25:22.999535Z",
+      "229245": "2026-12-06T17:09:12.224575Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "history-high-score": {
     "entries": [
@@ -1332,7 +1333,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1702,7 +1703,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "law-high-score": {
     "entries": [
@@ -2823,7 +2824,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "math-high-score": {
     "entries": [
@@ -3490,10 +3491,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-05T20:05:12Z",
+        "answer_id": "518453",
+        "first_seen": "2026-12-06T17:09:12.224575Z",
+        "link": "https://mathoverflow.net/a/518453",
+        "owner": "Philip Weiss",
+        "question_id": "518451",
+        "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
+        "score": 11
+      },
+      {
+        "answer_created": "2026-10-07T14:59:06Z",
+        "answer_id": "515805",
+        "first_seen": "2026-12-06T17:09:12.224575Z",
+        "link": "https://mathoverflow.net/a/515805",
+        "owner": "Anurag Sahay",
+        "question_id": "515769",
+        "question_title": "Large and Larger Sieve- Why Sieve",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-05T21:40:24Z",
         "answer_id": "518456",
@@ -3502,7 +3523,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 13
+        "score": 18
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3512,7 +3533,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 18
+        "score": 20
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -3532,7 +3553,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -4473,26 +4494,6 @@
         "question_id": "516212",
         "question_title": "Applications of the $\\operatorname{li}(x)$ function besides $\\pi(x)$",
         "score": 11
-      },
-      {
-        "answer_created": "2026-10-25T16:54:43Z",
-        "answer_id": "516391",
-        "first_seen": "2026-10-26T13:08:34.566804Z",
-        "link": "https://mathoverflow.net/a/516391",
-        "owner": "Michel Hua",
-        "question_id": "312660",
-        "question_title": "Grothendieck letter to Jun-Ichi Yamashita on tame topology",
-        "score": 13
-      },
-      {
-        "answer_created": "2026-10-24T20:32:26Z",
-        "answer_id": "516364",
-        "first_seen": "2026-10-25T22:33:18.209572Z",
-        "link": "https://mathoverflow.net/a/516364",
-        "owner": "Stanley Yao Xiao",
-        "question_id": "516363",
-        "question_title": "Are there infinitely many $x, y \\in \\mathbb{N}$ such that $x^3+y^5$ is a prime?",
-        "score": 15
       }
     ],
     "known": {
@@ -5041,6 +5042,7 @@
       "515781": "2026-12-03T13:25:22.999535Z",
       "515791": "2026-10-08T00:40:26.151510Z",
       "515797": "2026-10-07T15:40:44.107584Z",
+      "515805": "2026-12-06T17:09:12.224575Z",
       "515826": "2026-10-08T13:34:49.601083Z",
       "515832": "2026-10-08T07:33:52.773061Z",
       "515840": "2026-10-10T07:29:58.906895Z",
@@ -5176,9 +5178,10 @@
       "518378": "2026-12-04T17:58:05.728156Z",
       "518402": "2026-12-04T08:37:30.051901Z",
       "518452": "2026-12-06T00:04:47.903923Z",
+      "518453": "2026-12-06T17:09:12.224575Z",
       "518456": "2026-12-06T07:32:49.087124Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5339,7 +5342,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6480,7 +6483,7 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6531,7 +6534,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6693,7 +6696,7 @@
         "owner": "Andrew",
         "question_id": "307570",
         "question_title": "Short story about barbarians destroying civilized planets and a polite human world that rewinds time",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-11-22T18:44:02Z",
@@ -7715,7 +7718,7 @@
       "307679": "2026-12-04T08:37:30.051901Z",
       "307698": "2026-12-04T17:58:05.728156Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "space-high-score": {
     "entries": [
@@ -8250,7 +8253,7 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8262,7 +8265,7 @@
         "owner": "JBH",
         "question_id": "276189",
         "question_title": "DNA-altering viruses?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-04T16:55:56Z",
@@ -8272,7 +8275,7 @@
         "owner": "controlgroup",
         "question_id": "276189",
         "question_title": "DNA-altering viruses?",
-        "score": 8
+        "score": 11
       },
       {
         "answer_created": "2026-12-03T12:29:14Z",
@@ -9613,6 +9616,6 @@
       "276190": "2026-12-05T17:59:05.204852Z",
       "276191": "2026-12-06T00:04:47.903923Z"
     },
-    "last_checked": "2026-12-06T07:32:49.087124Z"
+    "last_checked": "2026-12-06T17:09:12.224575Z"
   }
 }
