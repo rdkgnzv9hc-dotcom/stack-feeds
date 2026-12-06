@@ -1171,7 +1171,7 @@
       "229230": "2026-12-04T08:37:30.051901Z",
       "229232": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "history-high-score": {
     "entries": [
@@ -1332,7 +1332,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1702,7 +1702,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "law-high-score": {
     "entries": [
@@ -2823,7 +2823,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "math-high-score": {
     "entries": [
@@ -3490,10 +3490,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-05T19:42:52Z",
+        "answer_id": "518452",
+        "first_seen": "2026-12-06T00:04:47.903923Z",
+        "link": "https://mathoverflow.net/a/518452",
+        "owner": "Philip Weiss",
+        "question_id": "518451",
+        "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
+        "score": 13
+      },
       {
         "answer_created": "2026-12-02T20:15:11Z",
         "answer_id": "518378",
@@ -4483,16 +4493,6 @@
         "question_id": "516212",
         "question_title": "Applications of the $\\operatorname{li}(x)$ function besides $\\pi(x)$",
         "score": 17
-      },
-      {
-        "answer_created": "2026-10-23T10:10:26Z",
-        "answer_id": "516318",
-        "first_seen": "2026-10-24T11:00:33.667313Z",
-        "link": "https://mathoverflow.net/a/516318",
-        "owner": "Alex Elzenaar",
-        "question_id": "516302",
-        "question_title": "Exceptional surgeries on figure eight knot (Section 4.8 of Thurston's notes)",
-        "score": 11
       }
     ],
     "known": {
@@ -5174,9 +5174,10 @@
       "518316": "2026-12-01T11:50:57.123782Z",
       "518351": "2026-12-02T10:53:21.310261Z",
       "518378": "2026-12-04T17:58:05.728156Z",
-      "518402": "2026-12-04T08:37:30.051901Z"
+      "518402": "2026-12-04T08:37:30.051901Z",
+      "518452": "2026-12-06T00:04:47.903923Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5337,7 +5338,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6478,7 +6479,7 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6529,7 +6530,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7713,7 +7714,7 @@
       "307679": "2026-12-04T08:37:30.051901Z",
       "307698": "2026-12-04T17:58:05.728156Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "space-high-score": {
     "entries": [
@@ -7845,7 +7846,7 @@
         "owner": "J\u00f6rg W Mittag",
         "question_id": "70748",
         "question_title": "What spacecraft are using the 2026 Mars launch window?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-10-13T15:50:26Z",
@@ -8248,10 +8249,20 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-05T06:15:47Z",
+        "answer_id": "276191",
+        "first_seen": "2026-12-06T00:04:47.903923Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276191",
+        "owner": "JBH",
+        "question_id": "276189",
+        "question_title": "DNA-altering viruses?",
+        "score": 6
+      },
       {
         "answer_created": "2026-12-04T16:55:56Z",
         "answer_id": "276190",
@@ -8260,7 +8271,7 @@
         "owner": "controlgroup",
         "question_id": "276189",
         "question_title": "DNA-altering viruses?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-03T12:29:14Z",
@@ -8270,7 +8281,7 @@
         "owner": "Trioxidane",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-03T06:44:44Z",
@@ -8310,7 +8321,7 @@
         "owner": "Navicula",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 28
+        "score": 29
       },
       {
         "answer_created": "2026-11-30T16:54:08Z",
@@ -9241,16 +9252,6 @@
         "question_id": "274840",
         "question_title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
         "score": 7
-      },
-      {
-        "answer_created": "2026-10-27T13:23:38Z",
-        "answer_id": "274872",
-        "first_seen": "2026-10-28T08:32:23.417089Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274872",
-        "owner": "Trioxidane",
-        "question_id": "274842",
-        "question_title": "How do the Guestarians know?",
-        "score": 7
       }
     ],
     "known": {
@@ -9608,8 +9609,9 @@
       "276181": "2026-12-03T13:25:22.999535Z",
       "276183": "2026-12-05T00:58:08.887283Z",
       "276184": "2026-12-05T00:58:08.887283Z",
-      "276190": "2026-12-05T17:59:05.204852Z"
+      "276190": "2026-12-05T17:59:05.204852Z",
+      "276191": "2026-12-06T00:04:47.903923Z"
     },
-    "last_checked": "2026-12-05T17:59:05.204852Z"
+    "last_checked": "2026-12-06T00:04:47.903923Z"
   }
 }
