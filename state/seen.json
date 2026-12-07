@@ -1172,7 +1172,7 @@
       "229232": "2026-12-03T13:25:22.999535Z",
       "229245": "2026-12-06T17:09:12.224575Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "history-high-score": {
     "entries": [
@@ -1333,7 +1333,7 @@
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1703,7 +1703,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "law-high-score": {
     "entries": [
@@ -2824,7 +2824,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "math-high-score": {
     "entries": [
@@ -3491,7 +3491,7 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3503,7 +3503,7 @@
         "owner": "Benjamin Steinberg",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-05T20:05:12Z",
@@ -3533,7 +3533,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3543,7 +3543,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 30
+        "score": 31
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -5182,7 +5182,7 @@
       "518456": "2026-12-06T07:32:49.087124Z",
       "518461": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5343,7 +5343,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5355,7 +5355,7 @@
         "owner": "Steeven",
         "question_id": "879140",
         "question_title": "Why does it always take exactly 12 minutes to cook rice?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-29T14:16:07Z",
@@ -5425,7 +5425,7 @@
         "owner": "BowlOfRed",
         "question_id": "878869",
         "question_title": "Why does my phone get warm while it is charging?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-20T15:23:46Z",
@@ -6485,7 +6485,7 @@
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6497,7 +6497,7 @@
         "owner": "James K",
         "question_id": "95165",
         "question_title": "What's the Fabian Society, what does it stand for and how much power does it wield?",
-        "score": 30
+        "score": 31
       },
       {
         "answer_created": "2026-10-07T03:07:35Z",
@@ -6536,10 +6536,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-04T10:15:41Z",
+        "answer_id": "307704",
+        "first_seen": "2026-12-07T08:11:14.951243Z",
+        "link": "https://scifi.stackexchange.com/a/307704",
+        "owner": "Binary Worrier",
+        "question_id": "307703",
+        "question_title": "Why couldn't Tim continue visiting his father after his third child was born?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-05T13:37:50Z",
         "answer_id": "307714",
@@ -6567,7 +6577,7 @@
         "link": "https://scifi.stackexchange.com/a/307679",
         "owner": "Taladris",
         "question_id": "307678",
-        "question_title": "What movies should I watch before Avengers: Doomsday?",
+        "question_title": "What movies and TV shows should I watch before Avengers: Doomsday?",
         "score": 14
       },
       {
@@ -7529,16 +7539,6 @@
         "question_id": "305764",
         "question_title": "Was the submarine carrier of the Ulysses bigger than the SS Great Eastern?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-08-26T19:24:02Z",
-        "answer_id": "305758",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305758",
-        "owner": "J-J-J",
-        "question_id": "305746",
-        "question_title": "Origin of this guide to which Dune books a reader would like",
-        "score": 25
       }
     ],
     "known": {
@@ -7719,9 +7719,10 @@
       "307675": "2026-12-03T13:25:22.999535Z",
       "307679": "2026-12-04T08:37:30.051901Z",
       "307698": "2026-12-04T17:58:05.728156Z",
+      "307704": "2026-12-07T08:11:14.951243Z",
       "307714": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "space-high-score": {
     "entries": [
@@ -8256,7 +8257,7 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8268,7 +8269,7 @@
         "owner": "JBH",
         "question_id": "276189",
         "question_title": "DNA-altering viruses?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-04T16:55:56Z",
@@ -8278,7 +8279,7 @@
         "owner": "controlgroup",
         "question_id": "276189",
         "question_title": "DNA-altering viruses?",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-12-03T12:29:14Z",
@@ -9619,6 +9620,6 @@
       "276190": "2026-12-05T17:59:05.204852Z",
       "276191": "2026-12-06T00:04:47.903923Z"
     },
-    "last_checked": "2026-12-06T23:22:19.728018Z"
+    "last_checked": "2026-12-07T08:11:14.951243Z"
   }
 }
