@@ -2,6 +2,26 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-06T22:15:10Z",
+        "answer_id": "229260",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://academia.stackexchange.com/a/229260",
+        "owner": "Anyon",
+        "question_id": "229258",
+        "question_title": "Should hiring or tenure committees expect researchers to respond to AI-generated claims of errors in their work?",
+        "score": 11
+      },
+      {
+        "answer_created": "2026-12-06T19:42:28Z",
+        "answer_id": "229257",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://academia.stackexchange.com/a/229257",
+        "owner": "Buffy",
+        "question_id": "229256",
+        "question_title": "How to meet people at scientific conferences?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-04T00:07:57Z",
         "answer_id": "229245",
         "first_seen": "2026-12-06T17:09:12.224575Z",
@@ -49,7 +69,7 @@
         "owner": "Wrzlprmft",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-01T13:30:41Z",
@@ -980,26 +1000,6 @@
         "question_id": "227635",
         "question_title": "Checking AI use in mathematical publishing",
         "score": 11
-      },
-      {
-        "answer_created": "2026-09-09T13:11:22Z",
-        "answer_id": "227636",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227636",
-        "owner": "Ainsley H.",
-        "question_id": "227633",
-        "question_title": "Temporarily leaving to observe the changes in the field?",
-        "score": 32
-      },
-      {
-        "answer_created": "2026-09-09T07:59:18Z",
-        "answer_id": "227634",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227634",
-        "owner": "niemc",
-        "question_id": "227633",
-        "question_title": "Temporarily leaving to observe the changes in the field?",
-        "score": 40
       }
     ],
     "known": {
@@ -1170,12 +1170,24 @@
       "229224": "2026-12-03T13:25:22.999535Z",
       "229230": "2026-12-04T08:37:30.051901Z",
       "229232": "2026-12-03T13:25:22.999535Z",
-      "229245": "2026-12-06T17:09:12.224575Z"
+      "229245": "2026-12-06T17:09:12.224575Z",
+      "229257": "2026-12-07T21:53:46.330292Z",
+      "229260": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "history-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-04T16:56:47Z",
+        "answer_id": "81497",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://history.stackexchange.com/a/81497",
+        "owner": "ccprog",
+        "question_id": "81495",
+        "question_title": "Where can one read Pope Urban VIII's prohibition(s) of the depictions of the Christian Trinity using three faces on one head?",
+        "score": 16
+      },
       {
         "answer_created": "2026-11-30T18:26:47Z",
         "answer_id": "81490",
@@ -1331,9 +1343,10 @@
       "80439": "2026-11-12T11:10:04.506282Z",
       "80460": "2026-11-23T21:25:08.981891Z",
       "80469": "2026-11-25T22:32:16.327433Z",
-      "81490": "2026-12-03T13:25:22.999535Z"
+      "81490": "2026-12-03T13:25:22.999535Z",
+      "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1703,7 +1716,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "law-high-score": {
     "entries": [
@@ -2824,7 +2837,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "math-high-score": {
     "entries": [
@@ -3491,10 +3504,90 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-07T18:21:46Z",
+        "answer_id": "518506",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518506",
+        "owner": "Will Sawin",
+        "question_id": "518482",
+        "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-07T14:33:49Z",
+        "answer_id": "518501",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518501",
+        "owner": "Mikhail Katz",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 11
+      },
+      {
+        "answer_created": "2026-12-07T13:21:27Z",
+        "answer_id": "518497",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518497",
+        "owner": "John Doe",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 17
+      },
+      {
+        "answer_created": "2026-12-07T10:50:57Z",
+        "answer_id": "518494",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518494",
+        "owner": "Arkada\u015f",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 19
+      },
+      {
+        "answer_created": "2026-12-07T08:41:32Z",
+        "answer_id": "518488",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518488",
+        "owner": "Joshua P. Swanson",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 28
+      },
+      {
+        "answer_created": "2026-12-07T05:53:07Z",
+        "answer_id": "518486",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518486",
+        "owner": "Timothy Chow",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 27
+      },
+      {
+        "answer_created": "2026-12-07T04:51:38Z",
+        "answer_id": "518484",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518484",
+        "owner": "Pace Nielsen",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 29
+      },
+      {
+        "answer_created": "2026-12-06T01:27:26Z",
+        "answer_id": "518462",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://mathoverflow.net/a/518462",
+        "owner": "Benjamin Steinberg",
+        "question_id": "518451",
+        "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-06T01:22:03Z",
         "answer_id": "518461",
@@ -3513,7 +3606,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 13
+        "score": 16
       },
       {
         "answer_created": "2026-10-07T14:59:06Z",
@@ -3533,7 +3626,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 22
+        "score": 26
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3543,7 +3636,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 31
+        "score": 37
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -3563,7 +3656,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -3903,7 +3996,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 44
+        "score": 45
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -4213,7 +4306,7 @@
         "owner": "Liviu Nicolaescu",
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-05T18:30:19Z",
@@ -4243,7 +4336,7 @@
         "owner": "Timothy Chow",
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-11-04T14:08:30Z",
@@ -4414,86 +4507,6 @@
         "question_id": "516470",
         "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
         "score": 31
-      },
-      {
-        "answer_created": "2026-10-20T14:55:07Z",
-        "answer_id": "516205",
-        "first_seen": "2026-10-28T16:03:05.267648Z",
-        "link": "https://mathoverflow.net/a/516205",
-        "owner": "Will Brian",
-        "question_id": "516201",
-        "question_title": "Incomparable elements in Rudin-Keisler order, is this open problem resolved?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-10-28T02:29:28Z",
-        "answer_id": "516477",
-        "first_seen": "2026-10-28T08:32:23.417089Z",
-        "link": "https://mathoverflow.net/a/516477",
-        "owner": "Timothy Chow",
-        "question_id": "516470",
-        "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
-        "score": 59
-      },
-      {
-        "answer_created": "2026-10-27T22:11:22Z",
-        "answer_id": "516472",
-        "first_seen": "2026-10-28T01:22:05.486905Z",
-        "link": "https://mathoverflow.net/a/516472",
-        "owner": "Vasily Ilin",
-        "question_id": "209927",
-        "question_title": "Next steps on formal proof of classification of finite simple groups",
-        "score": 35
-      },
-      {
-        "answer_created": "2026-10-27T17:48:05Z",
-        "answer_id": "516464",
-        "first_seen": "2026-10-27T21:19:45.735648Z",
-        "link": "https://mathoverflow.net/a/516464",
-        "owner": "arsmath",
-        "question_id": "209927",
-        "question_title": "Next steps on formal proof of classification of finite simple groups",
-        "score": 24
-      },
-      {
-        "answer_created": "2026-10-27T14:17:36Z",
-        "answer_id": "516456",
-        "first_seen": "2026-10-27T16:39:11.781044Z",
-        "link": "https://mathoverflow.net/a/516456",
-        "owner": "Bruno Martelli",
-        "question_id": "516445",
-        "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
-        "score": 21
-      },
-      {
-        "answer_created": "2026-10-27T12:36:58Z",
-        "answer_id": "516446",
-        "first_seen": "2026-10-27T16:39:11.781044Z",
-        "link": "https://mathoverflow.net/a/516446",
-        "owner": "David White",
-        "question_id": "516445",
-        "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
-        "score": 36
-      },
-      {
-        "answer_created": "2026-10-27T04:30:22Z",
-        "answer_id": "516430",
-        "first_seen": "2026-10-27T16:39:11.781044Z",
-        "link": "https://mathoverflow.net/a/516430",
-        "owner": "Timothy Chow",
-        "question_id": "515849",
-        "question_title": "Which of the results released by OpenAI went against the conventional mathematical wisdom?",
-        "score": 16
-      },
-      {
-        "answer_created": "2026-10-23T23:30:58Z",
-        "answer_id": "516338",
-        "first_seen": "2026-10-26T19:19:29.537291Z",
-        "link": "https://mathoverflow.net/a/516338",
-        "owner": "Matt F.",
-        "question_id": "516336",
-        "question_title": "Are there AI-generated mathematical papers devoted to developing a general theory rather than solving a specific problem?",
-        "score": 14
       }
     ],
     "known": {
@@ -5180,9 +5193,17 @@
       "518452": "2026-12-06T00:04:47.903923Z",
       "518453": "2026-12-06T17:09:12.224575Z",
       "518456": "2026-12-06T07:32:49.087124Z",
-      "518461": "2026-12-06T23:22:19.728018Z"
+      "518461": "2026-12-06T23:22:19.728018Z",
+      "518462": "2026-12-07T21:53:46.330292Z",
+      "518484": "2026-12-07T21:53:46.330292Z",
+      "518486": "2026-12-07T21:53:46.330292Z",
+      "518488": "2026-12-07T21:53:46.330292Z",
+      "518494": "2026-12-07T21:53:46.330292Z",
+      "518497": "2026-12-07T21:53:46.330292Z",
+      "518501": "2026-12-07T21:53:46.330292Z",
+      "518506": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5343,7 +5364,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5355,7 +5376,7 @@
         "owner": "Steeven",
         "question_id": "879140",
         "question_title": "Why does it always take exactly 12 minutes to cook rice?",
-        "score": 11
+        "score": 16
       },
       {
         "answer_created": "2026-11-29T14:16:07Z",
@@ -6485,7 +6506,7 @@
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6536,7 +6557,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6548,7 +6569,7 @@
         "owner": "Binary Worrier",
         "question_id": "307703",
         "question_title": "Why couldn't Tim continue visiting his father after his third child was born?",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-12-05T13:37:50Z",
@@ -6578,7 +6599,7 @@
         "owner": "Taladris",
         "question_id": "307678",
         "question_title": "What movies and TV shows should I watch before Avengers: Doomsday?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-11-29T03:27:22Z",
@@ -7722,7 +7743,7 @@
       "307704": "2026-12-07T08:11:14.951243Z",
       "307714": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "space-high-score": {
     "entries": [
@@ -8257,10 +8278,20 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-06T06:11:13Z",
+        "answer_id": "276197",
+        "first_seen": "2026-12-07T21:53:46.330292Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276197",
+        "owner": "Someone Else 37",
+        "question_id": "276196",
+        "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet itself?",
+        "score": 6
+      },
       {
         "answer_created": "2026-12-05T06:15:47Z",
         "answer_id": "276191",
@@ -8268,7 +8299,7 @@
         "link": "https://worldbuilding.stackexchange.com/a/276191",
         "owner": "JBH",
         "question_id": "276189",
-        "question_title": "DNA-altering viruses?",
+        "question_title": "Edited to DNA-altering viruses?",
         "score": 8
       },
       {
@@ -8278,8 +8309,8 @@
         "link": "https://worldbuilding.stackexchange.com/a/276190",
         "owner": "controlgroup",
         "question_id": "276189",
-        "question_title": "DNA-altering viruses?",
-        "score": 13
+        "question_title": "Edited to DNA-altering viruses?",
+        "score": 16
       },
       {
         "answer_created": "2026-12-03T12:29:14Z",
@@ -9250,16 +9281,6 @@
         "question_id": "274842",
         "question_title": "How do the Guestarians know?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-10-27T14:17:53Z",
-        "answer_id": "274873",
-        "first_seen": "2026-10-28T08:32:23.417089Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274873",
-        "owner": "HAEM",
-        "question_id": "274840",
-        "question_title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
-        "score": 7
       }
     ],
     "known": {
@@ -9618,8 +9639,9 @@
       "276183": "2026-12-05T00:58:08.887283Z",
       "276184": "2026-12-05T00:58:08.887283Z",
       "276190": "2026-12-05T17:59:05.204852Z",
-      "276191": "2026-12-06T00:04:47.903923Z"
+      "276191": "2026-12-06T00:04:47.903923Z",
+      "276197": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T08:11:14.951243Z"
+    "last_checked": "2026-12-07T21:53:46.330292Z"
   }
 }
