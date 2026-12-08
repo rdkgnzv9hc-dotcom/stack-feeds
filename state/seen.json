@@ -9,7 +9,7 @@
         "owner": "Anyon",
         "question_id": "229258",
         "question_title": "Should hiring or tenure committees expect researchers to respond to AI-generated claims of errors in their work?",
-        "score": 11
+        "score": 10
       },
       {
         "answer_created": "2026-12-06T19:42:28Z",
@@ -1174,7 +1174,7 @@
       "229257": "2026-12-07T21:53:46.330292Z",
       "229260": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "history-high-score": {
     "entries": [
@@ -1346,7 +1346,7 @@
       "81490": "2026-12-03T13:25:22.999535Z",
       "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1716,7 +1716,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "law-high-score": {
     "entries": [
@@ -2837,7 +2837,7 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "math-high-score": {
     "entries": [
@@ -3504,10 +3504,40 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-07T20:02:07Z",
+        "answer_id": "518507",
+        "first_seen": "2026-12-08T07:42:34.043631Z",
+        "link": "https://mathoverflow.net/a/518507",
+        "owner": "Ryan Budney",
+        "question_id": "518482",
+        "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-07T14:47:00Z",
+        "answer_id": "518502",
+        "first_seen": "2026-12-08T07:42:34.043631Z",
+        "link": "https://mathoverflow.net/a/518502",
+        "owner": "AnoE",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-05T01:21:26Z",
+        "answer_id": "518431",
+        "first_seen": "2026-12-08T07:42:34.043631Z",
+        "link": "https://mathoverflow.net/a/518431",
+        "owner": "Na\u00efm Camille Favier",
+        "question_id": "518428",
+        "question_title": "Dedekind finite to Bishop finite under countable choice",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-07T18:21:46Z",
         "answer_id": "518506",
@@ -3516,7 +3546,7 @@
         "owner": "Will Sawin",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 10
+        "score": 13
       },
       {
         "answer_created": "2026-12-07T14:33:49Z",
@@ -3526,7 +3556,7 @@
         "owner": "Mikhail Katz",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 11
+        "score": 15
       },
       {
         "answer_created": "2026-12-07T13:21:27Z",
@@ -3536,7 +3566,7 @@
         "owner": "John Doe",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 17
+        "score": 20
       },
       {
         "answer_created": "2026-12-07T10:50:57Z",
@@ -3546,7 +3576,7 @@
         "owner": "Arkada\u015f",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 19
+        "score": 21
       },
       {
         "answer_created": "2026-12-07T08:41:32Z",
@@ -3556,7 +3586,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 28
+        "score": 33
       },
       {
         "answer_created": "2026-12-07T05:53:07Z",
@@ -3566,7 +3596,7 @@
         "owner": "Timothy Chow",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 27
+        "score": 31
       },
       {
         "answer_created": "2026-12-07T04:51:38Z",
@@ -3576,7 +3606,7 @@
         "owner": "Pace Nielsen",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 29
+        "score": 32
       },
       {
         "answer_created": "2026-12-06T01:27:26Z",
@@ -3626,7 +3656,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 26
+        "score": 28
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3636,7 +3666,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 37
+        "score": 43
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -3646,7 +3676,7 @@
         "owner": "Shahrooz Janbaz",
         "question_id": "518376",
         "question_title": "Graphs with dice",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-03T20:16:58Z",
@@ -3936,7 +3966,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "517016",
         "question_title": "Online courses on infinite dimensional Lie algebras",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-22T09:42:40Z",
@@ -3996,7 +4026,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 45
+        "score": 47
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -4306,7 +4336,7 @@
         "owner": "Liviu Nicolaescu",
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-05T18:30:19Z",
@@ -4336,7 +4366,7 @@
         "owner": "Timothy Chow",
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-11-04T14:08:30Z",
@@ -4366,7 +4396,7 @@
         "owner": "Sam Hopkins",
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 28
+        "score": 29
       },
       {
         "answer_created": "2026-11-01T12:56:29Z",
@@ -4477,36 +4507,6 @@
         "question_id": "516445",
         "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
         "score": 25
-      },
-      {
-        "answer_created": "2026-10-28T04:44:11Z",
-        "answer_id": "516480",
-        "first_seen": "2026-10-28T21:04:50.567662Z",
-        "link": "https://mathoverflow.net/a/516480",
-        "owner": "Sanchayan Dutta",
-        "question_id": "516470",
-        "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
-        "score": 22
-      },
-      {
-        "answer_created": "2026-10-27T23:25:43Z",
-        "answer_id": "516474",
-        "first_seen": "2026-10-28T16:03:05.267648Z",
-        "link": "https://mathoverflow.net/a/516474",
-        "owner": "Sam Hopkins",
-        "question_id": "516470",
-        "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
-        "score": 23
-      },
-      {
-        "answer_created": "2026-10-27T22:21:34Z",
-        "answer_id": "516473",
-        "first_seen": "2026-10-28T16:03:05.267648Z",
-        "link": "https://mathoverflow.net/a/516473",
-        "owner": "Philip Weiss",
-        "question_id": "516470",
-        "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
-        "score": 31
       }
     ],
     "known": {
@@ -5190,6 +5190,7 @@
       "518351": "2026-12-02T10:53:21.310261Z",
       "518378": "2026-12-04T17:58:05.728156Z",
       "518402": "2026-12-04T08:37:30.051901Z",
+      "518431": "2026-12-08T07:42:34.043631Z",
       "518452": "2026-12-06T00:04:47.903923Z",
       "518453": "2026-12-06T17:09:12.224575Z",
       "518456": "2026-12-06T07:32:49.087124Z",
@@ -5201,9 +5202,11 @@
       "518494": "2026-12-07T21:53:46.330292Z",
       "518497": "2026-12-07T21:53:46.330292Z",
       "518501": "2026-12-07T21:53:46.330292Z",
-      "518506": "2026-12-07T21:53:46.330292Z"
+      "518502": "2026-12-08T07:42:34.043631Z",
+      "518506": "2026-12-07T21:53:46.330292Z",
+      "518507": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5364,7 +5367,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5376,7 +5379,7 @@
         "owner": "Steeven",
         "question_id": "879140",
         "question_title": "Why does it always take exactly 12 minutes to cook rice?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-29T14:16:07Z",
@@ -6506,7 +6509,7 @@
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6557,10 +6560,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-06T01:50:16Z",
+        "answer_id": "307717",
+        "first_seen": "2026-12-08T07:42:34.043631Z",
+        "link": "https://scifi.stackexchange.com/a/307717",
+        "owner": "user14111",
+        "question_id": "307715",
+        "question_title": "Looking for sci-fi book from 1970s including aliens nicknamed beach balls",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-04T10:15:41Z",
         "answer_id": "307704",
@@ -7550,16 +7563,6 @@
         "question_id": "305783",
         "question_title": "When bestowed \"Men's Gift\" (Death) on Valinor, what becomes of mortal remains?",
         "score": 11
-      },
-      {
-        "answer_created": "2026-08-27T17:26:23Z",
-        "answer_id": "305766",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305766",
-        "owner": "Valorum",
-        "question_id": "305764",
-        "question_title": "Was the submarine carrier of the Ulysses bigger than the SS Great Eastern?",
-        "score": 10
       }
     ],
     "known": {
@@ -7741,12 +7744,23 @@
       "307679": "2026-12-04T08:37:30.051901Z",
       "307698": "2026-12-04T17:58:05.728156Z",
       "307704": "2026-12-07T08:11:14.951243Z",
-      "307714": "2026-12-06T23:22:19.728018Z"
+      "307714": "2026-12-06T23:22:19.728018Z",
+      "307717": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "space-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-07T15:44:18Z",
+        "answer_id": "70822",
+        "first_seen": "2026-12-08T07:42:34.043631Z",
+        "link": "https://space.stackexchange.com/a/70822",
+        "owner": "Tristan",
+        "question_id": "70821",
+        "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
+        "score": 5
+      },
       {
         "answer_created": "2026-11-29T10:50:23Z",
         "answer_id": "70817",
@@ -8276,9 +8290,10 @@
       "70796": "2026-11-14T03:15:22.211193Z",
       "70798": "2026-11-12T02:59:03.196685Z",
       "70800": "2026-11-14T03:15:22.211193Z",
-      "70817": "2026-12-03T13:25:22.999535Z"
+      "70817": "2026-12-03T13:25:22.999535Z",
+      "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8289,8 +8304,8 @@
         "link": "https://worldbuilding.stackexchange.com/a/276197",
         "owner": "Someone Else 37",
         "question_id": "276196",
-        "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet itself?",
-        "score": 6
+        "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
+        "score": 7
       },
       {
         "answer_created": "2026-12-05T06:15:47Z",
@@ -8300,7 +8315,7 @@
         "owner": "JBH",
         "question_id": "276189",
         "question_title": "Edited to DNA-altering viruses?",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-04T16:55:56Z",
@@ -8310,7 +8325,7 @@
         "owner": "controlgroup",
         "question_id": "276189",
         "question_title": "Edited to DNA-altering viruses?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-03T12:29:14Z",
@@ -9642,6 +9657,6 @@
       "276191": "2026-12-06T00:04:47.903923Z",
       "276197": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-07T21:53:46.330292Z"
+    "last_checked": "2026-12-08T07:42:34.043631Z"
   }
 }
