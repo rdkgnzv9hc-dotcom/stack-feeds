@@ -9,7 +9,7 @@
         "owner": "Anyon",
         "question_id": "229258",
         "question_title": "Should hiring or tenure committees expect researchers to respond to AI-generated claims of errors in their work?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-06T19:42:28Z",
@@ -19,7 +19,7 @@
         "owner": "Buffy",
         "question_id": "229256",
         "question_title": "How to meet people at scientific conferences?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-04T00:07:57Z",
@@ -1174,7 +1174,7 @@
       "229257": "2026-12-07T21:53:46.330292Z",
       "229260": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "history-high-score": {
     "entries": [
@@ -1346,7 +1346,7 @@
       "81490": "2026-12-03T13:25:22.999535Z",
       "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1716,10 +1716,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-06T08:27:11Z",
+        "answer_id": "117102",
+        "first_seen": "2026-12-08T20:27:02.540258Z",
+        "link": "https://law.stackexchange.com/a/117102",
+        "owner": "littleadv",
+        "question_id": "117101",
+        "question_title": "Is there a geographical element to a \"jury of your peers\"?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-02T20:45:18Z",
         "answer_id": "117083",
@@ -2709,16 +2719,6 @@
         "question_id": "115160",
         "question_title": "Is \"SPDX-FileCopyrightText: <year> <name>\" A valid copyright notice?",
         "score": 22
-      },
-      {
-        "answer_created": "2026-07-23T08:19:22Z",
-        "answer_id": "115149",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115149",
-        "owner": "user182601",
-        "question_id": "115145",
-        "question_title": "In Singapore, is it illegal to take close-up photos of someone's buttocks while they are in public?",
-        "score": 13
       }
     ],
     "known": {
@@ -2835,9 +2835,10 @@
       "117043": "2026-11-25T12:55:27.999092Z",
       "117064": "2026-12-02T10:53:21.310261Z",
       "117081": "2026-12-04T08:37:30.051901Z",
-      "117083": "2026-12-04T08:37:30.051901Z"
+      "117083": "2026-12-04T08:37:30.051901Z",
+      "117102": "2026-12-08T20:27:02.540258Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "math-high-score": {
     "entries": [
@@ -3504,10 +3505,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-08T05:07:12Z",
+        "answer_id": "518517",
+        "first_seen": "2026-12-08T20:27:02.540258Z",
+        "link": "https://mathoverflow.net/a/518517",
+        "owner": "Jos\u00e9 Hdz. Stgo.",
+        "question_id": "518514",
+        "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
+        "score": 18
+      },
+      {
+        "answer_created": "2026-12-05T21:56:39Z",
+        "answer_id": "518458",
+        "first_seen": "2026-12-08T20:27:02.540258Z",
+        "link": "https://mathoverflow.net/a/518458",
+        "owner": "Sam Hopkins",
+        "question_id": "518451",
+        "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-07T20:02:07Z",
         "answer_id": "518507",
@@ -3516,7 +3537,7 @@
         "owner": "Ryan Budney",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-07T14:47:00Z",
@@ -3546,7 +3567,7 @@
         "owner": "Will Sawin",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-07T14:33:49Z",
@@ -3576,7 +3597,7 @@
         "owner": "Arkada\u015f",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 21
+        "score": 23
       },
       {
         "answer_created": "2026-12-07T08:41:32Z",
@@ -3586,7 +3607,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 33
+        "score": 36
       },
       {
         "answer_created": "2026-12-07T05:53:07Z",
@@ -3596,7 +3617,7 @@
         "owner": "Timothy Chow",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 31
+        "score": 33
       },
       {
         "answer_created": "2026-12-07T04:51:38Z",
@@ -3606,7 +3627,7 @@
         "owner": "Pace Nielsen",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 32
+        "score": 38
       },
       {
         "answer_created": "2026-12-06T01:27:26Z",
@@ -3616,7 +3637,7 @@
         "owner": "Benjamin Steinberg",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-12-06T01:22:03Z",
@@ -3656,7 +3677,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 28
+        "score": 29
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3666,7 +3687,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 43
+        "score": 46
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -3686,7 +3707,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -3756,7 +3777,7 @@
         "owner": "Sam Hopkins",
         "question_id": "518068",
         "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-11-26T13:13:43Z",
@@ -3986,7 +4007,7 @@
         "owner": "darij grinberg",
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-11-21T08:33:26Z",
@@ -4487,26 +4508,6 @@
         "question_id": "516115",
         "question_title": "Explicit (efficient/short) finite axiomatisation of Bounded Zermelo set theory",
         "score": 12
-      },
-      {
-        "answer_created": "2026-10-28T17:45:40Z",
-        "answer_id": "516503",
-        "first_seen": "2026-10-28T21:04:50.567662Z",
-        "link": "https://mathoverflow.net/a/516503",
-        "owner": "Stanley Yao Xiao",
-        "question_id": "516502",
-        "question_title": "Which assumptions underlying mathematical practice are being challenged?",
-        "score": 17
-      },
-      {
-        "answer_created": "2026-10-28T11:34:35Z",
-        "answer_id": "516492",
-        "first_seen": "2026-10-28T21:04:50.567662Z",
-        "link": "https://mathoverflow.net/a/516492",
-        "owner": "Alexandre Eremenko",
-        "question_id": "516445",
-        "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
-        "score": 25
       }
     ],
     "known": {
@@ -5194,6 +5195,7 @@
       "518452": "2026-12-06T00:04:47.903923Z",
       "518453": "2026-12-06T17:09:12.224575Z",
       "518456": "2026-12-06T07:32:49.087124Z",
+      "518458": "2026-12-08T20:27:02.540258Z",
       "518461": "2026-12-06T23:22:19.728018Z",
       "518462": "2026-12-07T21:53:46.330292Z",
       "518484": "2026-12-07T21:53:46.330292Z",
@@ -5204,9 +5206,10 @@
       "518501": "2026-12-07T21:53:46.330292Z",
       "518502": "2026-12-08T07:42:34.043631Z",
       "518506": "2026-12-07T21:53:46.330292Z",
-      "518507": "2026-12-08T07:42:34.043631Z"
+      "518507": "2026-12-08T07:42:34.043631Z",
+      "518517": "2026-12-08T20:27:02.540258Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5367,7 +5370,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6509,7 +6512,7 @@
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6560,10 +6563,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-07T21:01:28Z",
+        "answer_id": "307731",
+        "first_seen": "2026-12-08T20:27:02.540258Z",
+        "link": "https://scifi.stackexchange.com/a/307731",
+        "owner": "Valorum",
+        "question_id": "307728",
+        "question_title": "How many languages are represented auditorily in the Star Wars films",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-06T01:50:16Z",
         "answer_id": "307717",
@@ -6572,7 +6585,7 @@
         "owner": "user14111",
         "question_id": "307715",
         "question_title": "Looking for sci-fi book from 1970s including aliens nicknamed beach balls",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-04T10:15:41Z",
@@ -6602,7 +6615,7 @@
         "owner": "Valorum",
         "question_id": "307697",
         "question_title": "Why did Solvej Balle's \"On the Calculation of Volume\" win this plaudit?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-02T04:53:41Z",
@@ -7553,16 +7566,6 @@
         "question_id": "148139",
         "question_title": "How did Palpatine die in the Death Star?",
         "score": 11
-      },
-      {
-        "answer_created": "2026-08-30T02:22:22Z",
-        "answer_id": "305787",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305787",
-        "owner": "cometaryorbit",
-        "question_id": "305783",
-        "question_title": "When bestowed \"Men's Gift\" (Death) on Valinor, what becomes of mortal remains?",
-        "score": 11
       }
     ],
     "known": {
@@ -7745,9 +7748,10 @@
       "307698": "2026-12-04T17:58:05.728156Z",
       "307704": "2026-12-07T08:11:14.951243Z",
       "307714": "2026-12-06T23:22:19.728018Z",
-      "307717": "2026-12-08T07:42:34.043631Z"
+      "307717": "2026-12-08T07:42:34.043631Z",
+      "307731": "2026-12-08T20:27:02.540258Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "space-high-score": {
     "entries": [
@@ -7759,7 +7763,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 5
+        "score": 12
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -8293,7 +8297,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8305,7 +8309,7 @@
         "owner": "Someone Else 37",
         "question_id": "276196",
         "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
-        "score": 7
+        "score": 6
       },
       {
         "answer_created": "2026-12-05T06:15:47Z",
@@ -8355,7 +8359,7 @@
         "owner": "Escaped dental patient.",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-02T18:27:50Z",
@@ -8375,7 +8379,7 @@
         "owner": "Navicula",
         "question_id": "276178",
         "question_title": "What is the best method to kill large amounts of demons only able to be killed through holy means?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-11-30T16:54:08Z",
@@ -9657,6 +9661,6 @@
       "276191": "2026-12-06T00:04:47.903923Z",
       "276197": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-08T07:42:34.043631Z"
+    "last_checked": "2026-12-08T20:27:02.540258Z"
   }
 }
