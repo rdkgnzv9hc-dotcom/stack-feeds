@@ -5,7 +5,14 @@
     <link>https://physics.stackexchange.com</link>
     <description>Answers from physics that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:45:50 +0000</lastBuildDate>
+    <item>
+      <title>Can we throw the Ising model on a sphere? — answer reached score 10</title>
+      <link>https://physics.stackexchange.com/a/879172</link>
+      <guid isPermaLink="false">stackexchange:physics:answer:879172</guid>
+      <pubDate>Wed, 09 Dec 2026 05:45:50 +0000</pubDate>
+      <description>Answer by catalogue_number. Score when last checked: 10. Originally posted: 2026-12-08T11:28:17Z.</description>
+    </item>
     <item>
       <title>Why does it always take exactly 12 minutes to cook rice? — answer reached score 17</title>
       <link>https://physics.stackexchange.com/a/879141</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:physics:answer:874555</guid>
       <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
       <description>Answer by StephenG - Help Ukraine. Score when last checked: 10. Originally posted: 2026-07-27T09:45:53Z.</description>
-    </item>
-    <item>
-      <title>Is it more natural to think of the current density differential form $J$ as a 1-form or a $(D-1)$-form? — answer reached score 10</title>
-      <link>https://physics.stackexchange.com/a/874478</link>
-      <guid isPermaLink="false">stackexchange:physics:answer:874478</guid>
-      <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
-      <description>Answer by robphy. Score when last checked: 10. Originally posted: 2026-07-24T15:13:31Z.</description>
     </item>
   </channel>
 </rss>

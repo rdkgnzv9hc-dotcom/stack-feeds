@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-07T10:53:39Z",
+        "answer_id": "229264",
+        "first_seen": "2026-12-09T05:45:50.726192Z",
+        "link": "https://academia.stackexchange.com/a/229264",
+        "owner": "deee",
+        "question_id": "229256",
+        "question_title": "How to meet people at scientific conferences?",
+        "score": 11
+      },
+      {
         "answer_created": "2026-12-06T22:15:10Z",
         "answer_id": "229260",
         "first_seen": "2026-12-07T21:53:46.330292Z",
@@ -9,7 +19,7 @@
         "owner": "Anyon",
         "question_id": "229258",
         "question_title": "Should hiring or tenure committees expect researchers to respond to AI-generated claims of errors in their work?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-06T19:42:28Z",
@@ -990,16 +1000,6 @@
         "question_id": "227635",
         "question_title": "Checking AI use in mathematical publishing",
         "score": 28
-      },
-      {
-        "answer_created": "2026-09-09T17:09:32Z",
-        "answer_id": "227637",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227637",
-        "owner": "David White",
-        "question_id": "227635",
-        "question_title": "Checking AI use in mathematical publishing",
-        "score": 11
       }
     ],
     "known": {
@@ -1172,9 +1172,10 @@
       "229232": "2026-12-03T13:25:22.999535Z",
       "229245": "2026-12-06T17:09:12.224575Z",
       "229257": "2026-12-07T21:53:46.330292Z",
-      "229260": "2026-12-07T21:53:46.330292Z"
+      "229260": "2026-12-07T21:53:46.330292Z",
+      "229264": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "history-high-score": {
     "entries": [
@@ -1346,7 +1347,7 @@
       "81490": "2026-12-03T13:25:22.999535Z",
       "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1716,7 +1717,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "law-high-score": {
     "entries": [
@@ -1728,7 +1729,7 @@
         "owner": "littleadv",
         "question_id": "117101",
         "question_title": "Is there a geographical element to a \"jury of your peers\"?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-02T20:45:18Z",
@@ -2838,7 +2839,7 @@
       "117083": "2026-12-04T08:37:30.051901Z",
       "117102": "2026-12-08T20:27:02.540258Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "math-high-score": {
     "entries": [
@@ -3505,10 +3506,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-08T19:30:30Z",
+        "answer_id": "518536",
+        "first_seen": "2026-12-09T05:45:50.726192Z",
+        "link": "https://mathoverflow.net/a/518536",
+        "owner": "Moritz Firsching",
+        "question_id": "518481",
+        "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
+        "score": 15
+      },
+      {
+        "answer_created": "2026-12-08T06:22:45Z",
+        "answer_id": "518519",
+        "first_seen": "2026-12-09T05:45:50.726192Z",
+        "link": "https://mathoverflow.net/a/518519",
+        "owner": "Ian Agol",
+        "question_id": "518482",
+        "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-08T05:07:12Z",
         "answer_id": "518517",
@@ -3537,7 +3558,7 @@
         "owner": "Ryan Budney",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-07T14:47:00Z",
@@ -3547,7 +3568,7 @@
         "owner": "AnoE",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-05T01:21:26Z",
@@ -3567,7 +3588,7 @@
         "owner": "Will Sawin",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-07T14:33:49Z",
@@ -3607,7 +3628,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 36
+        "score": 38
       },
       {
         "answer_created": "2026-12-07T05:53:07Z",
@@ -3617,7 +3638,7 @@
         "owner": "Timothy Chow",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 33
+        "score": 35
       },
       {
         "answer_created": "2026-12-07T04:51:38Z",
@@ -3627,7 +3648,7 @@
         "owner": "Pace Nielsen",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 38
+        "score": 40
       },
       {
         "answer_created": "2026-12-06T01:27:26Z",
@@ -3637,7 +3658,7 @@
         "owner": "Benjamin Steinberg",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-06T01:22:03Z",
@@ -3647,7 +3668,7 @@
         "owner": "Benjamin Steinberg",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-05T20:05:12Z",
@@ -3657,7 +3678,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-10-07T14:59:06Z",
@@ -3677,7 +3698,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -3687,7 +3708,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 46
+        "score": 47
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -3947,7 +3968,7 @@
         "owner": "David White",
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-22T18:32:03Z",
@@ -4047,7 +4068,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 47
+        "score": 48
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -4488,26 +4509,6 @@
         "question_id": "516470",
         "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
         "score": 17
-      },
-      {
-        "answer_created": "2026-10-29T09:33:48Z",
-        "answer_id": "516527",
-        "first_seen": "2026-10-30T00:59:36.600201Z",
-        "link": "https://mathoverflow.net/a/516527",
-        "owner": "Oisin Robinson",
-        "question_id": "516443",
-        "question_title": "Ramifications of Exponential Time Hypothesis disproof and ECDLP",
-        "score": 24
-      },
-      {
-        "answer_created": "2026-10-20T09:11:41Z",
-        "answer_id": "516194",
-        "first_seen": "2026-10-30T00:59:36.600201Z",
-        "link": "https://mathoverflow.net/a/516194",
-        "owner": "Ali Enayat",
-        "question_id": "516115",
-        "question_title": "Explicit (efficient/short) finite axiomatisation of Bounded Zermelo set theory",
-        "score": 12
       }
     ],
     "known": {
@@ -5207,9 +5208,11 @@
       "518502": "2026-12-08T07:42:34.043631Z",
       "518506": "2026-12-07T21:53:46.330292Z",
       "518507": "2026-12-08T07:42:34.043631Z",
-      "518517": "2026-12-08T20:27:02.540258Z"
+      "518517": "2026-12-08T20:27:02.540258Z",
+      "518519": "2026-12-09T05:45:50.726192Z",
+      "518536": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5370,10 +5373,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-08T11:28:17Z",
+        "answer_id": "879172",
+        "first_seen": "2026-12-09T05:45:50.726192Z",
+        "link": "https://physics.stackexchange.com/a/879172",
+        "owner": "catalogue_number",
+        "question_id": "879160",
+        "question_title": "Can we throw the Ising model on a sphere?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-06T11:32:12Z",
         "answer_id": "879141",
@@ -6363,16 +6376,6 @@
         "question_id": "874548",
         "question_title": "Why can't the Sun be classified as a planet (with our planets as its moons), and could life form on it after it cools down?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-07-24T15:13:31Z",
-        "answer_id": "874478",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874478",
-        "owner": "robphy",
-        "question_id": "874472",
-        "question_title": "Is it more natural to think of the current density differential form $J$ as a 1-form or a $(D-1)$-form?",
-        "score": 10
       }
     ],
     "known": {
@@ -6510,9 +6513,10 @@
       "879004": "2026-11-30T08:34:23.017759Z",
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z",
-      "879141": "2026-12-06T23:22:19.728018Z"
+      "879141": "2026-12-06T23:22:19.728018Z",
+      "879172": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6563,7 +6567,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6575,7 +6579,7 @@
         "owner": "Valorum",
         "question_id": "307728",
         "question_title": "How many languages are represented auditorily in the Star Wars films",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-06T01:50:16Z",
@@ -7751,7 +7755,7 @@
       "307717": "2026-12-08T07:42:34.043631Z",
       "307731": "2026-12-08T20:27:02.540258Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "space-high-score": {
     "entries": [
@@ -7763,7 +7767,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -8297,10 +8301,20 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-07T19:27:09Z",
+        "answer_id": "276200",
+        "first_seen": "2026-12-09T05:45:50.726192Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276200",
+        "owner": "leftaroundabout",
+        "question_id": "276196",
+        "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
+        "score": 6
+      },
       {
         "answer_created": "2026-12-06T06:11:13Z",
         "answer_id": "276197",
@@ -8309,7 +8323,7 @@
         "owner": "Someone Else 37",
         "question_id": "276196",
         "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-05T06:15:47Z",
@@ -9290,16 +9304,6 @@
         "question_id": "274877",
         "question_title": "The legendary crossing of the strait: could it have actually happened?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-10-27T14:20:23Z",
-        "answer_id": "274874",
-        "first_seen": "2026-10-28T08:32:23.417089Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274874",
-        "owner": "Ted Wrigley",
-        "question_id": "274842",
-        "question_title": "How do the Guestarians know?",
-        "score": 10
       }
     ],
     "known": {
@@ -9659,8 +9663,9 @@
       "276184": "2026-12-05T00:58:08.887283Z",
       "276190": "2026-12-05T17:59:05.204852Z",
       "276191": "2026-12-06T00:04:47.903923Z",
-      "276197": "2026-12-07T21:53:46.330292Z"
+      "276197": "2026-12-07T21:53:46.330292Z",
+      "276200": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-08T20:27:02.540258Z"
+    "last_checked": "2026-12-09T05:45:50.726192Z"
   }
 }
