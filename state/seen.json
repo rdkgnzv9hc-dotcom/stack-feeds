@@ -2,6 +2,26 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-06T22:30:52Z",
+        "answer_id": "229261",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://academia.stackexchange.com/a/229261",
+        "owner": "Ben",
+        "question_id": "229258",
+        "question_title": "Should hiring or tenure committees expect researchers to respond to AI-generated claims of errors in their work?",
+        "score": 14
+      },
+      {
+        "answer_created": "2026-11-30T13:33:45Z",
+        "answer_id": "229201",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://academia.stackexchange.com/a/229201",
+        "owner": "Hans Olsson",
+        "question_id": "229192",
+        "question_title": "How do professors view someone who had to retake a lot of classes but has good grades (because of retakes)?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-07T10:53:39Z",
         "answer_id": "229264",
         "first_seen": "2026-12-09T05:45:50.726192Z",
@@ -9,7 +29,7 @@
         "owner": "deee",
         "question_id": "229256",
         "question_title": "How to meet people at scientific conferences?",
-        "score": 11
+        "score": 15
       },
       {
         "answer_created": "2026-12-06T22:15:10Z",
@@ -19,7 +39,7 @@
         "owner": "Anyon",
         "question_id": "229258",
         "question_title": "Should hiring or tenure committees expect researchers to respond to AI-generated claims of errors in their work?",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-06T19:42:28Z",
@@ -119,7 +139,7 @@
         "owner": "Buffy",
         "question_id": "229192",
         "question_title": "How do professors view someone who had to retake a lot of classes but has good grades (because of retakes)?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-11-25T18:55:22Z",
@@ -980,26 +1000,6 @@
         "question_id": "227645",
         "question_title": "I have published a wrong paper",
         "score": 20
-      },
-      {
-        "answer_created": "2026-09-10T01:15:20Z",
-        "answer_id": "227640",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227640",
-        "owner": "paul garrett",
-        "question_id": "227633",
-        "question_title": "Temporarily leaving to observe the changes in the field?",
-        "score": 19
-      },
-      {
-        "answer_created": "2026-09-09T17:51:14Z",
-        "answer_id": "227638",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://academia.stackexchange.com/a/227638",
-        "owner": "Wolfgang Bangerth",
-        "question_id": "227635",
-        "question_title": "Checking AI use in mathematical publishing",
-        "score": 28
       }
     ],
     "known": {
@@ -1163,6 +1163,7 @@
       "229165": "2026-11-25T12:55:27.999092Z",
       "229175": "2026-11-26T23:54:37.025445Z",
       "229193": "2026-12-02T10:53:21.310261Z",
+      "229201": "2026-12-09T20:58:48.445311Z",
       "229217": "2026-12-02T10:53:21.310261Z",
       "229218": "2026-12-03T13:25:22.999535Z",
       "229221": "2026-12-03T13:25:22.999535Z",
@@ -1173,9 +1174,10 @@
       "229245": "2026-12-06T17:09:12.224575Z",
       "229257": "2026-12-07T21:53:46.330292Z",
       "229260": "2026-12-07T21:53:46.330292Z",
+      "229261": "2026-12-09T20:58:48.445311Z",
       "229264": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "history-high-score": {
     "entries": [
@@ -1347,7 +1349,7 @@
       "81490": "2026-12-03T13:25:22.999535Z",
       "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1717,7 +1719,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "law-high-score": {
     "entries": [
@@ -1729,7 +1731,7 @@
         "owner": "littleadv",
         "question_id": "117101",
         "question_title": "Is there a geographical element to a \"jury of your peers\"?",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-12-02T20:45:18Z",
@@ -2839,7 +2841,7 @@
       "117083": "2026-12-04T08:37:30.051901Z",
       "117102": "2026-12-08T20:27:02.540258Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "math-high-score": {
     "entries": [
@@ -3506,10 +3508,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-09T06:06:36Z",
+        "answer_id": "518545",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://mathoverflow.net/a/518545",
+        "owner": "Wojowu",
+        "question_id": "516012",
+        "question_title": "What is an example of a finite unit-distance graph that isn't 5-colorable?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-08T19:30:30Z",
         "answer_id": "518536",
@@ -3518,7 +3530,7 @@
         "owner": "Moritz Firsching",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 15
+        "score": 22
       },
       {
         "answer_created": "2026-12-08T06:22:45Z",
@@ -3528,7 +3540,7 @@
         "owner": "Ian Agol",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-12-08T05:07:12Z",
@@ -3558,7 +3570,7 @@
         "owner": "Ryan Budney",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-07T14:47:00Z",
@@ -3568,7 +3580,7 @@
         "owner": "AnoE",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-05T01:21:26Z",
@@ -3608,7 +3620,7 @@
         "owner": "John Doe",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-07T10:50:57Z",
@@ -3618,7 +3630,7 @@
         "owner": "Arkada\u015f",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 23
+        "score": 22
       },
       {
         "answer_created": "2026-12-07T08:41:32Z",
@@ -3628,7 +3640,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 38
+        "score": 37
       },
       {
         "answer_created": "2026-12-07T05:53:07Z",
@@ -3638,7 +3650,7 @@
         "owner": "Timothy Chow",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 35
+        "score": 36
       },
       {
         "answer_created": "2026-12-07T04:51:38Z",
@@ -3648,7 +3660,7 @@
         "owner": "Pace Nielsen",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 40
+        "score": 43
       },
       {
         "answer_created": "2026-12-06T01:27:26Z",
@@ -3728,7 +3740,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -3798,7 +3810,7 @@
         "owner": "Sam Hopkins",
         "question_id": "518068",
         "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-11-26T13:13:43Z",
@@ -4499,16 +4511,6 @@
         "question_id": "516445",
         "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-10-28T21:45:36Z",
-        "answer_id": "516511",
-        "first_seen": "2026-10-30T14:08:29.767299Z",
-        "link": "https://mathoverflow.net/a/516511",
-        "owner": "Peter LeFanu Lumsdaine",
-        "question_id": "516470",
-        "question_title": "Are the main libraries of proof assistants becoming unnecessary?",
-        "score": 17
       }
     ],
     "known": {
@@ -5210,9 +5212,10 @@
       "518507": "2026-12-08T07:42:34.043631Z",
       "518517": "2026-12-08T20:27:02.540258Z",
       "518519": "2026-12-09T05:45:50.726192Z",
-      "518536": "2026-12-09T05:45:50.726192Z"
+      "518536": "2026-12-09T05:45:50.726192Z",
+      "518545": "2026-12-09T20:58:48.445311Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5373,10 +5376,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-08T12:34:27Z",
+        "answer_id": "879173",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://physics.stackexchange.com/a/879173",
+        "owner": "Teichhorn",
+        "question_id": "879160",
+        "question_title": "Can we throw the Ising model on a sphere?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-08T11:28:17Z",
         "answer_id": "879172",
@@ -5385,7 +5398,7 @@
         "owner": "catalogue_number",
         "question_id": "879160",
         "question_title": "Can we throw the Ising model on a sphere?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-06T11:32:12Z",
@@ -5395,7 +5408,7 @@
         "owner": "Steeven",
         "question_id": "879140",
         "question_title": "Why does it always take exactly 12 minutes to cook rice?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-29T14:16:07Z",
@@ -5415,7 +5428,7 @@
         "owner": "Andrew Steane",
         "question_id": "879000",
         "question_title": "Why is it so hard to lift a wet bar of soap off a smooth tiled floor?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-29T17:40:34Z",
@@ -6366,16 +6379,6 @@
         "question_id": "874608",
         "question_title": "What's wrong with this given argument below against more extreme weather events as a consequence of the fast rise of global temperature?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-07-27T09:45:53Z",
-        "answer_id": "874555",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874555",
-        "owner": "StephenG - Help Ukraine",
-        "question_id": "874548",
-        "question_title": "Why can't the Sun be classified as a planet (with our planets as its moons), and could life form on it after it cools down?",
-        "score": 10
       }
     ],
     "known": {
@@ -6514,9 +6517,10 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z",
-      "879172": "2026-12-09T05:45:50.726192Z"
+      "879172": "2026-12-09T05:45:50.726192Z",
+      "879173": "2026-12-09T20:58:48.445311Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6567,10 +6571,40 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-09T00:49:45Z",
+        "answer_id": "307744",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://scifi.stackexchange.com/a/307744",
+        "owner": "Skooba",
+        "question_id": "307741",
+        "question_title": "If a 200 bpm heart rate meant the Hulk, why didn\u2019t Bruce Banner take beta-blockers?",
+        "score": 15
+      },
+      {
+        "answer_created": "2026-12-08T09:20:07Z",
+        "answer_id": "307739",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://scifi.stackexchange.com/a/307739",
+        "owner": "Paulie_D",
+        "question_id": "307737",
+        "question_title": "Fantasy novel, read in the 80s. The MC is non-human with extra thumbs for unbreakable grip",
+        "score": 19
+      },
+      {
+        "answer_created": "2026-12-08T06:43:26Z",
+        "answer_id": "307738",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://scifi.stackexchange.com/a/307738",
+        "owner": "Valorum",
+        "question_id": "307718",
+        "question_title": "Asimov short story? Widow talks to computer (AI) \u2014 changes over time",
+        "score": 16
+      },
       {
         "answer_created": "2026-12-07T21:01:28Z",
         "answer_id": "307731",
@@ -6579,7 +6613,7 @@
         "owner": "Valorum",
         "question_id": "307728",
         "question_title": "How many languages are represented auditorily in the Star Wars films",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-06T01:50:16Z",
@@ -6609,7 +6643,7 @@
         "owner": "Andrew",
         "question_id": "307710",
         "question_title": "Novella or serial story from the late 70s\u201380s about a genetically engineered sheriff on a planet that adopted old American West culture",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-03T23:21:47Z",
@@ -7540,36 +7574,6 @@
         "question_id": "305815",
         "question_title": "After dying, in what form does a koloss spend time in the Cognitive Realm?",
         "score": 18
-      },
-      {
-        "answer_created": "2026-09-01T02:31:42Z",
-        "answer_id": "305814",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305814",
-        "owner": "Raphael",
-        "question_id": "305809",
-        "question_title": "Book about man exiled to Mars who becomes influential and shapes Martian society",
-        "score": 19
-      },
-      {
-        "answer_created": "2026-08-31T16:55:09Z",
-        "answer_id": "305806",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305806",
-        "owner": "Valorum",
-        "question_id": "305793",
-        "question_title": "Yellow transparent shield formation",
-        "score": 23
-      },
-      {
-        "answer_created": "2026-08-31T01:00:33Z",
-        "answer_id": "305796",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305796",
-        "owner": "Milo P",
-        "question_id": "148139",
-        "question_title": "How did Palpatine die in the Death Star?",
-        "score": 11
       }
     ],
     "known": {
@@ -7753,9 +7757,12 @@
       "307704": "2026-12-07T08:11:14.951243Z",
       "307714": "2026-12-06T23:22:19.728018Z",
       "307717": "2026-12-08T07:42:34.043631Z",
-      "307731": "2026-12-08T20:27:02.540258Z"
+      "307731": "2026-12-08T20:27:02.540258Z",
+      "307738": "2026-12-09T20:58:48.445311Z",
+      "307739": "2026-12-09T20:58:48.445311Z",
+      "307744": "2026-12-09T20:58:48.445311Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "space-high-score": {
     "entries": [
@@ -7767,7 +7774,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 13
+        "score": 17
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -8301,10 +8308,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-09T07:19:29Z",
+        "answer_id": "276206",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276206",
+        "owner": "Martheen",
+        "question_id": "276205",
+        "question_title": "Help developing a navigational tool for a disc world",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-08T21:45:57Z",
+        "answer_id": "276203",
+        "first_seen": "2026-12-09T20:58:48.445311Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276203",
+        "owner": "AlexP",
+        "question_id": "276202",
+        "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+        "score": 7
+      },
       {
         "answer_created": "2026-12-07T19:27:09Z",
         "answer_id": "276200",
@@ -8313,7 +8340,7 @@
         "owner": "leftaroundabout",
         "question_id": "276196",
         "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
-        "score": 6
+        "score": 8
       },
       {
         "answer_created": "2026-12-06T06:11:13Z",
@@ -8323,7 +8350,7 @@
         "owner": "Someone Else 37",
         "question_id": "276196",
         "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
-        "score": 7
+        "score": 9
       },
       {
         "answer_created": "2026-12-05T06:15:47Z",
@@ -8443,7 +8470,7 @@
         "owner": "Parrotmaster",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-11-28T09:21:23Z",
@@ -8493,7 +8520,7 @@
         "owner": "Trioxidane",
         "question_id": "276152",
         "question_title": "Why would healing potions cause pain?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-11-28T09:45:39Z",
@@ -8573,7 +8600,7 @@
         "owner": "Chronocidal",
         "question_id": "275102",
         "question_title": "How does my fictional organization get itself out of this legal pickle?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-21T03:18:32Z",
@@ -8743,7 +8770,7 @@
         "owner": "30Keydet",
         "question_id": "275063",
         "question_title": "How to get U.S. residency or citizenship for a kitsune from another world?",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-11-18T07:53:33Z",
@@ -9284,26 +9311,6 @@
         "question_id": "274879",
         "question_title": "Sustainability of eating an intelligent race",
         "score": 13
-      },
-      {
-        "answer_created": "2026-10-28T05:47:18Z",
-        "answer_id": "274880",
-        "first_seen": "2026-10-28T16:03:05.267648Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274880",
-        "owner": "ccprog",
-        "question_id": "274877",
-        "question_title": "The legendary crossing of the strait: could it have actually happened?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-10-28T02:13:40Z",
-        "answer_id": "274878",
-        "first_seen": "2026-10-28T16:03:05.267648Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274878",
-        "owner": "JBH",
-        "question_id": "274877",
-        "question_title": "The legendary crossing of the strait: could it have actually happened?",
-        "score": 13
       }
     ],
     "known": {
@@ -9664,8 +9671,10 @@
       "276190": "2026-12-05T17:59:05.204852Z",
       "276191": "2026-12-06T00:04:47.903923Z",
       "276197": "2026-12-07T21:53:46.330292Z",
-      "276200": "2026-12-09T05:45:50.726192Z"
+      "276200": "2026-12-09T05:45:50.726192Z",
+      "276203": "2026-12-09T20:58:48.445311Z",
+      "276206": "2026-12-09T20:58:48.445311Z"
     },
-    "last_checked": "2026-12-09T05:45:50.726192Z"
+    "last_checked": "2026-12-09T20:58:48.445311Z"
   }
 }
