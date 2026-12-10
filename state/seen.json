@@ -29,7 +29,7 @@
         "owner": "deee",
         "question_id": "229256",
         "question_title": "How to meet people at scientific conferences?",
-        "score": 15
+        "score": 18
       },
       {
         "answer_created": "2026-12-06T22:15:10Z",
@@ -49,7 +49,7 @@
         "owner": "Buffy",
         "question_id": "229256",
         "question_title": "How to meet people at scientific conferences?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-04T00:07:57Z",
@@ -1177,7 +1177,7 @@
       "229261": "2026-12-09T20:58:48.445311Z",
       "229264": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "history-high-score": {
     "entries": [
@@ -1349,7 +1349,7 @@
       "81490": "2026-12-03T13:25:22.999535Z",
       "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1719,10 +1719,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-08T16:28:23Z",
+        "answer_id": "117117",
+        "first_seen": "2026-12-10T09:37:48.965523Z",
+        "link": "https://law.stackexchange.com/a/117117",
+        "owner": "Kevin",
+        "question_id": "117116",
+        "question_title": "Can closed cases be reopened if the defense lawyer should not have qualified to be a lawyer at the time?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-06T08:27:11Z",
         "answer_id": "117102",
@@ -2712,16 +2722,6 @@
         "question_id": "115169",
         "question_title": "Would the Trojan Horse ruse be legal under the modern laws of war?",
         "score": 17
-      },
-      {
-        "answer_created": "2026-07-25T17:29:04Z",
-        "answer_id": "115161",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115161",
-        "owner": "Jen",
-        "question_id": "115160",
-        "question_title": "Is \"SPDX-FileCopyrightText: <year> <name>\" A valid copyright notice?",
-        "score": 22
       }
     ],
     "known": {
@@ -2839,9 +2839,10 @@
       "117064": "2026-12-02T10:53:21.310261Z",
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z",
-      "117102": "2026-12-08T20:27:02.540258Z"
+      "117102": "2026-12-08T20:27:02.540258Z",
+      "117117": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "math-high-score": {
     "entries": [
@@ -3508,10 +3509,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-09T16:02:35Z",
+        "answer_id": "518552",
+        "first_seen": "2026-12-10T09:37:48.965523Z",
+        "link": "https://mathoverflow.net/a/518552",
+        "owner": "kabenyuk",
+        "question_id": "518546",
+        "question_title": "Graphs of the same chromatic number without homomorphisms between them",
+        "score": 15
+      },
+      {
+        "answer_created": "2026-12-08T05:50:23Z",
+        "answer_id": "518518",
+        "first_seen": "2026-12-10T09:37:48.965523Z",
+        "link": "https://mathoverflow.net/a/518518",
+        "owner": "Ian Agol",
+        "question_id": "87674",
+        "question_title": "Independent evidence for the classification of topological 4-manifolds?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-09T06:06:36Z",
         "answer_id": "518545",
@@ -3520,7 +3541,7 @@
         "owner": "Wojowu",
         "question_id": "516012",
         "question_title": "What is an example of a finite unit-distance graph that isn't 5-colorable?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-08T19:30:30Z",
@@ -3530,7 +3551,7 @@
         "owner": "Moritz Firsching",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-12-08T06:22:45Z",
@@ -3540,7 +3561,7 @@
         "owner": "Ian Agol",
         "question_id": "518482",
         "question_title": "Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism?",
-        "score": 12
+        "score": 18
       },
       {
         "answer_created": "2026-12-08T05:07:12Z",
@@ -4491,26 +4512,6 @@
         "question_id": "516445",
         "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-10-22T10:29:37Z",
-        "answer_id": "516272",
-        "first_seen": "2026-10-31T21:34:36.297799Z",
-        "link": "https://mathoverflow.net/a/516272",
-        "owner": "bof",
-        "question_id": "516191",
-        "question_title": "Infinite almost rigid vertex-transitive graph",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-10-27T12:49:59Z",
-        "answer_id": "516449",
-        "first_seen": "2026-10-31T17:43:42.790843Z",
-        "link": "https://mathoverflow.net/a/516449",
-        "owner": "Nate River",
-        "question_id": "516445",
-        "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
-        "score": 10
       }
     ],
     "known": {
@@ -5211,11 +5212,13 @@
       "518506": "2026-12-07T21:53:46.330292Z",
       "518507": "2026-12-08T07:42:34.043631Z",
       "518517": "2026-12-08T20:27:02.540258Z",
+      "518518": "2026-12-10T09:37:48.965523Z",
       "518519": "2026-12-09T05:45:50.726192Z",
       "518536": "2026-12-09T05:45:50.726192Z",
-      "518545": "2026-12-09T20:58:48.445311Z"
+      "518545": "2026-12-09T20:58:48.445311Z",
+      "518552": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5376,7 +5379,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5388,7 +5391,7 @@
         "owner": "Teichhorn",
         "question_id": "879160",
         "question_title": "Can we throw the Ising model on a sphere?",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-08T11:28:17Z",
@@ -5578,7 +5581,7 @@
         "owner": "Michael Seifert",
         "question_id": "877327",
         "question_title": "Why do physics textbooks treat work & energy as a scalar? (+alternative vector formalisation)",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-10-26T11:43:59Z",
@@ -6520,7 +6523,7 @@
       "879172": "2026-12-09T05:45:50.726192Z",
       "879173": "2026-12-09T20:58:48.445311Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6571,7 +6574,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6583,7 +6586,7 @@
         "owner": "Skooba",
         "question_id": "307741",
         "question_title": "If a 200 bpm heart rate meant the Hulk, why didn\u2019t Bruce Banner take beta-blockers?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-08T09:20:07Z",
@@ -6593,7 +6596,7 @@
         "owner": "Paulie_D",
         "question_id": "307737",
         "question_title": "Fantasy novel, read in the 80s. The MC is non-human with extra thumbs for unbreakable grip",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-08T06:43:26Z",
@@ -6603,7 +6606,7 @@
         "owner": "Valorum",
         "question_id": "307718",
         "question_title": "Asimov short story? Widow talks to computer (AI) \u2014 changes over time",
-        "score": 16
+        "score": 18
       },
       {
         "answer_created": "2026-12-07T21:01:28Z",
@@ -6623,7 +6626,7 @@
         "owner": "user14111",
         "question_id": "307715",
         "question_title": "Looking for sci-fi book from 1970s including aliens nicknamed beach balls",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-04T10:15:41Z",
@@ -7762,7 +7765,7 @@
       "307739": "2026-12-09T20:58:48.445311Z",
       "307744": "2026-12-09T20:58:48.445311Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "space-high-score": {
     "entries": [
@@ -7774,7 +7777,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -7824,7 +7827,7 @@
         "owner": "GdD",
         "question_id": "70797",
         "question_title": "What was the \u201clarge fabric ball\u201d used in STS astronaut-candidate testing",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-11-04T14:26:08Z",
@@ -8308,10 +8311,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-09T20:00:09Z",
+        "answer_id": "276217",
+        "first_seen": "2026-12-10T09:37:48.965523Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276217",
+        "owner": "AlexP",
+        "question_id": "276213",
+        "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-08T22:34:30Z",
+        "answer_id": "276204",
+        "first_seen": "2026-12-10T09:37:48.965523Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276204",
+        "owner": "g s",
+        "question_id": "276202",
+        "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+        "score": 7
+      },
       {
         "answer_created": "2026-12-09T07:19:29Z",
         "answer_id": "276206",
@@ -8330,7 +8353,7 @@
         "owner": "AlexP",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 7
+        "score": 10
       },
       {
         "answer_created": "2026-12-07T19:27:09Z",
@@ -8340,7 +8363,7 @@
         "owner": "leftaroundabout",
         "question_id": "276196",
         "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
-        "score": 8
+        "score": 10
       },
       {
         "answer_created": "2026-12-06T06:11:13Z",
@@ -9291,26 +9314,6 @@
         "question_id": "274877",
         "question_title": "The legendary crossing of the strait: could it have actually happened?",
         "score": 6
-      },
-      {
-        "answer_created": "2026-10-28T10:17:44Z",
-        "answer_id": "274882",
-        "first_seen": "2026-10-30T14:08:29.767299Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274882",
-        "owner": "John Dallman",
-        "question_id": "274879",
-        "question_title": "Sustainability of eating an intelligent race",
-        "score": 7
-      },
-      {
-        "answer_created": "2026-10-28T08:10:50Z",
-        "answer_id": "274881",
-        "first_seen": "2026-10-28T16:03:05.267648Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274881",
-        "owner": "Trioxidane",
-        "question_id": "274879",
-        "question_title": "Sustainability of eating an intelligent race",
-        "score": 13
       }
     ],
     "known": {
@@ -9673,8 +9676,10 @@
       "276197": "2026-12-07T21:53:46.330292Z",
       "276200": "2026-12-09T05:45:50.726192Z",
       "276203": "2026-12-09T20:58:48.445311Z",
-      "276206": "2026-12-09T20:58:48.445311Z"
+      "276204": "2026-12-10T09:37:48.965523Z",
+      "276206": "2026-12-09T20:58:48.445311Z",
+      "276217": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-09T20:58:48.445311Z"
+    "last_checked": "2026-12-10T09:37:48.965523Z"
   }
 }

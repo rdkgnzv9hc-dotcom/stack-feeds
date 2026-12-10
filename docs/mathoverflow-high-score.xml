@@ -5,27 +5,41 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:58:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:37:48 +0000</lastBuildDate>
     <item>
-      <title>What is an example of a finite unit-distance graph that isn't 5-colorable? — answer reached score 12</title>
+      <title>Graphs of the same chromatic number without homomorphisms between them — answer reached score 15</title>
+      <link>https://mathoverflow.net/a/518552</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518552</guid>
+      <pubDate>Thu, 10 Dec 2026 09:37:48 +0000</pubDate>
+      <description>Answer by kabenyuk. Score when last checked: 15. Originally posted: 2026-12-09T16:02:35Z.</description>
+    </item>
+    <item>
+      <title>Independent evidence for the classification of topological 4-manifolds? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/518518</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518518</guid>
+      <pubDate>Thu, 10 Dec 2026 09:37:48 +0000</pubDate>
+      <description>Answer by Ian Agol. Score when last checked: 10. Originally posted: 2026-12-08T05:50:23Z.</description>
+    </item>
+    <item>
+      <title>What is an example of a finite unit-distance graph that isn't 5-colorable? — answer reached score 13</title>
       <link>https://mathoverflow.net/a/518545</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518545</guid>
       <pubDate>Wed, 09 Dec 2026 20:58:48 +0000</pubDate>
-      <description>Answer by Wojowu. Score when last checked: 12. Originally posted: 2026-12-09T06:06:36Z.</description>
+      <description>Answer by Wojowu. Score when last checked: 13. Originally posted: 2026-12-09T06:06:36Z.</description>
     </item>
     <item>
-      <title>How should a mathematician respond to AI-generated claims about errors in their work? — answer reached score 22</title>
+      <title>How should a mathematician respond to AI-generated claims about errors in their work? — answer reached score 23</title>
       <link>https://mathoverflow.net/a/518536</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518536</guid>
       <pubDate>Wed, 09 Dec 2026 05:45:50 +0000</pubDate>
-      <description>Answer by Moritz Firsching. Score when last checked: 22. Originally posted: 2026-12-08T19:30:30Z.</description>
+      <description>Answer by Moritz Firsching. Score when last checked: 23. Originally posted: 2026-12-08T19:30:30Z.</description>
     </item>
     <item>
-      <title>Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism? — answer reached score 12</title>
+      <title>Assuming an exotic $S^4$ exists: What is the monoid of smooth $S^4$'s (under connected sum) up to diffeomorphism? — answer reached score 18</title>
       <link>https://mathoverflow.net/a/518519</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518519</guid>
       <pubDate>Wed, 09 Dec 2026 05:45:50 +0000</pubDate>
-      <description>Answer by Ian Agol. Score when last checked: 12. Originally posted: 2026-12-08T06:22:45Z.</description>
+      <description>Answer by Ian Agol. Score when last checked: 18. Originally posted: 2026-12-08T06:22:45Z.</description>
     </item>
     <item>
       <title>How do Alpöge’s claimed bounds for the $abc$ conjecture compare with Mochizuki’s? — answer reached score 18</title>
@@ -691,20 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:516451</guid>
       <pubDate>Sun, 01 Nov 2026 15:09:12 +0000</pubDate>
       <description>Answer by Sam Hopkins. Score when last checked: 10. Originally posted: 2026-10-27T13:03:31Z.</description>
-    </item>
-    <item>
-      <title>Infinite almost rigid vertex-transitive graph — answer reached score 10</title>
-      <link>https://mathoverflow.net/a/516272</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:516272</guid>
-      <pubDate>Sat, 31 Oct 2026 21:34:36 +0000</pubDate>
-      <description>Answer by bof. Score when last checked: 10. Originally posted: 2026-10-22T10:29:37Z.</description>
-    </item>
-    <item>
-      <title>What is the purpose of publishing mathematical research in the age of AI? — answer reached score 10</title>
-      <link>https://mathoverflow.net/a/516449</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:516449</guid>
-      <pubDate>Sat, 31 Oct 2026 17:43:42 +0000</pubDate>
-      <description>Answer by Nate River. Score when last checked: 10. Originally posted: 2026-10-27T12:49:59Z.</description>
     </item>
   </channel>
 </rss>
