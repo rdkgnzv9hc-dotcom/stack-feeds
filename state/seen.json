@@ -1177,7 +1177,7 @@
       "229261": "2026-12-09T20:58:48.445311Z",
       "229264": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "history-high-score": {
     "entries": [
@@ -1189,7 +1189,7 @@
         "owner": "ccprog",
         "question_id": "81495",
         "question_title": "Where can one read Pope Urban VIII's prohibition(s) of the depictions of the Christian Trinity using three faces on one head?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-30T18:26:47Z",
@@ -1349,7 +1349,7 @@
       "81490": "2026-12-03T13:25:22.999535Z",
       "81497": "2026-12-07T21:53:46.330292Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1719,7 +1719,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "law-high-score": {
     "entries": [
@@ -1731,7 +1731,7 @@
         "owner": "Kevin",
         "question_id": "117116",
         "question_title": "Can closed cases be reopened if the defense lawyer should not have qualified to be a lawyer at the time?",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-12-06T08:27:11Z",
@@ -2842,7 +2842,7 @@
       "117102": "2026-12-08T20:27:02.540258Z",
       "117117": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "math-high-score": {
     "entries": [
@@ -3509,10 +3509,50 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-10T20:49:20Z",
+        "answer_id": "519575",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://mathoverflow.net/a/519575",
+        "owner": "Peter Scholze",
+        "question_id": "518553",
+        "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
+        "score": 66
+      },
+      {
+        "answer_created": "2026-12-10T12:32:42Z",
+        "answer_id": "519568",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://mathoverflow.net/a/519568",
+        "owner": "Carlo Beenakker",
+        "question_id": "519566",
+        "question_title": "The mathematics of the applications of AI to mathematics: any reference?",
+        "score": 12
+      },
+      {
+        "answer_created": "2026-12-02T13:20:23Z",
+        "answer_id": "518370",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://mathoverflow.net/a/518370",
+        "owner": "Timothy Chow",
+        "question_id": "518347",
+        "question_title": "Belief in some fragment of ZFC but not its entirety",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-01T19:00:18Z",
+        "answer_id": "518358",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://mathoverflow.net/a/518358",
+        "owner": "Mikhail Katz",
+        "question_id": "518347",
+        "question_title": "Belief in some fragment of ZFC but not its entirety",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-09T16:02:35Z",
         "answer_id": "518552",
@@ -3521,7 +3561,7 @@
         "owner": "kabenyuk",
         "question_id": "518546",
         "question_title": "Graphs of the same chromatic number without homomorphisms between them",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-08T05:50:23Z",
@@ -3541,7 +3581,7 @@
         "owner": "Wojowu",
         "question_id": "516012",
         "question_title": "What is an example of a finite unit-distance graph that isn't 5-colorable?",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-12-08T19:30:30Z",
@@ -3551,7 +3591,7 @@
         "owner": "Moritz Firsching",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-12-08T06:22:45Z",
@@ -3571,7 +3611,7 @@
         "owner": "Jos\u00e9 Hdz. Stgo.",
         "question_id": "518514",
         "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
-        "score": 18
+        "score": 21
       },
       {
         "answer_created": "2026-12-05T21:56:39Z",
@@ -3681,7 +3721,7 @@
         "owner": "Pace Nielsen",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 43
+        "score": 44
       },
       {
         "answer_created": "2026-12-06T01:27:26Z",
@@ -3701,7 +3741,7 @@
         "owner": "Benjamin Steinberg",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-05T20:05:12Z",
@@ -3791,7 +3831,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "518347",
         "question_title": "Belief in some fragment of ZFC but not its entirety",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-11-30T02:07:59Z",
@@ -3981,7 +4021,7 @@
         "owner": "Chris Bailey",
         "question_id": "518109",
         "question_title": "After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-11-23T01:13:49Z",
@@ -4472,46 +4512,6 @@
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
         "score": 29
-      },
-      {
-        "answer_created": "2026-11-01T12:56:29Z",
-        "answer_id": "516605",
-        "first_seen": "2026-11-02T15:52:40.196607Z",
-        "link": "https://mathoverflow.net/a/516605",
-        "owner": "Timothy Chow",
-        "question_id": "516603",
-        "question_title": "Was there any prior 'strong evidence' for ETH?",
-        "score": 14
-      },
-      {
-        "answer_created": "2026-11-01T19:51:00Z",
-        "answer_id": "516615",
-        "first_seen": "2026-11-01T23:35:30.280480Z",
-        "link": "https://mathoverflow.net/a/516615",
-        "owner": "Sanchayan Dutta",
-        "question_id": "516603",
-        "question_title": "Was there any prior 'strong evidence' for ETH?",
-        "score": 21
-      },
-      {
-        "answer_created": "2026-10-29T11:24:42Z",
-        "answer_id": "516530",
-        "first_seen": "2026-11-01T15:09:12.745405Z",
-        "link": "https://mathoverflow.net/a/516530",
-        "owner": "Wojowu",
-        "question_id": "516528",
-        "question_title": "Continuous surjection that is \"as injective as possible\"",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-10-27T13:03:31Z",
-        "answer_id": "516451",
-        "first_seen": "2026-11-01T15:09:12.745405Z",
-        "link": "https://mathoverflow.net/a/516451",
-        "owner": "Sam Hopkins",
-        "question_id": "516445",
-        "question_title": "What is the purpose of publishing mathematical research in the age of AI?",
-        "score": 10
       }
     ],
     "known": {
@@ -5193,6 +5193,8 @@
       "518309": "2026-11-30T08:34:23.017759Z",
       "518316": "2026-12-01T11:50:57.123782Z",
       "518351": "2026-12-02T10:53:21.310261Z",
+      "518358": "2026-12-11T03:27:41.477222Z",
+      "518370": "2026-12-11T03:27:41.477222Z",
       "518378": "2026-12-04T17:58:05.728156Z",
       "518402": "2026-12-04T08:37:30.051901Z",
       "518431": "2026-12-08T07:42:34.043631Z",
@@ -5216,9 +5218,11 @@
       "518519": "2026-12-09T05:45:50.726192Z",
       "518536": "2026-12-09T05:45:50.726192Z",
       "518545": "2026-12-09T20:58:48.445311Z",
-      "518552": "2026-12-10T09:37:48.965523Z"
+      "518552": "2026-12-10T09:37:48.965523Z",
+      "519568": "2026-12-11T03:27:41.477222Z",
+      "519575": "2026-12-11T03:27:41.477222Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5379,10 +5383,30 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-08T19:34:26Z",
+        "answer_id": "879177",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://physics.stackexchange.com/a/879177",
+        "owner": "Dale",
+        "question_id": "879174",
+        "question_title": "Dark energy density",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-08T09:05:44Z",
+        "answer_id": "879171",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://physics.stackexchange.com/a/879171",
+        "owner": "Roger V.",
+        "question_id": "879160",
+        "question_title": "Can we throw the Ising model on a sphere?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-08T12:34:27Z",
         "answer_id": "879173",
@@ -5391,7 +5415,7 @@
         "owner": "Teichhorn",
         "question_id": "879160",
         "question_title": "Can we throw the Ising model on a sphere?",
-        "score": 14
+        "score": 16
       },
       {
         "answer_created": "2026-12-08T11:28:17Z",
@@ -5401,7 +5425,7 @@
         "owner": "catalogue_number",
         "question_id": "879160",
         "question_title": "Can we throw the Ising model on a sphere?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-06T11:32:12Z",
@@ -6362,26 +6386,6 @@
         "question_id": "874608",
         "question_title": "What's wrong with this given argument below against more extreme weather events as a consequence of the fast rise of global temperature?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-07-29T20:57:14Z",
-        "answer_id": "874652",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874652",
-        "owner": "Dale",
-        "question_id": "874642",
-        "question_title": "Objects hanging off the edge of a table",
-        "score": 16
-      },
-      {
-        "answer_created": "2026-07-28T18:17:07Z",
-        "answer_id": "874619",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874619",
-        "owner": "naturallyInconsistent",
-        "question_id": "874608",
-        "question_title": "What's wrong with this given argument below against more extreme weather events as a consequence of the fast rise of global temperature?",
-        "score": 13
       }
     ],
     "known": {
@@ -6520,10 +6524,12 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z",
+      "879171": "2026-12-11T03:27:41.477222Z",
       "879172": "2026-12-09T05:45:50.726192Z",
-      "879173": "2026-12-09T20:58:48.445311Z"
+      "879173": "2026-12-09T20:58:48.445311Z",
+      "879177": "2026-12-11T03:27:41.477222Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6574,10 +6580,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-10T12:43:50Z",
+        "answer_id": "308749",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://scifi.stackexchange.com/a/308749",
+        "owner": "umopapisdn",
+        "question_id": "308748",
+        "question_title": "When was the first \"summon arrives far away from planned landing zone\"?",
+        "score": 18
+      },
       {
         "answer_created": "2026-12-09T00:49:45Z",
         "answer_id": "307744",
@@ -6586,7 +6602,7 @@
         "owner": "Skooba",
         "question_id": "307741",
         "question_title": "If a 200 bpm heart rate meant the Hulk, why didn\u2019t Bruce Banner take beta-blockers?",
-        "score": 16
+        "score": 23
       },
       {
         "answer_created": "2026-12-08T09:20:07Z",
@@ -6596,7 +6612,7 @@
         "owner": "Paulie_D",
         "question_id": "307737",
         "question_title": "Fantasy novel, read in the 80s. The MC is non-human with extra thumbs for unbreakable grip",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-08T06:43:26Z",
@@ -6616,7 +6632,7 @@
         "owner": "Valorum",
         "question_id": "307728",
         "question_title": "How many languages are represented auditorily in the Star Wars films",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-06T01:50:16Z",
@@ -7406,7 +7422,7 @@
         "owner": "Shawn",
         "question_id": "305993",
         "question_title": "Was this character supposed to be the Incredible Hulk?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-09-18T09:13:16Z",
@@ -7567,16 +7583,6 @@
         "question_id": "305824",
         "question_title": "When was the first future-predicting object that alters itself as the future changes (because of its presence)?",
         "score": 11
-      },
-      {
-        "answer_created": "2026-09-01T13:41:42Z",
-        "answer_id": "305822",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305822",
-        "owner": "Captain James T. Kirk",
-        "question_id": "305815",
-        "question_title": "After dying, in what form does a koloss spend time in the Cognitive Realm?",
-        "score": 18
       }
     ],
     "known": {
@@ -7763,9 +7769,10 @@
       "307731": "2026-12-08T20:27:02.540258Z",
       "307738": "2026-12-09T20:58:48.445311Z",
       "307739": "2026-12-09T20:58:48.445311Z",
-      "307744": "2026-12-09T20:58:48.445311Z"
+      "307744": "2026-12-09T20:58:48.445311Z",
+      "308749": "2026-12-11T03:27:41.477222Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "space-high-score": {
     "entries": [
@@ -7777,7 +7784,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 18
+        "score": 20
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -7787,7 +7794,7 @@
         "owner": "Yastreb",
         "question_id": "40254",
         "question_title": "Which object has been on other planet(s) or other natural bodies the most times? What if orbits count?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-11-04T14:12:29Z",
@@ -8311,10 +8318,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-10T11:45:38Z",
+        "answer_id": "277215",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277215",
+        "owner": "Mon",
+        "question_id": "276213",
+        "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-09T10:50:58Z",
+        "answer_id": "276209",
+        "first_seen": "2026-12-11T03:27:41.477222Z",
+        "link": "https://worldbuilding.stackexchange.com/a/276209",
+        "owner": "Trioxidane",
+        "question_id": "276205",
+        "question_title": "Help developing a navigational tool for a disc world",
+        "score": 7
+      },
       {
         "answer_created": "2026-12-09T20:00:09Z",
         "answer_id": "276217",
@@ -8323,7 +8350,7 @@
         "owner": "AlexP",
         "question_id": "276213",
         "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
-        "score": 6
+        "score": 16
       },
       {
         "answer_created": "2026-12-08T22:34:30Z",
@@ -8333,7 +8360,7 @@
         "owner": "g s",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 7
+        "score": 10
       },
       {
         "answer_created": "2026-12-09T07:19:29Z",
@@ -8353,7 +8380,7 @@
         "owner": "AlexP",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 10
+        "score": 16
       },
       {
         "answer_created": "2026-12-07T19:27:09Z",
@@ -8373,7 +8400,7 @@
         "owner": "Someone Else 37",
         "question_id": "276196",
         "question_title": "Is it possible for a planet's rings to orbit on a different axis than the planet's rotation?",
-        "score": 9
+        "score": 10
       },
       {
         "answer_created": "2026-12-05T06:15:47Z",
@@ -8383,7 +8410,7 @@
         "owner": "JBH",
         "question_id": "276189",
         "question_title": "Edited to DNA-altering viruses?",
-        "score": 9
+        "score": 10
       },
       {
         "answer_created": "2026-12-04T16:55:56Z",
@@ -9013,7 +9040,7 @@
         "owner": "IMP9024",
         "question_id": "275005",
         "question_title": "Would meteoric iron be practical to use as armor, assuming enough of it is collected?",
-        "score": 10
+        "score": 9
       },
       {
         "answer_created": "2026-11-11T22:33:10Z",
@@ -9294,26 +9321,6 @@
         "question_id": "274911",
         "question_title": "How to stop a bacteriophage naturally evolving",
         "score": 7
-      },
-      {
-        "answer_created": "2026-10-30T12:27:52Z",
-        "answer_id": "274901",
-        "first_seen": "2026-11-01T01:09:49.329920Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274901",
-        "owner": "30Keydet",
-        "question_id": "274896",
-        "question_title": "How to fake torture/ mistreatment",
-        "score": 6
-      },
-      {
-        "answer_created": "2026-10-29T07:45:35Z",
-        "answer_id": "274888",
-        "first_seen": "2026-10-30T19:22:12.009342Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274888",
-        "owner": "jcaron",
-        "question_id": "274877",
-        "question_title": "The legendary crossing of the strait: could it have actually happened?",
-        "score": 6
       }
     ],
     "known": {
@@ -9678,8 +9685,10 @@
       "276203": "2026-12-09T20:58:48.445311Z",
       "276204": "2026-12-10T09:37:48.965523Z",
       "276206": "2026-12-09T20:58:48.445311Z",
-      "276217": "2026-12-10T09:37:48.965523Z"
+      "276209": "2026-12-11T03:27:41.477222Z",
+      "276217": "2026-12-10T09:37:48.965523Z",
+      "277215": "2026-12-11T03:27:41.477222Z"
     },
-    "last_checked": "2026-12-10T09:37:48.965523Z"
+    "last_checked": "2026-12-11T03:27:41.477222Z"
   }
 }
