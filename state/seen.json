@@ -29,7 +29,7 @@
         "owner": "deee",
         "question_id": "229256",
         "question_title": "How to meet people at scientific conferences?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-06T22:15:10Z",
@@ -49,7 +49,7 @@
         "owner": "Buffy",
         "question_id": "229256",
         "question_title": "How to meet people at scientific conferences?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-04T00:07:57Z",
@@ -59,7 +59,7 @@
         "owner": "niemc",
         "question_id": "229241",
         "question_title": "How do I physically and mentally make myself sit down and study?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-02T01:47:05Z",
@@ -399,7 +399,7 @@
         "owner": "Buffy",
         "question_id": "228061",
         "question_title": "Does it make sense to contribute a chapter in book to an unknown publisher?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-11-06T12:51:11Z",
@@ -1177,10 +1177,20 @@
       "229261": "2026-12-09T20:58:48.445311Z",
       "229264": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "history-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-10T18:56:49Z",
+        "answer_id": "81509",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://history.stackexchange.com/a/81509",
+        "owner": "ccprog",
+        "question_id": "81508",
+        "question_title": "How did Romans calculate how long daytime was?",
+        "score": 17
+      },
       {
         "answer_created": "2026-12-04T16:56:47Z",
         "answer_id": "81497",
@@ -1347,9 +1357,10 @@
       "80460": "2026-11-23T21:25:08.981891Z",
       "80469": "2026-11-25T22:32:16.327433Z",
       "81490": "2026-12-03T13:25:22.999535Z",
-      "81497": "2026-12-07T21:53:46.330292Z"
+      "81497": "2026-12-07T21:53:46.330292Z",
+      "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1719,7 +1730,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "law-high-score": {
     "entries": [
@@ -2842,7 +2853,7 @@
       "117102": "2026-12-08T20:27:02.540258Z",
       "117117": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "math-high-score": {
     "entries": [
@@ -3509,7 +3520,7 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3521,7 +3532,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 66
+        "score": 111
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -3531,7 +3542,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "519566",
         "question_title": "The mathematics of the applications of AI to mathematics: any reference?",
-        "score": 12
+        "score": 15
       },
       {
         "answer_created": "2026-12-02T13:20:23Z",
@@ -3611,7 +3622,7 @@
         "owner": "Jos\u00e9 Hdz. Stgo.",
         "question_id": "518514",
         "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-05T21:56:39Z",
@@ -3711,7 +3722,7 @@
         "owner": "Timothy Chow",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 36
+        "score": 37
       },
       {
         "answer_created": "2026-12-07T04:51:38Z",
@@ -5222,7 +5233,7 @@
       "519568": "2026-12-11T03:27:41.477222Z",
       "519575": "2026-12-11T03:27:41.477222Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5383,10 +5394,40 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-10T13:49:05Z",
+        "answer_id": "880209",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://physics.stackexchange.com/a/880209",
+        "owner": "mmesser314",
+        "question_id": "880197",
+        "question_title": "Does hot tea cool faster if you dunk a biscuit in it?",
+        "score": 11
+      },
+      {
+        "answer_created": "2026-12-10T06:53:41Z",
+        "answer_id": "880200",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://physics.stackexchange.com/a/880200",
+        "owner": "GiorgioP-DoomsdayClockIsAt-85",
+        "question_id": "880197",
+        "question_title": "Does hot tea cool faster if you dunk a biscuit in it?",
+        "score": 15
+      },
+      {
+        "answer_created": "2026-12-06T13:09:20Z",
+        "answer_id": "879142",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://physics.stackexchange.com/a/879142",
+        "owner": "Cleonis",
+        "question_id": "879140",
+        "question_title": "Why does it always take exactly 12 minutes to cook rice?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-08T19:34:26Z",
         "answer_id": "879177",
@@ -5395,7 +5436,7 @@
         "owner": "Dale",
         "question_id": "879174",
         "question_title": "Dark energy density",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-12-08T09:05:44Z",
@@ -5415,7 +5456,7 @@
         "owner": "Teichhorn",
         "question_id": "879160",
         "question_title": "Can we throw the Ising model on a sphere?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-08T11:28:17Z",
@@ -5435,7 +5476,7 @@
         "owner": "Steeven",
         "question_id": "879140",
         "question_title": "Why does it always take exactly 12 minutes to cook rice?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-11-29T14:16:07Z",
@@ -5515,7 +5556,7 @@
         "owner": "StephenG - Help Ukraine",
         "question_id": "877808",
         "question_title": "Why can we feel gravity and electromagnetism in our daily lives, but not the weak and strong nuclear forces?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-20T06:18:10Z",
@@ -5525,7 +5566,7 @@
         "owner": "Agnius Vasiliauskas",
         "question_id": "877808",
         "question_title": "Why can we feel gravity and electromagnetism in our daily lives, but not the weak and strong nuclear forces?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-11-14T00:28:51Z",
@@ -6356,36 +6397,6 @@
         "question_id": "874778",
         "question_title": "Why does the product of an extensive and an intensive property give energy?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-08-03T18:59:27Z",
-        "answer_id": "874764",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874764",
-        "owner": "naturallyInconsistent",
-        "question_id": "874763",
-        "question_title": "Is the total number of nuclei conserved in nuclear decays?",
-        "score": 15
-      },
-      {
-        "answer_created": "2026-07-31T11:46:20Z",
-        "answer_id": "874691",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874691",
-        "owner": "Dale",
-        "question_id": "874681",
-        "question_title": "Why do particles have the masses they do?",
-        "score": 27
-      },
-      {
-        "answer_created": "2026-07-29T20:57:50Z",
-        "answer_id": "874653",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874653",
-        "owner": "cmaster - reinstate monica",
-        "question_id": "874608",
-        "question_title": "What's wrong with this given argument below against more extreme weather events as a consequence of the fast rise of global temperature?",
-        "score": 12
       }
     ],
     "known": {
@@ -6524,12 +6535,15 @@
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z",
       "879141": "2026-12-06T23:22:19.728018Z",
+      "879142": "2026-12-11T20:53:05.336273Z",
       "879171": "2026-12-11T03:27:41.477222Z",
       "879172": "2026-12-09T05:45:50.726192Z",
       "879173": "2026-12-09T20:58:48.445311Z",
-      "879177": "2026-12-11T03:27:41.477222Z"
+      "879177": "2026-12-11T03:27:41.477222Z",
+      "880200": "2026-12-11T20:53:05.336273Z",
+      "880209": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6541,7 +6555,7 @@
         "owner": "James K",
         "question_id": "95165",
         "question_title": "What's the Fabian Society, what does it stand for and how much power does it wield?",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-10-07T03:07:35Z",
@@ -6580,10 +6594,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-11T02:12:44Z",
+        "answer_id": "308768",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://scifi.stackexchange.com/a/308768",
+        "owner": "Milo P",
+        "question_id": "308767",
+        "question_title": "Who or what is the purple winged creature flying near Godzilla's mouth on the cover of Empire's February 2027 issue?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-10T12:43:50Z",
         "answer_id": "308749",
@@ -6592,7 +6616,7 @@
         "owner": "umopapisdn",
         "question_id": "308748",
         "question_title": "When was the first \"summon arrives far away from planned landing zone\"?",
-        "score": 18
+        "score": 23
       },
       {
         "answer_created": "2026-12-09T00:49:45Z",
@@ -6622,7 +6646,7 @@
         "owner": "Valorum",
         "question_id": "307718",
         "question_title": "Asimov short story? Widow talks to computer (AI) \u2014 changes over time",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-07T21:01:28Z",
@@ -7152,7 +7176,7 @@
         "owner": "Paul D. Waite",
         "question_id": "306232",
         "question_title": "Why was travelling across multiverse a big deal?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-10-14T19:56:37Z",
@@ -7573,16 +7597,6 @@
         "question_id": "3800",
         "question_title": "Was the pianist in Gattaca an \"in-valid\"?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-09-03T08:29:59Z",
-        "answer_id": "305843",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305843",
-        "owner": "galacticninja",
-        "question_id": "305824",
-        "question_title": "When was the first future-predicting object that alters itself as the future changes (because of its presence)?",
-        "score": 11
       }
     ],
     "known": {
@@ -7770,9 +7784,10 @@
       "307738": "2026-12-09T20:58:48.445311Z",
       "307739": "2026-12-09T20:58:48.445311Z",
       "307744": "2026-12-09T20:58:48.445311Z",
-      "308749": "2026-12-11T03:27:41.477222Z"
+      "308749": "2026-12-11T03:27:41.477222Z",
+      "308768": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "space-high-score": {
     "entries": [
@@ -7784,7 +7799,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -8318,10 +8333,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-10T14:16:22Z",
+        "answer_id": "277217",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277217",
+        "owner": "quarague",
+        "question_id": "276213",
+        "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-10T09:09:52Z",
+        "answer_id": "277214",
+        "first_seen": "2026-12-11T20:53:05.336273Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277214",
+        "owner": "kutuzof",
+        "question_id": "276213",
+        "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-10T11:45:38Z",
         "answer_id": "277215",
@@ -8330,7 +8365,7 @@
         "owner": "Mon",
         "question_id": "276213",
         "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
-        "score": 5
+        "score": 8
       },
       {
         "answer_created": "2026-12-09T10:50:58Z",
@@ -8350,7 +8385,7 @@
         "owner": "AlexP",
         "question_id": "276213",
         "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
-        "score": 16
+        "score": 20
       },
       {
         "answer_created": "2026-12-08T22:34:30Z",
@@ -8360,7 +8395,7 @@
         "owner": "g s",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-09T07:19:29Z",
@@ -8380,7 +8415,7 @@
         "owner": "AlexP",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 16
+        "score": 18
       },
       {
         "answer_created": "2026-12-07T19:27:09Z",
@@ -9301,26 +9336,6 @@
         "question_id": "274911",
         "question_title": "How to stop a bacteriophage naturally evolving",
         "score": 13
-      },
-      {
-        "answer_created": "2026-11-01T20:12:03Z",
-        "answer_id": "274914",
-        "first_seen": "2026-11-02T15:52:40.196607Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274914",
-        "owner": "Robert Rapplean",
-        "question_id": "274909",
-        "question_title": "How does water temperature vary with depth on a water world?",
-        "score": 18
-      },
-      {
-        "answer_created": "2026-11-01T10:42:45Z",
-        "answer_id": "274912",
-        "first_seen": "2026-11-02T15:52:40.196607Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274912",
-        "owner": "pndc",
-        "question_id": "274911",
-        "question_title": "How to stop a bacteriophage naturally evolving",
-        "score": 7
       }
     ],
     "known": {
@@ -9687,8 +9702,10 @@
       "276206": "2026-12-09T20:58:48.445311Z",
       "276209": "2026-12-11T03:27:41.477222Z",
       "276217": "2026-12-10T09:37:48.965523Z",
-      "277215": "2026-12-11T03:27:41.477222Z"
+      "277214": "2026-12-11T20:53:05.336273Z",
+      "277215": "2026-12-11T03:27:41.477222Z",
+      "277217": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T03:27:41.477222Z"
+    "last_checked": "2026-12-11T20:53:05.336273Z"
   }
 }
