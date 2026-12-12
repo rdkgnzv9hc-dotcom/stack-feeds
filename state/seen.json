@@ -1177,7 +1177,7 @@
       "229261": "2026-12-09T20:58:48.445311Z",
       "229264": "2026-12-09T05:45:50.726192Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "history-high-score": {
     "entries": [
@@ -1189,7 +1189,7 @@
         "owner": "ccprog",
         "question_id": "81508",
         "question_title": "How did Romans calculate how long daytime was?",
-        "score": 17
+        "score": 19
       },
       {
         "answer_created": "2026-12-04T16:56:47Z",
@@ -1360,7 +1360,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1730,7 +1730,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "law-high-score": {
     "entries": [
@@ -2853,7 +2853,7 @@
       "117102": "2026-12-08T20:27:02.540258Z",
       "117117": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "math-high-score": {
     "entries": [
@@ -2875,7 +2875,7 @@
         "owner": "Greg Martin",
         "question_id": "5154594",
         "question_title": "Prove $\\left(1+\\frac{1}{1+2}\\right)\\left(1+\\frac{1}{1+2+3}\\right) \\cdots\\left(1+\\frac{1}{1+2+\\cdots+n}\\right)<3 $",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-10-29T07:33:49Z",
@@ -3520,10 +3520,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-11T02:46:54Z",
+        "answer_id": "519579",
+        "first_seen": "2026-12-12T11:05:46.790647Z",
+        "link": "https://mathoverflow.net/a/519579",
+        "owner": "Timothy Chow",
+        "question_id": "519566",
+        "question_title": "The mathematics of the applications of AI to mathematics: any reference?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-10T20:49:20Z",
         "answer_id": "519575",
@@ -3532,7 +3542,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 111
+        "score": 133
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -3572,7 +3582,7 @@
         "owner": "kabenyuk",
         "question_id": "518546",
         "question_title": "Graphs of the same chromatic number without homomorphisms between them",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-08T05:50:23Z",
@@ -3632,7 +3642,7 @@
         "owner": "Sam Hopkins",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-07T20:02:07Z",
@@ -3652,7 +3662,7 @@
         "owner": "AnoE",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-05T01:21:26Z",
@@ -3722,7 +3732,7 @@
         "owner": "Timothy Chow",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 37
+        "score": 38
       },
       {
         "answer_created": "2026-12-07T04:51:38Z",
@@ -3732,7 +3742,7 @@
         "owner": "Pace Nielsen",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 44
+        "score": 45
       },
       {
         "answer_created": "2026-12-06T01:27:26Z",
@@ -3752,7 +3762,7 @@
         "owner": "Benjamin Steinberg",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-05T20:05:12Z",
@@ -3862,7 +3872,7 @@
         "owner": "a3nm",
         "question_id": "513540",
         "question_title": "Should we trust AI-generated formal proofs in Lean 4?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-11-29T18:47:49Z",
@@ -3882,7 +3892,7 @@
         "owner": "Sam Hopkins",
         "question_id": "518068",
         "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-11-26T13:13:43Z",
@@ -4513,16 +4523,6 @@
         "question_id": "516613",
         "question_title": "Grassmannians over non-Archimedean local fields",
         "score": 12
-      },
-      {
-        "answer_created": "2026-11-02T22:46:53Z",
-        "answer_id": "516638",
-        "first_seen": "2026-11-03T06:47:03.471385Z",
-        "link": "https://mathoverflow.net/a/516638",
-        "owner": "Sam Hopkins",
-        "question_id": "516637",
-        "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 29
       }
     ],
     "known": {
@@ -5231,9 +5231,10 @@
       "518545": "2026-12-09T20:58:48.445311Z",
       "518552": "2026-12-10T09:37:48.965523Z",
       "519568": "2026-12-11T03:27:41.477222Z",
-      "519575": "2026-12-11T03:27:41.477222Z"
+      "519575": "2026-12-11T03:27:41.477222Z",
+      "519579": "2026-12-12T11:05:46.790647Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5394,7 +5395,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6543,7 +6544,7 @@
       "880200": "2026-12-11T20:53:05.336273Z",
       "880209": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6594,7 +6595,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6606,7 +6607,7 @@
         "owner": "Milo P",
         "question_id": "308767",
         "question_title": "Who or what is the purple winged creature flying near Godzilla's mouth on the cover of Empire's February 2027 issue?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-10T12:43:50Z",
@@ -7787,7 +7788,7 @@
       "308749": "2026-12-11T03:27:41.477222Z",
       "308768": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "space-high-score": {
     "entries": [
@@ -7799,7 +7800,7 @@
         "owner": "Tristan",
         "question_id": "70821",
         "question_title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
-        "score": 21
+        "score": 23
       },
       {
         "answer_created": "2026-11-29T10:50:23Z",
@@ -8333,7 +8334,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8345,7 +8346,7 @@
         "owner": "quarague",
         "question_id": "276213",
         "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-10T09:09:52Z",
@@ -8365,7 +8366,7 @@
         "owner": "Mon",
         "question_id": "276213",
         "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-09T10:50:58Z",
@@ -8395,7 +8396,7 @@
         "owner": "g s",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-09T07:19:29Z",
@@ -9035,7 +9036,7 @@
         "owner": "Robert Rapplean",
         "question_id": "275005",
         "question_title": "Would meteoric iron be practical to use as armor, assuming enough of it is collected?",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-11-12T00:52:45Z",
@@ -9706,6 +9707,6 @@
       "277215": "2026-12-11T03:27:41.477222Z",
       "277217": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-11T20:53:05.336273Z"
+    "last_checked": "2026-12-12T11:05:46.790647Z"
   }
 }
