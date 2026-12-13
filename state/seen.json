@@ -2,6 +2,26 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-11T16:32:11Z",
+        "answer_id": "229290",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://academia.stackexchange.com/a/229290",
+        "owner": "Anyon",
+        "question_id": "229289",
+        "question_title": "Do I need to appeal to a \u2018wrong\u2019 review from PRL?",
+        "score": 11
+      },
+      {
+        "answer_created": "2026-11-22T12:19:03Z",
+        "answer_id": "229150",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://academia.stackexchange.com/a/229150",
+        "owner": "Buffy",
+        "question_id": "229149",
+        "question_title": "What are industry jobs like compared to academia?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-06T22:30:52Z",
         "answer_id": "229261",
         "first_seen": "2026-12-09T20:58:48.445311Z",
@@ -980,26 +1000,6 @@
         "question_id": "227666",
         "question_title": "What to do when one of the main results of a PhD thesis is generalized?",
         "score": 34
-      },
-      {
-        "answer_created": "2026-09-13T15:02:48Z",
-        "answer_id": "227654",
-        "first_seen": "2026-09-14T17:26:05.528585Z",
-        "link": "https://academia.stackexchange.com/a/227654",
-        "owner": "Buffy",
-        "question_id": "227652",
-        "question_title": "PhD in Math and Artificial Intelligence",
-        "score": 15
-      },
-      {
-        "answer_created": "2026-09-12T02:14:27Z",
-        "answer_id": "227649",
-        "first_seen": "2026-09-14T09:29:43.245557Z",
-        "link": "https://academia.stackexchange.com/a/227649",
-        "owner": "CrimsonDark",
-        "question_id": "227645",
-        "question_title": "I have published a wrong paper",
-        "score": 20
       }
     ],
     "known": {
@@ -1158,6 +1158,7 @@
       "228135": "2026-11-20T11:47:53.753615Z",
       "228146": "2026-11-23T21:25:08.981891Z",
       "229142": "2026-11-22T03:15:19.614794Z",
+      "229150": "2026-12-13T02:54:19.857311Z",
       "229162": "2026-11-25T22:32:16.327433Z",
       "229164": "2026-11-26T05:04:00.940133Z",
       "229165": "2026-11-25T12:55:27.999092Z",
@@ -1175,9 +1176,10 @@
       "229257": "2026-12-07T21:53:46.330292Z",
       "229260": "2026-12-07T21:53:46.330292Z",
       "229261": "2026-12-09T20:58:48.445311Z",
-      "229264": "2026-12-09T05:45:50.726192Z"
+      "229264": "2026-12-09T05:45:50.726192Z",
+      "229290": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "history-high-score": {
     "entries": [
@@ -1360,7 +1362,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1730,7 +1732,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "law-high-score": {
     "entries": [
@@ -2853,7 +2855,7 @@
       "117102": "2026-12-08T20:27:02.540258Z",
       "117117": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "math-high-score": {
     "entries": [
@@ -3520,10 +3522,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-12T20:24:24Z",
+        "answer_id": "519639",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://mathoverflow.net/a/519639",
+        "owner": "Wojowu",
+        "question_id": "518514",
+        "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-12T11:15:03Z",
+        "answer_id": "519614",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://mathoverflow.net/a/519614",
+        "owner": "Andr\u00e9 Henriques",
+        "question_id": "519613",
+        "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-11T02:46:54Z",
         "answer_id": "519579",
@@ -3542,7 +3564,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 133
+        "score": 144
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -3852,7 +3874,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "518347",
         "question_title": "Belief in some fragment of ZFC but not its entirety",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-11-30T02:07:59Z",
@@ -3902,7 +3924,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 29
+        "score": 31
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -4503,26 +4525,6 @@
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
         "score": 15
-      },
-      {
-        "answer_created": "2026-11-04T14:08:30Z",
-        "answer_id": "516678",
-        "first_seen": "2026-11-05T03:29:40.368034Z",
-        "link": "https://mathoverflow.net/a/516678",
-        "owner": "GH from MO",
-        "question_id": "516677",
-        "question_title": "Possible sign discrepancy in the proof of the quadratic large sieve",
-        "score": 14
-      },
-      {
-        "answer_created": "2026-11-01T23:00:00Z",
-        "answer_id": "516617",
-        "first_seen": "2026-11-03T20:58:49.087007Z",
-        "link": "https://mathoverflow.net/a/516617",
-        "owner": "Kenta Suzuki",
-        "question_id": "516613",
-        "question_title": "Grassmannians over non-Archimedean local fields",
-        "score": 12
       }
     ],
     "known": {
@@ -5232,9 +5234,11 @@
       "518552": "2026-12-10T09:37:48.965523Z",
       "519568": "2026-12-11T03:27:41.477222Z",
       "519575": "2026-12-11T03:27:41.477222Z",
-      "519579": "2026-12-12T11:05:46.790647Z"
+      "519579": "2026-12-12T11:05:46.790647Z",
+      "519614": "2026-12-13T02:54:19.857311Z",
+      "519639": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5395,7 +5399,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5407,7 +5411,7 @@
         "owner": "mmesser314",
         "question_id": "880197",
         "question_title": "Does hot tea cool faster if you dunk a biscuit in it?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-10T06:53:41Z",
@@ -6544,7 +6548,7 @@
       "880200": "2026-12-11T20:53:05.336273Z",
       "880209": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6595,10 +6599,30 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-11T20:18:41Z",
+        "answer_id": "308778",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://scifi.stackexchange.com/a/308778",
+        "owner": "DatuPuti",
+        "question_id": "308777",
+        "question_title": "Fantasy novel published before ~1990 \u2014 wizard discovers his beloved teapot is his most powerful magical instrument",
+        "score": 15
+      },
+      {
+        "answer_created": "2026-12-11T13:26:35Z",
+        "answer_id": "308773",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://scifi.stackexchange.com/a/308773",
+        "owner": "Skooba",
+        "question_id": "308771",
+        "question_title": "What is the job of Beaters in Quidditch",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-11T02:12:44Z",
         "answer_id": "308768",
@@ -6607,7 +6631,7 @@
         "owner": "Milo P",
         "question_id": "308767",
         "question_title": "Who or what is the purple winged creature flying near Godzilla's mouth on the cover of Empire's February 2027 issue?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-10T12:43:50Z",
@@ -6617,7 +6641,7 @@
         "owner": "umopapisdn",
         "question_id": "308748",
         "question_title": "When was the first \"summon arrives far away from planned landing zone\"?",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-12-09T00:49:45Z",
@@ -6867,7 +6891,7 @@
         "owner": "DavidW",
         "question_id": "306510",
         "question_title": "A short story about aliens who arrived using only wings on their shoulders (no spacecraft), in exact number, suddenly, get homesick, suddenly leave",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-11-14T10:17:52Z",
@@ -7177,7 +7201,7 @@
         "owner": "Paul D. Waite",
         "question_id": "306232",
         "question_title": "Why was travelling across multiverse a big deal?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-10-14T19:56:37Z",
@@ -7578,26 +7602,6 @@
         "question_id": "305871",
         "question_title": "Trying to recall a story about a captured alien unknowingly tortured by well meaning humans",
         "score": 31
-      },
-      {
-        "answer_created": "2026-09-06T04:51:53Z",
-        "answer_id": "305860",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305860",
-        "owner": "Lexible",
-        "question_id": "305858",
-        "question_title": "When was the first mention of a Japan-analogue in a fantasy world that doesn't have significance to the overall story?",
-        "score": 14
-      },
-      {
-        "answer_created": "2026-09-04T21:39:25Z",
-        "answer_id": "305853",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305853",
-        "owner": "J-J-J",
-        "question_id": "3800",
-        "question_title": "Was the pianist in Gattaca an \"in-valid\"?",
-        "score": 13
       }
     ],
     "known": {
@@ -7786,9 +7790,11 @@
       "307739": "2026-12-09T20:58:48.445311Z",
       "307744": "2026-12-09T20:58:48.445311Z",
       "308749": "2026-12-11T03:27:41.477222Z",
-      "308768": "2026-12-11T20:53:05.336273Z"
+      "308768": "2026-12-11T20:53:05.336273Z",
+      "308773": "2026-12-13T02:54:19.857311Z",
+      "308778": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "space-high-score": {
     "entries": [
@@ -8334,10 +8340,40 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-12T05:45:13Z",
+        "answer_id": "277228",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277228",
+        "owner": "Dmyt",
+        "question_id": "277227",
+        "question_title": "How can monster hunters prove that they have killed a powerful monster?",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-11T08:54:32Z",
+        "answer_id": "277221",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277221",
+        "owner": "Trish",
+        "question_id": "276213",
+        "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-10T13:57:03Z",
+        "answer_id": "277216",
+        "first_seen": "2026-12-13T02:54:19.857311Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277216",
+        "owner": "Nuclear Hoagie",
+        "question_id": "276202",
+        "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-10T14:16:22Z",
         "answer_id": "277217",
@@ -8386,7 +8422,7 @@
         "owner": "AlexP",
         "question_id": "276213",
         "question_title": "In a near-future U.S. second civil war, starving city dwellers find themselves with only one choice",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-08T22:34:30Z",
@@ -9307,36 +9343,6 @@
         "question_id": "274919",
         "question_title": "How could a poison cause patches of black hair on someone's scalp?",
         "score": 9
-      },
-      {
-        "answer_created": "2026-11-02T12:47:23Z",
-        "answer_id": "274917",
-        "first_seen": "2026-11-03T20:58:49.087007Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274917",
-        "owner": "Nightrider",
-        "question_id": "274909",
-        "question_title": "How does water temperature vary with depth on a water world?",
-        "score": 7
-      },
-      {
-        "answer_created": "2026-11-03T02:08:11Z",
-        "answer_id": "274922",
-        "first_seen": "2026-11-03T15:07:53.160808Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274922",
-        "owner": "g s",
-        "question_id": "274920",
-        "question_title": "Can you hide a dwarf planet/planet in the Solar System?",
-        "score": 24
-      },
-      {
-        "answer_created": "2026-11-02T00:52:58Z",
-        "answer_id": "274916",
-        "first_seen": "2026-11-02T15:52:40.196607Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274916",
-        "owner": "bob1",
-        "question_id": "274911",
-        "question_title": "How to stop a bacteriophage naturally evolving",
-        "score": 13
       }
     ],
     "known": {
@@ -9705,8 +9711,11 @@
       "276217": "2026-12-10T09:37:48.965523Z",
       "277214": "2026-12-11T20:53:05.336273Z",
       "277215": "2026-12-11T03:27:41.477222Z",
-      "277217": "2026-12-11T20:53:05.336273Z"
+      "277216": "2026-12-13T02:54:19.857311Z",
+      "277217": "2026-12-11T20:53:05.336273Z",
+      "277221": "2026-12-13T02:54:19.857311Z",
+      "277228": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-12T11:05:46.790647Z"
+    "last_checked": "2026-12-13T02:54:19.857311Z"
   }
 }
