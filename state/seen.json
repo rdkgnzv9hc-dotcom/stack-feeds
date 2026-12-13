@@ -9,7 +9,7 @@
         "owner": "Anyon",
         "question_id": "229289",
         "question_title": "Do I need to appeal to a \u2018wrong\u2019 review from PRL?",
-        "score": 11
+        "score": 14
       },
       {
         "answer_created": "2026-11-22T12:19:03Z",
@@ -1179,7 +1179,7 @@
       "229264": "2026-12-09T05:45:50.726192Z",
       "229290": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "history-high-score": {
     "entries": [
@@ -1362,7 +1362,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1732,7 +1732,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "law-high-score": {
     "entries": [
@@ -2855,7 +2855,7 @@
       "117102": "2026-12-08T20:27:02.540258Z",
       "117117": "2026-12-10T09:37:48.965523Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "math-high-score": {
     "entries": [
@@ -2877,7 +2877,7 @@
         "owner": "Greg Martin",
         "question_id": "5154594",
         "question_title": "Prove $\\left(1+\\frac{1}{1+2}\\right)\\left(1+\\frac{1}{1+2+3}\\right) \\cdots\\left(1+\\frac{1}{1+2+\\cdots+n}\\right)<3 $",
-        "score": 30
+        "score": 31
       },
       {
         "answer_created": "2026-10-29T07:33:49Z",
@@ -3522,10 +3522,30 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-12T23:23:42Z",
+        "answer_id": "519643",
+        "first_seen": "2026-12-13T17:42:52.419734Z",
+        "link": "https://mathoverflow.net/a/519643",
+        "owner": "Francois Ziegler",
+        "question_id": "519613",
+        "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-12T23:15:44Z",
+        "answer_id": "519642",
+        "first_seen": "2026-12-13T17:42:52.419734Z",
+        "link": "https://mathoverflow.net/a/519642",
+        "owner": "Joel David Hamkins",
+        "question_id": "519613",
+        "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
+        "score": 21
+      },
       {
         "answer_created": "2026-12-12T20:24:24Z",
         "answer_id": "519639",
@@ -3534,7 +3554,7 @@
         "owner": "Wojowu",
         "question_id": "518514",
         "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-12T11:15:03Z",
@@ -3544,7 +3564,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 12
+        "score": 20
       },
       {
         "answer_created": "2026-12-11T02:46:54Z",
@@ -3564,7 +3584,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 144
+        "score": 151
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -3654,7 +3674,7 @@
         "owner": "Jos\u00e9 Hdz. Stgo.",
         "question_id": "518514",
         "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-12-05T21:56:39Z",
@@ -3924,7 +3944,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -3934,7 +3954,7 @@
         "owner": "Timothy Chow",
         "question_id": "518197",
         "question_title": "What are the implications of a proof that $VP \\neq VNP$?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-25T16:03:26Z",
@@ -3944,7 +3964,7 @@
         "owner": "Shahrooz Janbaz",
         "question_id": "518197",
         "question_title": "What are the implications of a proof that $VP \\neq VNP$?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-25T15:53:10Z",
@@ -4505,26 +4525,6 @@
         "question_id": "515968",
         "question_title": "Consequences of quasi-RH",
         "score": 14
-      },
-      {
-        "answer_created": "2026-11-05T18:49:22Z",
-        "answer_id": "516691",
-        "first_seen": "2026-11-06T09:24:42.998985Z",
-        "link": "https://mathoverflow.net/a/516691",
-        "owner": "Denis T",
-        "question_id": "516689",
-        "question_title": "Question about group rings",
-        "score": 16
-      },
-      {
-        "answer_created": "2026-11-03T15:16:15Z",
-        "answer_id": "516656",
-        "first_seen": "2026-11-05T12:20:59.315035Z",
-        "link": "https://mathoverflow.net/a/516656",
-        "owner": "Timothy Chow",
-        "question_id": "516637",
-        "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 15
       }
     ],
     "known": {
@@ -5236,9 +5236,11 @@
       "519575": "2026-12-11T03:27:41.477222Z",
       "519579": "2026-12-12T11:05:46.790647Z",
       "519614": "2026-12-13T02:54:19.857311Z",
-      "519639": "2026-12-13T02:54:19.857311Z"
+      "519639": "2026-12-13T02:54:19.857311Z",
+      "519642": "2026-12-13T17:42:52.419734Z",
+      "519643": "2026-12-13T17:42:52.419734Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5399,7 +5401,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6548,7 +6550,7 @@
       "880200": "2026-12-11T20:53:05.336273Z",
       "880209": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6599,7 +6601,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6641,7 +6643,7 @@
         "owner": "umopapisdn",
         "question_id": "308748",
         "question_title": "When was the first \"summon arrives far away from planned landing zone\"?",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-12-09T00:49:45Z",
@@ -7794,7 +7796,7 @@
       "308773": "2026-12-13T02:54:19.857311Z",
       "308778": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "space-high-score": {
     "entries": [
@@ -8340,10 +8342,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-13T04:12:17Z",
+        "answer_id": "277241",
+        "first_seen": "2026-12-13T17:42:52.419734Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277241",
+        "owner": "Mon",
+        "question_id": "277233",
+        "question_title": "What can cause the LEFT-side to be the position of honour in a nation of RIGHT-handers?",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-13T03:20:16Z",
+        "answer_id": "277239",
+        "first_seen": "2026-12-13T17:42:52.419734Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277239",
+        "owner": "Thucydides",
+        "question_id": "277236",
+        "question_title": "Containers that can fool X-ray scanners",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-12T05:45:13Z",
         "answer_id": "277228",
@@ -9323,26 +9345,6 @@
         "question_id": "274920",
         "question_title": "Can you hide a dwarf planet/planet in the Solar System?",
         "score": 5
-      },
-      {
-        "answer_created": "2026-11-04T16:37:29Z",
-        "answer_id": "274935",
-        "first_seen": "2026-11-04T22:39:16.353041Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274935",
-        "owner": "JBH",
-        "question_id": "274932",
-        "question_title": "How much food do humanoids need to power their forehead radio for daily use?",
-        "score": 18
-      },
-      {
-        "answer_created": "2026-11-03T09:38:54Z",
-        "answer_id": "274925",
-        "first_seen": "2026-11-03T20:58:49.087007Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274925",
-        "owner": "AlexP",
-        "question_id": "274919",
-        "question_title": "How could a poison cause patches of black hair on someone's scalp?",
-        "score": 9
       }
     ],
     "known": {
@@ -9714,8 +9716,10 @@
       "277216": "2026-12-13T02:54:19.857311Z",
       "277217": "2026-12-11T20:53:05.336273Z",
       "277221": "2026-12-13T02:54:19.857311Z",
-      "277228": "2026-12-13T02:54:19.857311Z"
+      "277228": "2026-12-13T02:54:19.857311Z",
+      "277239": "2026-12-13T17:42:52.419734Z",
+      "277241": "2026-12-13T17:42:52.419734Z"
     },
-    "last_checked": "2026-12-13T02:54:19.857311Z"
+    "last_checked": "2026-12-13T17:42:52.419734Z"
   }
 }
