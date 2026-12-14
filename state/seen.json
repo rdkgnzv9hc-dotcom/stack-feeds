@@ -1179,7 +1179,7 @@
       "229264": "2026-12-09T05:45:50.726192Z",
       "229290": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "history-high-score": {
     "entries": [
@@ -1362,7 +1362,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1732,10 +1732,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-12T23:44:15Z",
+        "answer_id": "118131",
+        "first_seen": "2026-12-14T07:53:53.923189Z",
+        "link": "https://law.stackexchange.com/a/118131",
+        "owner": "Jen",
+        "question_id": "118130",
+        "question_title": "Is it legal for a phone maker to remove working features from a device through an OS update?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-08T16:28:23Z",
         "answer_id": "117117",
@@ -2725,16 +2735,6 @@
         "question_id": "115172",
         "question_title": "What is the timeline on avulsion law?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-07-28T00:18:32Z",
-        "answer_id": "115171",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115171",
-        "owner": "littleadv",
-        "question_id": "115169",
-        "question_title": "Would the Trojan Horse ruse be legal under the modern laws of war?",
-        "score": 17
       }
     ],
     "known": {
@@ -2853,9 +2853,10 @@
       "117081": "2026-12-04T08:37:30.051901Z",
       "117083": "2026-12-04T08:37:30.051901Z",
       "117102": "2026-12-08T20:27:02.540258Z",
-      "117117": "2026-12-10T09:37:48.965523Z"
+      "117117": "2026-12-10T09:37:48.965523Z",
+      "118131": "2026-12-14T07:53:53.923189Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "math-high-score": {
     "entries": [
@@ -3522,10 +3523,20 @@
       "5154598": "2026-11-20T20:19:24.908611Z",
       "5154755": "2026-11-22T11:33:45.492857Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-13T08:18:18Z",
+        "answer_id": "519659",
+        "first_seen": "2026-12-14T07:53:53.923189Z",
+        "link": "https://mathoverflow.net/a/519659",
+        "owner": "Wojowu",
+        "question_id": "519651",
+        "question_title": "What are the most interesting 'counterfactual proofs'?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-12T23:23:42Z",
         "answer_id": "519643",
@@ -3534,7 +3545,7 @@
         "owner": "Francois Ziegler",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-12-12T23:15:44Z",
@@ -3544,7 +3555,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 21
+        "score": 27
       },
       {
         "answer_created": "2026-12-12T20:24:24Z",
@@ -3564,7 +3575,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 20
+        "score": 29
       },
       {
         "answer_created": "2026-12-11T02:46:54Z",
@@ -3584,7 +3595,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 151
+        "score": 153
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -3624,7 +3635,7 @@
         "owner": "kabenyuk",
         "question_id": "518546",
         "question_title": "Graphs of the same chromatic number without homomorphisms between them",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-08T05:50:23Z",
@@ -4515,16 +4526,6 @@
         "question_id": "516637",
         "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-11-05T18:30:19Z",
-        "answer_id": "516690",
-        "first_seen": "2026-11-06T17:29:36.054589Z",
-        "link": "https://mathoverflow.net/a/516690",
-        "owner": "Ian Agol",
-        "question_id": "515968",
-        "question_title": "Consequences of quasi-RH",
-        "score": 14
       }
     ],
     "known": {
@@ -5238,9 +5239,10 @@
       "519614": "2026-12-13T02:54:19.857311Z",
       "519639": "2026-12-13T02:54:19.857311Z",
       "519642": "2026-12-13T17:42:52.419734Z",
-      "519643": "2026-12-13T17:42:52.419734Z"
+      "519643": "2026-12-13T17:42:52.419734Z",
+      "519659": "2026-12-14T07:53:53.923189Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5401,7 +5403,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6550,7 +6552,7 @@
       "880200": "2026-12-11T20:53:05.336273Z",
       "880209": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6601,7 +6603,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6613,7 +6615,7 @@
         "owner": "DatuPuti",
         "question_id": "308777",
         "question_title": "Fantasy novel published before ~1990 \u2014 wizard discovers his beloved teapot is his most powerful magical instrument",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-11T13:26:35Z",
@@ -6623,7 +6625,7 @@
         "owner": "Skooba",
         "question_id": "308771",
         "question_title": "What is the job of Beaters in Quidditch",
-        "score": 12
+        "score": 16
       },
       {
         "answer_created": "2026-12-11T02:12:44Z",
@@ -6633,7 +6635,7 @@
         "owner": "Milo P",
         "question_id": "308767",
         "question_title": "Who or what is the purple winged creature flying near Godzilla's mouth on the cover of Empire's February 2027 issue?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-10T12:43:50Z",
@@ -7796,7 +7798,7 @@
       "308773": "2026-12-13T02:54:19.857311Z",
       "308778": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "space-high-score": {
     "entries": [
@@ -8342,10 +8344,20 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-12T18:50:19Z",
+        "answer_id": "277232",
+        "first_seen": "2026-12-14T07:53:53.923189Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277232",
+        "owner": "AlexP",
+        "question_id": "277230",
+        "question_title": "How to Create Realistic Climate Zones on a Slow-Rotating Planet (180-Hour Rotation)?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-13T04:12:17Z",
         "answer_id": "277241",
@@ -8354,7 +8366,7 @@
         "owner": "Mon",
         "question_id": "277233",
         "question_title": "What can cause the LEFT-side to be the position of honour in a nation of RIGHT-handers?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-13T03:20:16Z",
@@ -8364,7 +8376,7 @@
         "owner": "Thucydides",
         "question_id": "277236",
         "question_title": "Containers that can fool X-ray scanners",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-12T05:45:13Z",
@@ -9335,16 +9347,6 @@
         "question_id": "274931",
         "question_title": "Would life that used sulfuric acid in place of water also have to be silicon based?",
         "score": 5
-      },
-      {
-        "answer_created": "2026-11-03T03:31:48Z",
-        "answer_id": "274923",
-        "first_seen": "2026-11-05T12:20:59.315035Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274923",
-        "owner": "Escaped dental patient.",
-        "question_id": "274920",
-        "question_title": "Can you hide a dwarf planet/planet in the Solar System?",
-        "score": 5
       }
     ],
     "known": {
@@ -9717,9 +9719,10 @@
       "277217": "2026-12-11T20:53:05.336273Z",
       "277221": "2026-12-13T02:54:19.857311Z",
       "277228": "2026-12-13T02:54:19.857311Z",
+      "277232": "2026-12-14T07:53:53.923189Z",
       "277239": "2026-12-13T17:42:52.419734Z",
       "277241": "2026-12-13T17:42:52.419734Z"
     },
-    "last_checked": "2026-12-13T17:42:52.419734Z"
+    "last_checked": "2026-12-14T07:53:53.923189Z"
   }
 }
