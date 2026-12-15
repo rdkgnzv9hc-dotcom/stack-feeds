@@ -9,7 +9,7 @@
         "owner": "Anyon",
         "question_id": "229289",
         "question_title": "Do I need to appeal to a \u2018wrong\u2019 review from PRL?",
-        "score": 14
+        "score": 16
       },
       {
         "answer_created": "2026-11-22T12:19:03Z",
@@ -1179,7 +1179,7 @@
       "229264": "2026-12-09T05:45:50.726192Z",
       "229290": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "history-high-score": {
     "entries": [
@@ -1191,7 +1191,7 @@
         "owner": "ccprog",
         "question_id": "81508",
         "question_title": "How did Romans calculate how long daytime was?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-04T16:56:47Z",
@@ -1231,7 +1231,7 @@
         "owner": "user182601",
         "question_id": "80459",
         "question_title": "What does \"I spill only 70000 beans a week into my interior\" mean?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-11-10T01:49:41Z",
@@ -1362,7 +1362,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1732,7 +1732,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "law-high-score": {
     "entries": [
@@ -1744,7 +1744,7 @@
         "owner": "Jen",
         "question_id": "118130",
         "question_title": "Is it legal for a phone maker to remove working features from a device through an OS update?",
-        "score": 12
+        "score": 25
       },
       {
         "answer_created": "2026-12-08T16:28:23Z",
@@ -2856,10 +2856,20 @@
       "117117": "2026-12-10T09:37:48.965523Z",
       "118131": "2026-12-14T07:53:53.923189Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "math-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-13T20:56:23Z",
+        "answer_id": "5158448",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://math.stackexchange.com/a/5158448",
+        "owner": "Servaes",
+        "question_id": "5158429",
+        "question_title": "Futurama: complicated math symbol on a die",
+        "score": 27
+      },
       {
         "answer_created": "2026-11-20T00:35:06Z",
         "answer_id": "5154755",
@@ -3521,12 +3531,83 @@
       "5150058": "2026-09-24T18:30:41.045206Z",
       "5153098": "2026-11-01T15:09:12.745405Z",
       "5154598": "2026-11-20T20:19:24.908611Z",
-      "5154755": "2026-11-22T11:33:45.492857Z"
+      "5154755": "2026-11-22T11:33:45.492857Z",
+      "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-14T22:18:04Z",
+        "answer_id": "519707",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519707",
+        "owner": "Jake Levinson",
+        "question_id": "519700",
+        "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
+        "score": 19
+      },
+      {
+        "answer_created": "2026-12-14T20:28:58Z",
+        "answer_id": "519705",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519705",
+        "owner": "Andr\u00e9 Henriques",
+        "question_id": "519700",
+        "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
+        "score": 14
+      },
+      {
+        "answer_created": "2026-12-14T20:06:57Z",
+        "answer_id": "519703",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519703",
+        "owner": "user1149748",
+        "question_id": "519700",
+        "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
+        "score": 11
+      },
+      {
+        "answer_created": "2026-12-14T11:09:37Z",
+        "answer_id": "519690",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519690",
+        "owner": "Joshua P. Swanson",
+        "question_id": "519685",
+        "question_title": "Publication and priority in mathematics in the age of generative AI",
+        "score": 12
+      },
+      {
+        "answer_created": "2026-12-14T10:51:26Z",
+        "answer_id": "519689",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519689",
+        "owner": "Carlo Beenakker",
+        "question_id": "519685",
+        "question_title": "Publication and priority in mathematics in the age of generative AI",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-14T10:16:59Z",
+        "answer_id": "519686",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519686",
+        "owner": "Dirk",
+        "question_id": "519685",
+        "question_title": "Publication and priority in mathematics in the age of generative AI",
+        "score": 17
+      },
+      {
+        "answer_created": "2026-12-12T23:10:32Z",
+        "answer_id": "519641",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://mathoverflow.net/a/519641",
+        "owner": "Timothy Chow",
+        "question_id": "519613",
+        "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-13T08:18:18Z",
         "answer_id": "519659",
@@ -3535,7 +3616,7 @@
         "owner": "Wojowu",
         "question_id": "519651",
         "question_title": "What are the most interesting 'counterfactual proofs'?",
-        "score": 12
+        "score": 15
       },
       {
         "answer_created": "2026-12-12T23:23:42Z",
@@ -3545,7 +3626,7 @@
         "owner": "Francois Ziegler",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-12T23:15:44Z",
@@ -3555,7 +3636,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 27
+        "score": 31
       },
       {
         "answer_created": "2026-12-12T20:24:24Z",
@@ -3565,7 +3646,7 @@
         "owner": "Wojowu",
         "question_id": "518514",
         "question_title": "How do Alp\u00f6ge\u2019s claimed bounds for the $abc$ conjecture compare with Mochizuki\u2019s?",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-12-12T11:15:03Z",
@@ -3575,7 +3656,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 29
+        "score": 33
       },
       {
         "answer_created": "2026-12-11T02:46:54Z",
@@ -3595,7 +3676,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 153
+        "score": 158
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -3925,7 +4006,7 @@
         "owner": "a3nm",
         "question_id": "513540",
         "question_title": "Should we trust AI-generated formal proofs in Lean 4?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-11-29T18:47:49Z",
@@ -3955,7 +4036,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 32
+        "score": 34
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -4456,76 +4537,6 @@
         "question_id": "516577",
         "question_title": "A generically absolute variant of HOD?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-11-08T17:23:59Z",
-        "answer_id": "516777",
-        "first_seen": "2026-11-10T01:31:25.687392Z",
-        "link": "https://mathoverflow.net/a/516777",
-        "owner": "Shahrooz Janbaz",
-        "question_id": "516769",
-        "question_title": "The Erd\u0151s\u2013S\u00f3s Theorem",
-        "score": 13
-      },
-      {
-        "answer_created": "2026-11-07T08:31:08Z",
-        "answer_id": "516745",
-        "first_seen": "2026-11-08T15:12:42.653881Z",
-        "link": "https://mathoverflow.net/a/516745",
-        "owner": "varkor",
-        "question_id": "436335",
-        "question_title": "Online encyclopedia of categories?",
-        "score": 11
-      },
-      {
-        "answer_created": "2026-11-07T21:33:47Z",
-        "answer_id": "516753",
-        "first_seen": "2026-11-08T07:20:39.147844Z",
-        "link": "https://mathoverflow.net/a/516753",
-        "owner": "Pace Nielsen",
-        "question_id": "19840",
-        "question_title": "How do we recognize an integer inside the rationals?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-11-02T07:20:12Z",
-        "answer_id": "516625",
-        "first_seen": "2026-11-07T20:52:51.010174Z",
-        "link": "https://mathoverflow.net/a/516625",
-        "owner": "Sharky Kesa",
-        "question_id": "516514",
-        "question_title": "Can $\\mathbb N_{\\ge 3}$ be partitioned into Pythagorean triples?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-10-30T23:38:32Z",
-        "answer_id": "516579",
-        "first_seen": "2026-11-07T16:26:19.243802Z",
-        "link": "https://mathoverflow.net/a/516579",
-        "owner": "Elliot Glazer",
-        "question_id": "516537",
-        "question_title": "Is cardinal assignment impossible in ZC?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-06T12:39:45Z",
-        "answer_id": "516724",
-        "first_seen": "2026-11-06T23:08:17.208597Z",
-        "link": "https://mathoverflow.net/a/516724",
-        "owner": "Andreas Lietz",
-        "question_id": "516717",
-        "question_title": "Consistent continuous surjection $c:[0,1]\\to[0,1]$",
-        "score": 11
-      },
-      {
-        "answer_created": "2026-11-03T08:56:11Z",
-        "answer_id": "516646",
-        "first_seen": "2026-11-06T23:08:17.208597Z",
-        "link": "https://mathoverflow.net/a/516646",
-        "owner": "Liviu Nicolaescu",
-        "question_id": "516637",
-        "question_title": "Are there academic situations in which artificial mathematical motivation has merit?",
-        "score": 12
       }
     ],
     "known": {
@@ -5238,11 +5249,18 @@
       "519579": "2026-12-12T11:05:46.790647Z",
       "519614": "2026-12-13T02:54:19.857311Z",
       "519639": "2026-12-13T02:54:19.857311Z",
+      "519641": "2026-12-15T05:07:27.944411Z",
       "519642": "2026-12-13T17:42:52.419734Z",
       "519643": "2026-12-13T17:42:52.419734Z",
-      "519659": "2026-12-14T07:53:53.923189Z"
+      "519659": "2026-12-14T07:53:53.923189Z",
+      "519686": "2026-12-15T05:07:27.944411Z",
+      "519689": "2026-12-15T05:07:27.944411Z",
+      "519690": "2026-12-15T05:07:27.944411Z",
+      "519703": "2026-12-15T05:07:27.944411Z",
+      "519705": "2026-12-15T05:07:27.944411Z",
+      "519707": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5403,7 +5421,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6552,7 +6570,7 @@
       "880200": "2026-12-11T20:53:05.336273Z",
       "880209": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6603,7 +6621,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6625,7 +6643,7 @@
         "owner": "Skooba",
         "question_id": "308771",
         "question_title": "What is the job of Beaters in Quidditch",
-        "score": 16
+        "score": 20
       },
       {
         "answer_created": "2026-12-11T02:12:44Z",
@@ -6645,7 +6663,7 @@
         "owner": "umopapisdn",
         "question_id": "308748",
         "question_title": "When was the first \"summon arrives far away from planned landing zone\"?",
-        "score": 25
+        "score": 27
       },
       {
         "answer_created": "2026-12-09T00:49:45Z",
@@ -7798,7 +7816,7 @@
       "308773": "2026-12-13T02:54:19.857311Z",
       "308778": "2026-12-13T02:54:19.857311Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "space-high-score": {
     "entries": [
@@ -8344,10 +8362,100 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-14T10:15:47Z",
+        "answer_id": "277259",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277259",
+        "owner": "j4nd3r53n",
+        "question_id": "277231",
+        "question_title": "Speculative evolution - what comes after mammals",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-14T01:28:02Z",
+        "answer_id": "277255",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277255",
+        "owner": "KerrAvon2055",
+        "question_id": "277231",
+        "question_title": "Speculative evolution - what comes after mammals",
+        "score": 9
+      },
+      {
+        "answer_created": "2026-12-13T22:46:05Z",
+        "answer_id": "277253",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277253",
+        "owner": "AlexP",
+        "question_id": "277250",
+        "question_title": "Are the tectonics on my world correct?",
+        "score": 7
+      },
+      {
+        "answer_created": "2026-12-13T16:34:25Z",
+        "answer_id": "277248",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277248",
+        "owner": "\u00c1ngel",
+        "question_id": "277236",
+        "question_title": "Containers that can fool X-ray scanners",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-13T16:16:31Z",
+        "answer_id": "277247",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277247",
+        "owner": "toolforger",
+        "question_id": "277230",
+        "question_title": "How to Create Realistic Climate Zones on a Slow-Rotating Planet (180-Hour Rotation)?",
+        "score": 7
+      },
+      {
+        "answer_created": "2026-12-13T10:45:20Z",
+        "answer_id": "277245",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277245",
+        "owner": "LSerni",
+        "question_id": "277236",
+        "question_title": "Containers that can fool X-ray scanners",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-13T03:32:11Z",
+        "answer_id": "277240",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277240",
+        "owner": "AlexP",
+        "question_id": "277236",
+        "question_title": "Containers that can fool X-ray scanners",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-13T02:34:23Z",
+        "answer_id": "277237",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277237",
+        "owner": "E Tam",
+        "question_id": "277233",
+        "question_title": "What can cause the LEFT-side to be the position of honour in a nation of RIGHT-handers?",
+        "score": 7
+      },
+      {
+        "answer_created": "2026-12-12T23:52:33Z",
+        "answer_id": "277234",
+        "first_seen": "2026-12-15T05:07:27.944411Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277234",
+        "owner": "Pica",
+        "question_id": "277231",
+        "question_title": "Speculative evolution - what comes after mammals",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-12T18:50:19Z",
         "answer_id": "277232",
@@ -8356,7 +8464,7 @@
         "owner": "AlexP",
         "question_id": "277230",
         "question_title": "How to Create Realistic Climate Zones on a Slow-Rotating Planet (180-Hour Rotation)?",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-12-13T04:12:17Z",
@@ -8366,7 +8474,7 @@
         "owner": "Mon",
         "question_id": "277233",
         "question_title": "What can cause the LEFT-side to be the position of honour in a nation of RIGHT-handers?",
-        "score": 7
+        "score": 10
       },
       {
         "answer_created": "2026-12-13T03:20:16Z",
@@ -8376,7 +8484,7 @@
         "owner": "Thucydides",
         "question_id": "277236",
         "question_title": "Containers that can fool X-ray scanners",
-        "score": 6
+        "score": 8
       },
       {
         "answer_created": "2026-12-12T05:45:13Z",
@@ -8386,7 +8494,7 @@
         "owner": "Dmyt",
         "question_id": "277227",
         "question_title": "How can monster hunters prove that they have killed a powerful monster?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-11T08:54:32Z",
@@ -8486,7 +8594,7 @@
         "owner": "AlexP",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-07T19:27:09Z",
@@ -9146,7 +9254,7 @@
         "owner": "IMP9024",
         "question_id": "275005",
         "question_title": "Would meteoric iron be practical to use as armor, assuming enough of it is collected?",
-        "score": 9
+        "score": 10
       },
       {
         "answer_created": "2026-11-11T22:33:10Z",
@@ -9257,96 +9365,6 @@
         "question_id": "274972",
         "question_title": "How could a library be made to be the only place you can use Full Immersion Virtual reality?",
         "score": 23
-      },
-      {
-        "answer_created": "2026-11-06T08:51:25Z",
-        "answer_id": "274947",
-        "first_seen": "2026-11-09T06:28:47.163974Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274947",
-        "owner": "Stef",
-        "question_id": "274942",
-        "question_title": "How would power-hungry implants be powered long term?",
-        "score": 6
-      },
-      {
-        "answer_created": "2026-11-07T05:03:36Z",
-        "answer_id": "274957",
-        "first_seen": "2026-11-08T15:12:42.653881Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274957",
-        "owner": "g s",
-        "question_id": "274951",
-        "question_title": "How would a planet have an off-balance center of gravity?",
-        "score": 8
-      },
-      {
-        "answer_created": "2026-11-07T00:11:55Z",
-        "answer_id": "274952",
-        "first_seen": "2026-11-08T07:20:39.147844Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274952",
-        "owner": "bta",
-        "question_id": "274941",
-        "question_title": "Logical way of hospital discovering infant abduction case of a teenager",
-        "score": 8
-      },
-      {
-        "answer_created": "2026-11-07T10:29:51Z",
-        "answer_id": "274960",
-        "first_seen": "2026-11-08T00:36:09.657722Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274960",
-        "owner": "L.Dutch",
-        "question_id": "274959",
-        "question_title": "Mechanism for innate and consciously-controllable reproduction for self-reproducing women",
-        "score": 9
-      },
-      {
-        "answer_created": "2026-11-07T02:13:12Z",
-        "answer_id": "274956",
-        "first_seen": "2026-11-08T00:36:09.657722Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274956",
-        "owner": "Tesseract16",
-        "question_id": "274951",
-        "question_title": "How would a planet have an off-balance center of gravity?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-11-07T01:26:44Z",
-        "answer_id": "274955",
-        "first_seen": "2026-11-07T10:09:19.123296Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274955",
-        "owner": "L.Dutch",
-        "question_id": "274953",
-        "question_title": "Could you navigate from Earth to Mars with no visible stars or planets?",
-        "score": 23
-      },
-      {
-        "answer_created": "2026-11-05T18:57:46Z",
-        "answer_id": "274944",
-        "first_seen": "2026-11-06T23:08:17.208597Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274944",
-        "owner": "JBH",
-        "question_id": "274941",
-        "question_title": "Logical way of hospital discovering infant abduction case of a teenager",
-        "score": 13
-      },
-      {
-        "answer_created": "2026-11-05T19:16:48Z",
-        "answer_id": "274945",
-        "first_seen": "2026-11-06T17:29:36.054589Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274945",
-        "owner": "Pica",
-        "question_id": "274942",
-        "question_title": "How would power-hungry implants be powered long term?",
-        "score": 8
-      },
-      {
-        "answer_created": "2026-11-04T15:36:03Z",
-        "answer_id": "274933",
-        "first_seen": "2026-11-05T20:40:06.100743Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274933",
-        "owner": "Christopher James Huff",
-        "question_id": "274931",
-        "question_title": "Would life that used sulfuric acid in place of water also have to be silicon based?",
-        "score": 5
       }
     ],
     "known": {
@@ -9720,9 +9738,18 @@
       "277221": "2026-12-13T02:54:19.857311Z",
       "277228": "2026-12-13T02:54:19.857311Z",
       "277232": "2026-12-14T07:53:53.923189Z",
+      "277234": "2026-12-15T05:07:27.944411Z",
+      "277237": "2026-12-15T05:07:27.944411Z",
       "277239": "2026-12-13T17:42:52.419734Z",
-      "277241": "2026-12-13T17:42:52.419734Z"
+      "277240": "2026-12-15T05:07:27.944411Z",
+      "277241": "2026-12-13T17:42:52.419734Z",
+      "277245": "2026-12-15T05:07:27.944411Z",
+      "277247": "2026-12-15T05:07:27.944411Z",
+      "277248": "2026-12-15T05:07:27.944411Z",
+      "277253": "2026-12-15T05:07:27.944411Z",
+      "277255": "2026-12-15T05:07:27.944411Z",
+      "277259": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-14T07:53:53.923189Z"
+    "last_checked": "2026-12-15T05:07:27.944411Z"
   }
 }
