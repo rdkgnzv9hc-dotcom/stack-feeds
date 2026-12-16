@@ -19,7 +19,7 @@
         "owner": "cag51",
         "question_id": "229302",
         "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
-        "score": 17
+        "score": 19
       },
       {
         "answer_created": "2026-12-14T16:14:51Z",
@@ -29,7 +29,7 @@
         "owner": "Allure",
         "question_id": "229302",
         "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
-        "score": 16
+        "score": 20
       },
       {
         "answer_created": "2026-12-14T16:05:15Z",
@@ -39,7 +39,7 @@
         "owner": "Buffy",
         "question_id": "229300",
         "question_title": "How can a young mathematics researcher gain access to genuine mathematical opportunities?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-11T16:32:11Z",
@@ -159,7 +159,7 @@
         "owner": "Wrzlprmft",
         "question_id": "229204",
         "question_title": "Citing my own work in a supposedly anonymous review",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-01T13:30:41Z",
@@ -179,7 +179,7 @@
         "owner": "Captain Emacs",
         "question_id": "229216",
         "question_title": "Can a recommendation letter advise against admitting a candidate?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-01T12:27:28Z",
@@ -1183,7 +1183,7 @@
       "229307": "2026-12-16T01:11:26.109044Z",
       "229309": "2026-12-16T01:11:26.109044Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "history-high-score": {
     "entries": [
@@ -1366,7 +1366,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1736,7 +1736,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "law-high-score": {
     "entries": [
@@ -1748,7 +1748,7 @@
         "owner": "Jen",
         "question_id": "118130",
         "question_title": "Is it legal for a phone maker to remove working features from a device through an OS update?",
-        "score": 35
+        "score": 37
       },
       {
         "answer_created": "2026-12-08T16:28:23Z",
@@ -2860,7 +2860,7 @@
       "117117": "2026-12-10T09:37:48.965523Z",
       "118131": "2026-12-14T07:53:53.923189Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "math-high-score": {
     "entries": [
@@ -2872,7 +2872,7 @@
         "owner": "Servaes",
         "question_id": "5158429",
         "question_title": "Futurama: complicated math symbol on a die",
-        "score": 31
+        "score": 34
       },
       {
         "answer_created": "2026-11-20T00:35:06Z",
@@ -3538,10 +3538,50 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-16T15:58:04Z",
+        "answer_id": "519759",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://mathoverflow.net/a/519759",
+        "owner": "user202729",
+        "question_id": "518206",
+        "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
+        "score": 12
+      },
+      {
+        "answer_created": "2026-12-16T07:51:13Z",
+        "answer_id": "519748",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://mathoverflow.net/a/519748",
+        "owner": "Wojowu",
+        "question_id": "519747",
+        "question_title": "Does the set of numbers appearing in the decimal expansion of $\\pi$ have positive lower density?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-15T23:04:22Z",
+        "answer_id": "519737",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://mathoverflow.net/a/519737",
+        "owner": "Timothy Chow",
+        "question_id": "519691",
+        "question_title": "With Schanuel's Conjecture Resolved in the Positive, Can a Comprehensive Theory of Symbolic Definite Integration Now Be Obtained?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-15T19:16:31Z",
+        "answer_id": "519733",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://mathoverflow.net/a/519733",
+        "owner": "alesia",
+        "question_id": "518206",
+        "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-15T11:52:59Z",
         "answer_id": "519722",
@@ -3560,7 +3600,7 @@
         "owner": "Timothy Chow",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 20
+        "score": 22
       },
       {
         "answer_created": "2026-12-14T18:58:12Z",
@@ -3570,7 +3610,7 @@
         "owner": "Bogdan Grechuk",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-13T14:48:35Z",
@@ -3610,7 +3650,7 @@
         "owner": "Jake Levinson",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 36
+        "score": 37
       },
       {
         "answer_created": "2026-12-14T20:28:58Z",
@@ -3620,7 +3660,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 22
+        "score": 24
       },
       {
         "answer_created": "2026-12-14T20:06:57Z",
@@ -3720,7 +3760,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 33
+        "score": 34
       },
       {
         "answer_created": "2026-12-11T02:46:54Z",
@@ -4100,7 +4140,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 42
+        "score": 45
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -4501,46 +4541,6 @@
         "question_id": "516922",
         "question_title": "In plain Zermelo-Fraenkel set theory, can $\\omega_1$ be metrisable?",
         "score": 29
-      },
-      {
-        "answer_created": "2026-09-07T02:23:36Z",
-        "answer_id": "514983",
-        "first_seen": "2026-11-14T17:08:02.160627Z",
-        "link": "https://mathoverflow.net/a/514983",
-        "owner": "Timothy Chow",
-        "question_id": "514972",
-        "question_title": "How can one tell whether a solution of a long-standing problem in a niche area is strong enough for a top general mathematics journal?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-11-13T21:26:05Z",
-        "answer_id": "516892",
-        "first_seen": "2026-11-14T10:34:22.523048Z",
-        "link": "https://mathoverflow.net/a/516892",
-        "owner": "JoshuaZ",
-        "question_id": "516889",
-        "question_title": "Online mathematical forums",
-        "score": 15
-      },
-      {
-        "answer_created": "2026-07-23T11:52:14Z",
-        "answer_id": "513509",
-        "first_seen": "2026-11-13T22:37:49.098737Z",
-        "link": "https://mathoverflow.net/a/513509",
-        "owner": "en-drix",
-        "question_id": "513498",
-        "question_title": "PhD student supervision and AI use statements",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-10T09:55:14Z",
-        "answer_id": "516822",
-        "first_seen": "2026-11-13T07:57:48.270449Z",
-        "link": "https://mathoverflow.net/a/516822",
-        "owner": "Tyrone",
-        "question_id": "516821",
-        "question_title": "Is any CW-complex hereditary paracompact?",
-        "score": 11
       }
     ],
     "known": {
@@ -5268,9 +5268,13 @@
       "519705": "2026-12-15T05:07:27.944411Z",
       "519707": "2026-12-15T05:07:27.944411Z",
       "519716": "2026-12-16T01:11:26.109044Z",
-      "519722": "2026-12-16T12:24:21.526963Z"
+      "519722": "2026-12-16T12:24:21.526963Z",
+      "519733": "2026-12-16T21:44:06.234594Z",
+      "519737": "2026-12-16T21:44:06.234594Z",
+      "519748": "2026-12-16T21:44:06.234594Z",
+      "519759": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5431,10 +5435,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-16T05:20:58Z",
+        "answer_id": "880318",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://physics.stackexchange.com/a/880318",
+        "owner": "joseph h",
+        "question_id": "880306",
+        "question_title": "Why does heavy water have a smaller refractive index than light water?",
+        "score": 13
+      },
       {
         "answer_created": "2026-12-15T20:01:38Z",
         "answer_id": "880309",
@@ -5443,7 +5457,7 @@
         "owner": "Anders Sandberg",
         "question_id": "880303",
         "question_title": "Can a paper plane survive atmospheric reentry from space?",
-        "score": 13
+        "score": 29
       },
       {
         "answer_created": "2026-12-13T16:29:37Z",
@@ -6424,16 +6438,6 @@
         "question_id": "875019",
         "question_title": "I still don't understand Magdeburg hemispheres",
         "score": 14
-      },
-      {
-        "answer_created": "2026-08-11T14:39:37Z",
-        "answer_id": "874988",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/874988",
-        "owner": "Qmechanic",
-        "question_id": "874983",
-        "question_title": "Missing prefactor in saddle point approximation",
-        "score": 11
       }
     ],
     "known": {
@@ -6580,9 +6584,10 @@
       "880200": "2026-12-11T20:53:05.336273Z",
       "880209": "2026-12-11T20:53:05.336273Z",
       "880243": "2026-12-16T12:24:21.526963Z",
-      "880309": "2026-12-16T12:24:21.526963Z"
+      "880309": "2026-12-16T12:24:21.526963Z",
+      "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6633,10 +6638,40 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-15T21:52:47Z",
+        "answer_id": "308815",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://scifi.stackexchange.com/a/308815",
+        "owner": "Andrew",
+        "question_id": "308814",
+        "question_title": "How does the crew know what to report when the captain orders \"Report!\" on a Starfleet vessel?",
+        "score": 12
+      },
+      {
+        "answer_created": "2026-12-13T21:25:57Z",
+        "answer_id": "308794",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://scifi.stackexchange.com/a/308794",
+        "owner": "Paulie_D",
+        "question_id": "308793",
+        "question_title": "Young man goes on a canoe trip into an alternate dimension",
+        "score": 15
+      },
+      {
+        "answer_created": "2026-12-13T19:04:11Z",
+        "answer_id": "308791",
+        "first_seen": "2026-12-16T21:44:06.234594Z",
+        "link": "https://scifi.stackexchange.com/a/308791",
+        "owner": "Valorum",
+        "question_id": "308790",
+        "question_title": "Short story or novelette (mid-2000s): everyone wakes up in a new location, protagonist has an unexplained compulsion to dismantle a church",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-11T20:18:41Z",
         "answer_id": "308778",
@@ -7606,36 +7641,6 @@
         "question_id": "305930",
         "question_title": "What is the earliest sci-fi story to mention another real sci-fi work as fiction within its own universe?",
         "score": 32
-      },
-      {
-        "answer_created": "2026-09-10T17:12:59Z",
-        "answer_id": "305905",
-        "first_seen": "2026-09-12T04:26:18.109918Z",
-        "link": "https://scifi.stackexchange.com/a/305905",
-        "owner": "Valorum",
-        "question_id": "305901",
-        "question_title": "Money no object in \u201cSpider-Man: Brand New Day\u201d?",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-09-09T02:35:40Z",
-        "answer_id": "305889",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305889",
-        "owner": "Mustapha Mond",
-        "question_id": "305888",
-        "question_title": "Short story: humans crash on an alien world whose sun speeds up lifespan, ~2 weeks to live; the hero returns to the ship, which slows the effect down",
-        "score": 18
-      },
-      {
-        "answer_created": "2026-09-07T08:16:13Z",
-        "answer_id": "305873",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://scifi.stackexchange.com/a/305873",
-        "owner": "Clara D\u00edaz S\u00e1nchez",
-        "question_id": "305871",
-        "question_title": "Trying to recall a story about a captured alien unknowingly tortured by well meaning humans",
-        "score": 31
       }
     ],
     "known": {
@@ -7826,9 +7831,12 @@
       "308749": "2026-12-11T03:27:41.477222Z",
       "308768": "2026-12-11T20:53:05.336273Z",
       "308773": "2026-12-13T02:54:19.857311Z",
-      "308778": "2026-12-13T02:54:19.857311Z"
+      "308778": "2026-12-13T02:54:19.857311Z",
+      "308791": "2026-12-16T21:44:06.234594Z",
+      "308794": "2026-12-16T21:44:06.234594Z",
+      "308815": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "space-high-score": {
     "entries": [
@@ -8374,7 +8382,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8386,7 +8394,7 @@
         "owner": "JBH",
         "question_id": "277277",
         "question_title": "In a world where belief can become reality, why do airships crash?",
-        "score": 7
+        "score": 10
       },
       {
         "answer_created": "2026-12-15T19:44:41Z",
@@ -8396,7 +8404,7 @@
         "owner": "g s",
         "question_id": "277277",
         "question_title": "In a world where belief can become reality, why do airships crash?",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-12-15T08:54:10Z",
@@ -8406,7 +8414,7 @@
         "owner": "Klyis",
         "question_id": "277269",
         "question_title": "Trying to find a suitable location for a tropical island inhabited mainly by English-speakers",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-12-15T01:16:54Z",
@@ -8416,7 +8424,7 @@
         "owner": "AlexP",
         "question_id": "277269",
         "question_title": "Trying to find a suitable location for a tropical island inhabited mainly by English-speakers",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-14T10:15:47Z",
@@ -8446,7 +8454,7 @@
         "owner": "AlexP",
         "question_id": "277250",
         "question_title": "Are the tectonics on my world correct?",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-12-13T16:34:25Z",
@@ -8486,7 +8494,7 @@
         "owner": "AlexP",
         "question_id": "277236",
         "question_title": "Containers that can fool X-ray scanners",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-13T02:34:23Z",
@@ -8646,7 +8654,7 @@
         "owner": "AlexP",
         "question_id": "276202",
         "question_title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-07T19:27:09Z",
@@ -9766,6 +9774,6 @@
       "277278": "2026-12-16T12:24:21.526963Z",
       "277279": "2026-12-16T12:24:21.526963Z"
     },
-    "last_checked": "2026-12-16T12:24:21.526963Z"
+    "last_checked": "2026-12-16T21:44:06.234594Z"
   }
 }
