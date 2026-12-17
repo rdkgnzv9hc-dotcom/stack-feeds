@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-15T14:51:57Z",
+        "answer_id": "229311",
+        "first_seen": "2026-12-17T16:34:54.227205Z",
+        "link": "https://academia.stackexchange.com/a/229311",
+        "owner": "pyrochlor",
+        "question_id": "229302",
+        "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-14T22:51:28Z",
         "answer_id": "229309",
         "first_seen": "2026-12-16T01:11:26.109044Z",
@@ -19,7 +29,7 @@
         "owner": "cag51",
         "question_id": "229302",
         "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-14T16:14:51Z",
@@ -29,7 +39,7 @@
         "owner": "Allure",
         "question_id": "229302",
         "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-14T16:05:15Z",
@@ -990,16 +1000,6 @@
         "question_id": "227686",
         "question_title": "How Can Universities Detect AI-Generated Statements of Purpose and Recommendation Letters?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-09-16T12:01:58Z",
-        "answer_id": "227689",
-        "first_seen": "2026-09-17T13:28:28.479995Z",
-        "link": "https://academia.stackexchange.com/a/227689",
-        "owner": "deee",
-        "question_id": "227686",
-        "question_title": "How Can Universities Detect AI-Generated Statements of Purpose and Recommendation Letters?",
-        "score": 19
       }
     ],
     "known": {
@@ -1181,9 +1181,10 @@
       "229304": "2026-12-16T01:11:26.109044Z",
       "229305": "2026-12-16T01:11:26.109044Z",
       "229307": "2026-12-16T01:11:26.109044Z",
-      "229309": "2026-12-16T01:11:26.109044Z"
+      "229309": "2026-12-16T01:11:26.109044Z",
+      "229311": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "history-high-score": {
     "entries": [
@@ -1366,7 +1367,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1736,7 +1737,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "law-high-score": {
     "entries": [
@@ -1748,7 +1749,7 @@
         "owner": "Jen",
         "question_id": "118130",
         "question_title": "Is it legal for a phone maker to remove working features from a device through an OS update?",
-        "score": 37
+        "score": 38
       },
       {
         "answer_created": "2026-12-08T16:28:23Z",
@@ -2860,7 +2861,7 @@
       "117117": "2026-12-10T09:37:48.965523Z",
       "118131": "2026-12-14T07:53:53.923189Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "math-high-score": {
     "entries": [
@@ -3538,10 +3539,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-14T17:39:37Z",
+        "answer_id": "519699",
+        "first_seen": "2026-12-17T16:34:54.227205Z",
+        "link": "https://mathoverflow.net/a/519699",
+        "owner": "David White",
+        "question_id": "519685",
+        "question_title": "Publication and priority in mathematics in the age of generative AI",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-12T15:20:31Z",
+        "answer_id": "519627",
+        "first_seen": "2026-12-17T16:34:54.227205Z",
+        "link": "https://mathoverflow.net/a/519627",
+        "owner": "Alexandre Eremenko",
+        "question_id": "514463",
+        "question_title": "Examples of problems that current AI models fail to solve but people can",
+        "score": 10
+      },
       {
         "answer_created": "2026-11-24T14:41:32Z",
         "answer_id": "518162",
@@ -3580,7 +3601,7 @@
         "owner": "Timothy Chow",
         "question_id": "519691",
         "question_title": "With Schanuel's Conjecture Resolved in the Positive, Can a Comprehensive Theory of Symbolic Definite Integration Now Be Obtained?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-15T19:16:31Z",
@@ -3660,7 +3681,7 @@
         "owner": "Jake Levinson",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 39
+        "score": 40
       },
       {
         "answer_created": "2026-12-14T20:28:58Z",
@@ -3670,7 +3691,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 25
+        "score": 26
       },
       {
         "answer_created": "2026-12-14T20:06:57Z",
@@ -3790,7 +3811,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 163
+        "score": 164
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -4521,26 +4542,6 @@
         "question_id": "516867",
         "question_title": "Reference request: Non-commutative harmonic analysis",
         "score": 12
-      },
-      {
-        "answer_created": "2026-11-16T02:51:49Z",
-        "answer_id": "516930",
-        "first_seen": "2026-11-16T20:29:08.184367Z",
-        "link": "https://mathoverflow.net/a/516930",
-        "owner": "Mark Yasuda",
-        "question_id": "470344",
-        "question_title": "Did G\u00f6del possess a proof of the independence of $\\mathsf{AC}$?",
-        "score": 16
-      },
-      {
-        "answer_created": "2026-11-16T02:28:22Z",
-        "answer_id": "516929",
-        "first_seen": "2026-11-16T09:43:47.770369Z",
-        "link": "https://mathoverflow.net/a/516929",
-        "owner": "Timothy Chow",
-        "question_id": "516921",
-        "question_title": "Where to publish a long, AI-assisted, computer-verified classification paper?",
-        "score": 31
       }
     ],
     "known": {
@@ -5255,6 +5256,7 @@
       "519575": "2026-12-11T03:27:41.477222Z",
       "519579": "2026-12-12T11:05:46.790647Z",
       "519614": "2026-12-13T02:54:19.857311Z",
+      "519627": "2026-12-17T16:34:54.227205Z",
       "519639": "2026-12-13T02:54:19.857311Z",
       "519641": "2026-12-15T05:07:27.944411Z",
       "519642": "2026-12-13T17:42:52.419734Z",
@@ -5264,6 +5266,7 @@
       "519686": "2026-12-15T05:07:27.944411Z",
       "519689": "2026-12-15T05:07:27.944411Z",
       "519690": "2026-12-15T05:07:27.944411Z",
+      "519699": "2026-12-17T16:34:54.227205Z",
       "519701": "2026-12-16T01:11:26.109044Z",
       "519703": "2026-12-15T05:07:27.944411Z",
       "519705": "2026-12-15T05:07:27.944411Z",
@@ -5275,7 +5278,7 @@
       "519748": "2026-12-16T21:44:06.234594Z",
       "519759": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5436,7 +5439,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5448,7 +5451,7 @@
         "owner": "joseph h",
         "question_id": "880306",
         "question_title": "Why does heavy water have a smaller refractive index than light water?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-15T20:01:38Z",
@@ -5458,7 +5461,7 @@
         "owner": "Anders Sandberg",
         "question_id": "880303",
         "question_title": "Can a paper plane survive atmospheric reentry from space?",
-        "score": 29
+        "score": 35
       },
       {
         "answer_created": "2026-12-13T16:29:37Z",
@@ -6588,7 +6591,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6639,10 +6642,20 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-16T13:50:09Z",
+        "answer_id": "308824",
+        "first_seen": "2026-12-17T16:34:54.227205Z",
+        "link": "https://scifi.stackexchange.com/a/308824",
+        "owner": "Buzz",
+        "question_id": "308821",
+        "question_title": "Who was the first protagonist to realize they're a clone?",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-15T21:52:47Z",
         "answer_id": "308815",
@@ -6651,7 +6664,7 @@
         "owner": "Andrew",
         "question_id": "308814",
         "question_title": "How does the crew know what to report when the captain orders \"Report!\" on a Starfleet vessel?",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-12-13T21:25:57Z",
@@ -7632,16 +7645,6 @@
         "question_id": "305939",
         "question_title": "Why did French publishers of Marvel comics switch Wolverine's name back from \"Serval\" to \"Wolverine\" after the 1980s-90s?",
         "score": 21
-      },
-      {
-        "answer_created": "2026-09-12T13:20:48Z",
-        "answer_id": "305933",
-        "first_seen": "2026-09-14T04:26:43.889697Z",
-        "link": "https://scifi.stackexchange.com/a/305933",
-        "owner": "Stanley Webb",
-        "question_id": "305930",
-        "question_title": "What is the earliest sci-fi story to mention another real sci-fi work as fiction within its own universe?",
-        "score": 32
       }
     ],
     "known": {
@@ -7835,9 +7838,10 @@
       "308778": "2026-12-13T02:54:19.857311Z",
       "308791": "2026-12-16T21:44:06.234594Z",
       "308794": "2026-12-16T21:44:06.234594Z",
-      "308815": "2026-12-16T21:44:06.234594Z"
+      "308815": "2026-12-16T21:44:06.234594Z",
+      "308824": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "space-high-score": {
     "entries": [
@@ -8383,10 +8387,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-17T06:52:10Z",
+        "answer_id": "277294",
+        "first_seen": "2026-12-17T16:34:54.227205Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277294",
+        "owner": "g s",
+        "question_id": "277293",
+        "question_title": "Short-term and long-term effects of being bitten and dragged by a wolf",
+        "score": 7
+      },
+      {
+        "answer_created": "2026-12-16T23:19:39Z",
+        "answer_id": "277290",
+        "first_seen": "2026-12-17T16:34:54.227205Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277290",
+        "owner": "Klyis",
+        "question_id": "277288",
+        "question_title": "How do I make the climates of binary planets radically different?",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-15T20:15:17Z",
         "answer_id": "277279",
@@ -8455,7 +8479,7 @@
         "owner": "AlexP",
         "question_id": "277250",
         "question_title": "Are the tectonics on my world correct?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-13T16:34:25Z",
@@ -9366,26 +9390,6 @@
         "question_id": "274972",
         "question_title": "How could a library be made to be the only place you can use Full Immersion Virtual reality?",
         "score": 6
-      },
-      {
-        "answer_created": "2026-11-09T13:14:08Z",
-        "answer_id": "274984",
-        "first_seen": "2026-11-10T01:31:25.687392Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274984",
-        "owner": "L.Dutch",
-        "question_id": "274983",
-        "question_title": "Armor for a species that never stops growing",
-        "score": 27
-      },
-      {
-        "answer_created": "2026-11-08T01:18:17Z",
-        "answer_id": "274969",
-        "first_seen": "2026-11-10T01:31:25.687392Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274969",
-        "owner": "Escaped dental patient.",
-        "question_id": "274959",
-        "question_title": "Mechanism for innate and consciously-controllable reproduction for self-reproducing women",
-        "score": 7
       }
     ],
     "known": {
@@ -9773,8 +9777,10 @@
       "277271": "2026-12-16T01:11:26.109044Z",
       "277272": "2026-12-16T12:24:21.526963Z",
       "277278": "2026-12-16T12:24:21.526963Z",
-      "277279": "2026-12-16T12:24:21.526963Z"
+      "277279": "2026-12-16T12:24:21.526963Z",
+      "277290": "2026-12-17T16:34:54.227205Z",
+      "277294": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-17T09:50:14.229783Z"
+    "last_checked": "2026-12-17T16:34:54.227205Z"
   }
 }
