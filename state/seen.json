@@ -1184,7 +1184,7 @@
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "history-high-score": {
     "entries": [
@@ -1367,7 +1367,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1737,7 +1737,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "law-high-score": {
     "entries": [
@@ -2862,7 +2862,7 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "math-high-score": {
     "entries": [
@@ -3540,10 +3540,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-18T12:32:40Z",
+        "answer_id": "519828",
+        "first_seen": "2026-12-18T18:54:46.502845Z",
+        "link": "https://mathoverflow.net/a/519828",
+        "owner": "graham",
+        "question_id": "519826",
+        "question_title": "How many people never see a friend die?",
+        "score": 14
+      },
       {
         "answer_created": "2026-12-14T17:39:37Z",
         "answer_id": "519699",
@@ -3602,7 +3612,7 @@
         "owner": "Timothy Chow",
         "question_id": "519691",
         "question_title": "With Schanuel's Conjecture Resolved in the Positive, Can a Comprehensive Theory of Symbolic Definite Integration Now Be Obtained?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-15T19:16:31Z",
@@ -4092,7 +4102,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-08-12T03:12:22Z",
@@ -4422,7 +4432,7 @@
         "owner": "Bogdan Grechuk",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-21T11:04:53Z",
@@ -4432,7 +4442,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 49
+        "score": 48
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -4533,16 +4543,6 @@
         "question_id": "516680",
         "question_title": "What is the surjectivity index of $[0,1]$?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-11-13T03:54:14Z",
-        "answer_id": "516873",
-        "first_seen": "2026-11-17T03:53:49.093655Z",
-        "link": "https://mathoverflow.net/a/516873",
-        "owner": "M.G.",
-        "question_id": "516867",
-        "question_title": "Reference request: Non-commutative harmonic analysis",
-        "score": 12
       }
     ],
     "known": {
@@ -5277,9 +5277,10 @@
       "519733": "2026-12-16T21:44:06.234594Z",
       "519737": "2026-12-16T21:44:06.234594Z",
       "519748": "2026-12-16T21:44:06.234594Z",
-      "519759": "2026-12-16T21:44:06.234594Z"
+      "519759": "2026-12-16T21:44:06.234594Z",
+      "519828": "2026-12-18T18:54:46.502845Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5440,7 +5441,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6594,7 +6595,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6645,7 +6646,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6667,7 +6668,7 @@
         "owner": "Paulie_D",
         "question_id": "308816",
         "question_title": "I want to ID story with a \"jump\" drive that anyone can build or buy that'll take you to space instantly &, when ready, back to your starting point",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-16T13:50:09Z",
@@ -6677,7 +6678,7 @@
         "owner": "Buzz",
         "question_id": "308821",
         "question_title": "Who was the first protagonist to realize they're a clone?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-15T21:52:47Z",
@@ -6687,7 +6688,7 @@
         "owner": "Andrew",
         "question_id": "308814",
         "question_title": "How does the crew know what to report when the captain orders \"Report!\" on a Starfleet vessel?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-13T21:25:57Z",
@@ -7846,7 +7847,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "space-high-score": {
     "entries": [
@@ -8392,10 +8393,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-17T22:14:29Z",
+        "answer_id": "277304",
+        "first_seen": "2026-12-18T18:54:46.502845Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277304",
+        "owner": "Trioxidane",
+        "question_id": "277303",
+        "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-17T02:12:30Z",
+        "answer_id": "277291",
+        "first_seen": "2026-12-18T18:54:46.502845Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277291",
+        "owner": "Thorne",
+        "question_id": "277288",
+        "question_title": "How do I make the climates of binary planets radically different?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-17T22:32:30Z",
         "answer_id": "277306",
@@ -8404,7 +8425,7 @@
         "owner": "Robert Rapplean",
         "question_id": "277303",
         "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-18T02:40:59Z",
@@ -8414,7 +8435,7 @@
         "owner": "JBH",
         "question_id": "277295",
         "question_title": "Methods for Quickly Traversing an Orbital Ring",
-        "score": 10
+        "score": 13
       },
       {
         "answer_created": "2026-12-17T13:26:28Z",
@@ -8454,7 +8475,7 @@
         "owner": "Klyis",
         "question_id": "277288",
         "question_title": "How do I make the climates of binary planets radically different?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-15T20:15:17Z",
@@ -9375,26 +9396,6 @@
         "question_id": "275009",
         "question_title": "How could I make sucrose dangerous to other aliens?",
         "score": 6
-      },
-      {
-        "answer_created": "2026-11-11T15:25:20Z",
-        "answer_id": "275007",
-        "first_seen": "2026-11-12T18:56:10.238325Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275007",
-        "owner": "IMP9024",
-        "question_id": "275005",
-        "question_title": "Would meteoric iron be practical to use as armor, assuming enough of it is collected?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-11T22:33:10Z",
-        "answer_id": "275010",
-        "first_seen": "2026-11-12T11:10:04.506282Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275010",
-        "owner": "realityChemist",
-        "question_id": "275009",
-        "question_title": "How could I make sucrose dangerous to other aliens?",
-        "score": 29
       }
     ],
     "known": {
@@ -9784,12 +9785,14 @@
       "277278": "2026-12-16T12:24:21.526963Z",
       "277279": "2026-12-16T12:24:21.526963Z",
       "277290": "2026-12-17T16:34:54.227205Z",
+      "277291": "2026-12-18T18:54:46.502845Z",
       "277294": "2026-12-17T16:34:54.227205Z",
       "277296": "2026-12-17T21:13:26.660177Z",
       "277299": "2026-12-18T06:35:37.383384Z",
+      "277304": "2026-12-18T18:54:46.502845Z",
       "277306": "2026-12-18T13:52:39.482328Z",
       "277307": "2026-12-18T06:35:37.383384Z"
     },
-    "last_checked": "2026-12-18T13:52:39.482328Z"
+    "last_checked": "2026-12-18T18:54:46.502845Z"
   }
 }
