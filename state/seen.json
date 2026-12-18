@@ -1184,7 +1184,7 @@
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "history-high-score": {
     "entries": [
@@ -1367,7 +1367,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1737,7 +1737,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "law-high-score": {
     "entries": [
@@ -1749,7 +1749,7 @@
         "owner": "Barmar",
         "question_id": "118149",
         "question_title": "Does Trump's name need to be redacted from the Epstein Files after becoming an honorary special agent?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-12T23:44:15Z",
@@ -2862,7 +2862,7 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "math-high-score": {
     "entries": [
@@ -3540,10 +3540,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-18T17:14:21Z",
+        "answer_id": "519834",
+        "first_seen": "2026-12-18T22:47:31.551823Z",
+        "link": "https://mathoverflow.net/a/519834",
+        "owner": "Adam P. Goucher",
+        "question_id": "518290",
+        "question_title": "Does any classical Laver table have first-row period 32?",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-18T12:32:40Z",
         "answer_id": "519828",
@@ -3552,7 +3562,7 @@
         "owner": "graham",
         "question_id": "519826",
         "question_title": "How many people never see a friend die?",
-        "score": 14
+        "score": 16
       },
       {
         "answer_created": "2026-12-14T17:39:37Z",
@@ -3592,7 +3602,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -3622,7 +3632,7 @@
         "owner": "alesia",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-15T11:52:59Z",
@@ -3802,7 +3812,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 34
+        "score": 35
       },
       {
         "answer_created": "2026-12-11T02:46:54Z",
@@ -4532,16 +4542,6 @@
         "owner": "Ali Enayat",
         "question_id": "516824",
         "question_title": "Applications of omitting types",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-04T20:27:17Z",
-        "answer_id": "516681",
-        "first_seen": "2026-11-17T13:26:53.642253Z",
-        "link": "https://mathoverflow.net/a/516681",
-        "owner": "Willie Wong",
-        "question_id": "516680",
-        "question_title": "What is the surjectivity index of $[0,1]$?",
         "score": 10
       }
     ],
@@ -5278,9 +5278,10 @@
       "519737": "2026-12-16T21:44:06.234594Z",
       "519748": "2026-12-16T21:44:06.234594Z",
       "519759": "2026-12-16T21:44:06.234594Z",
-      "519828": "2026-12-18T18:54:46.502845Z"
+      "519828": "2026-12-18T18:54:46.502845Z",
+      "519834": "2026-12-18T22:47:31.551823Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5441,7 +5442,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5473,7 +5474,7 @@
         "owner": "joseph h",
         "question_id": "880306",
         "question_title": "Why does heavy water have a smaller refractive index than light water?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-15T20:01:38Z",
@@ -6595,7 +6596,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6646,7 +6647,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6658,7 +6659,7 @@
         "owner": "Christopher McNew",
         "question_id": "308826",
         "question_title": "Short story from an early-1980s elementary school reading textbook where parents visit a bike warehouse in person when everything is bought via TV",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-15T22:47:53Z",
@@ -6668,7 +6669,7 @@
         "owner": "Paulie_D",
         "question_id": "308816",
         "question_title": "I want to ID story with a \"jump\" drive that anyone can build or buy that'll take you to space instantly &, when ready, back to your starting point",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-16T13:50:09Z",
@@ -6678,7 +6679,7 @@
         "owner": "Buzz",
         "question_id": "308821",
         "question_title": "Who was the first protagonist to realize they're a clone?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-15T21:52:47Z",
@@ -7847,7 +7848,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "space-high-score": {
     "entries": [
@@ -8393,7 +8394,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8405,7 +8406,7 @@
         "owner": "Trioxidane",
         "question_id": "277303",
         "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-17T02:12:30Z",
@@ -9793,6 +9794,6 @@
       "277306": "2026-12-18T13:52:39.482328Z",
       "277307": "2026-12-18T06:35:37.383384Z"
     },
-    "last_checked": "2026-12-18T18:54:46.502845Z"
+    "last_checked": "2026-12-18T22:47:31.551823Z"
   }
 }
