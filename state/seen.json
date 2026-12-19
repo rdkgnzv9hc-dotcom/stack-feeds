@@ -1184,7 +1184,7 @@
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "history-high-score": {
     "entries": [
@@ -1367,7 +1367,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1737,7 +1737,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "law-high-score": {
     "entries": [
@@ -2862,7 +2862,7 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "math-high-score": {
     "entries": [
@@ -3540,7 +3540,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3572,7 +3572,7 @@
         "owner": "graham",
         "question_id": "519826",
         "question_title": "How many people never see a friend die?",
-        "score": 19
+        "score": 21
       },
       {
         "answer_created": "2026-12-14T17:39:37Z",
@@ -4452,7 +4452,7 @@
         "owner": "Bogdan Grechuk",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 11
+        "score": 10
       },
       {
         "answer_created": "2026-11-21T11:04:53Z",
@@ -4462,7 +4462,7 @@
         "owner": "David White",
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 48
+        "score": 49
       },
       {
         "answer_created": "2026-11-21T02:17:31Z",
@@ -5282,7 +5282,7 @@
       "519828": "2026-12-18T18:54:46.502845Z",
       "519834": "2026-12-18T22:47:31.551823Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5443,7 +5443,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6597,7 +6597,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6648,7 +6648,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6660,7 +6660,7 @@
         "owner": "Christopher McNew",
         "question_id": "308826",
         "question_title": "Short story from an early-1980s elementary school reading textbook where parents visit a bike warehouse in person when everything is bought via TV",
-        "score": 19
+        "score": 21
       },
       {
         "answer_created": "2026-12-15T22:47:53Z",
@@ -6670,7 +6670,7 @@
         "owner": "Paulie_D",
         "question_id": "308816",
         "question_title": "I want to ID story with a \"jump\" drive that anyone can build or buy that'll take you to space instantly &, when ready, back to your starting point",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-16T13:50:09Z",
@@ -6680,7 +6680,7 @@
         "owner": "Buzz",
         "question_id": "308821",
         "question_title": "Who was the first protagonist to realize they're a clone?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-15T21:52:47Z",
@@ -7849,7 +7849,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "space-high-score": {
     "entries": [
@@ -8395,10 +8395,30 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-18T14:20:26Z",
+        "answer_id": "277314",
+        "first_seen": "2026-12-19T18:25:45.934664Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277314",
+        "owner": "Thibe",
+        "question_id": "277303",
+        "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-18T13:59:45Z",
+        "answer_id": "277313",
+        "first_seen": "2026-12-19T18:25:45.934664Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277313",
+        "owner": "Mindwin Remember Monica",
+        "question_id": "277303",
+        "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-17T22:14:29Z",
         "answer_id": "277304",
@@ -8407,7 +8427,7 @@
         "owner": "Trioxidane",
         "question_id": "277303",
         "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-17T02:12:30Z",
@@ -8417,7 +8437,7 @@
         "owner": "Thorne",
         "question_id": "277288",
         "question_title": "How do I make the climates of binary planets radically different?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-17T22:32:30Z",
@@ -8427,7 +8447,7 @@
         "owner": "Robert Rapplean",
         "question_id": "277303",
         "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-18T02:40:59Z",
@@ -8437,7 +8457,7 @@
         "owner": "JBH",
         "question_id": "277295",
         "question_title": "Methods for Quickly Traversing an Orbital Ring",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-17T13:26:28Z",
@@ -8447,7 +8467,7 @@
         "owner": "30Keydet",
         "question_id": "277293",
         "question_title": "Short-term and long-term effects of being bitten and dragged by a wolf",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-17T10:41:24Z",
@@ -8457,7 +8477,7 @@
         "owner": "Monty Wild",
         "question_id": "277293",
         "question_title": "Short-term and long-term effects of being bitten and dragged by a wolf",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-17T06:52:10Z",
@@ -8467,7 +8487,7 @@
         "owner": "g s",
         "question_id": "277293",
         "question_title": "Short-term and long-term effects of being bitten and dragged by a wolf",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-16T23:19:39Z",
@@ -8477,7 +8497,7 @@
         "owner": "Klyis",
         "question_id": "277288",
         "question_title": "How do I make the climates of binary planets radically different?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-15T20:15:17Z",
@@ -9378,26 +9398,6 @@
         "question_id": "275008",
         "question_title": "Where would be the best place to set up a high-capacity computer?",
         "score": 8
-      },
-      {
-        "answer_created": "2026-11-11T23:29:13Z",
-        "answer_id": "275013",
-        "first_seen": "2026-11-12T18:56:10.238325Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275013",
-        "owner": "Escaped dental patient.",
-        "question_id": "275008",
-        "question_title": "Where would be the best place to set up a high-capacity computer?",
-        "score": 7
-      },
-      {
-        "answer_created": "2026-11-11T22:49:34Z",
-        "answer_id": "275012",
-        "first_seen": "2026-11-12T18:56:10.238325Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275012",
-        "owner": "rotten",
-        "question_id": "275009",
-        "question_title": "How could I make sucrose dangerous to other aliens?",
-        "score": 6
       }
     ],
     "known": {
@@ -9793,8 +9793,10 @@
       "277299": "2026-12-18T06:35:37.383384Z",
       "277304": "2026-12-18T18:54:46.502845Z",
       "277306": "2026-12-18T13:52:39.482328Z",
-      "277307": "2026-12-18T06:35:37.383384Z"
+      "277307": "2026-12-18T06:35:37.383384Z",
+      "277313": "2026-12-19T18:25:45.934664Z",
+      "277314": "2026-12-19T18:25:45.934664Z"
     },
-    "last_checked": "2026-12-19T14:10:47.712596Z"
+    "last_checked": "2026-12-19T18:25:45.934664Z"
   }
 }
