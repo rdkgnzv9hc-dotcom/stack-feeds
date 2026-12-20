@@ -19,7 +19,7 @@
         "owner": "Buffy",
         "question_id": "229308",
         "question_title": "The statement of the abstract only is incorrect. The rest of the paper is sound",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-14T18:22:59Z",
@@ -1184,7 +1184,7 @@
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "history-high-score": {
     "entries": [
@@ -1367,7 +1367,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1737,7 +1737,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "law-high-score": {
     "entries": [
@@ -2862,7 +2862,7 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "math-high-score": {
     "entries": [
@@ -3540,10 +3540,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-20T00:41:32Z",
+        "answer_id": "519864",
+        "first_seen": "2026-12-20T13:19:23.776461Z",
+        "link": "https://mathoverflow.net/a/519864",
+        "owner": "Jason Zesheng Chen",
+        "question_id": "519861",
+        "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-19T21:30:30Z",
         "answer_id": "519862",
@@ -3552,7 +3562,7 @@
         "owner": "Connor W",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 13
+        "score": 16
       },
       {
         "answer_created": "2026-12-19T14:26:48Z",
@@ -3562,7 +3572,7 @@
         "owner": "coLaideronnette",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 10
+        "score": 12
       },
       {
         "answer_created": "2026-12-19T15:03:57Z",
@@ -3572,7 +3582,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-05T08:57:23Z",
@@ -3602,7 +3612,7 @@
         "owner": "graham",
         "question_id": "519826",
         "question_title": "How many people never see a friend die?",
-        "score": 23
+        "score": 26
       },
       {
         "answer_created": "2026-12-14T17:39:37Z",
@@ -3642,7 +3652,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 20
+        "score": 22
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -3672,7 +3682,7 @@
         "owner": "alesia",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-15T11:52:59Z",
@@ -3932,7 +3942,7 @@
         "owner": "Wojowu",
         "question_id": "516012",
         "question_title": "What is an example of a finite unit-distance graph that isn't 5-colorable?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-08T19:30:30Z",
@@ -4533,16 +4543,6 @@
         "question_id": "518033",
         "question_title": "How to \"humanly understand\" enormous AI math output?",
         "score": 51
-      },
-      {
-        "answer_created": "2026-11-19T05:30:52Z",
-        "answer_id": "517003",
-        "first_seen": "2026-11-19T13:07:04.204405Z",
-        "link": "https://mathoverflow.net/a/517003",
-        "owner": "Gordon Royle",
-        "question_id": "516241",
-        "question_title": "Is this a counterexample to a theorem on total perfect codes?",
-        "score": 12
       }
     ],
     "known": {
@@ -5283,9 +5283,10 @@
       "519834": "2026-12-18T22:47:31.551823Z",
       "519849": "2026-12-20T06:19:28.738290Z",
       "519851": "2026-12-20T00:57:49.071577Z",
-      "519862": "2026-12-20T06:19:28.738290Z"
+      "519862": "2026-12-20T06:19:28.738290Z",
+      "519864": "2026-12-20T13:19:23.776461Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5446,7 +5447,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6600,7 +6601,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6651,7 +6652,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7852,7 +7853,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "space-high-score": {
     "entries": [
@@ -8398,7 +8399,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8460,7 +8461,7 @@
         "owner": "JBH",
         "question_id": "277295",
         "question_title": "Methods for Quickly Traversing an Orbital Ring",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-17T13:26:28Z",
@@ -9800,6 +9801,6 @@
       "277313": "2026-12-19T18:25:45.934664Z",
       "277314": "2026-12-19T18:25:45.934664Z"
     },
-    "last_checked": "2026-12-20T06:19:28.738290Z"
+    "last_checked": "2026-12-20T13:19:23.776461Z"
   }
 }
