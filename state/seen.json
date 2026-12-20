@@ -1184,7 +1184,7 @@
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "history-high-score": {
     "entries": [
@@ -1367,7 +1367,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1737,7 +1737,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "law-high-score": {
     "entries": [
@@ -1749,7 +1749,7 @@
         "owner": "Barmar",
         "question_id": "118149",
         "question_title": "Does Trump's name need to be redacted from the Epstein Files after becoming an honorary special agent?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-12T23:44:15Z",
@@ -2862,7 +2862,7 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "math-high-score": {
     "entries": [
@@ -3540,10 +3540,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-19T21:30:30Z",
+        "answer_id": "519862",
+        "first_seen": "2026-12-20T06:19:28.738290Z",
+        "link": "https://mathoverflow.net/a/519862",
+        "owner": "Connor W",
+        "question_id": "519861",
+        "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-19T14:26:48Z",
+        "answer_id": "519849",
+        "first_seen": "2026-12-20T06:19:28.738290Z",
+        "link": "https://mathoverflow.net/a/519849",
+        "owner": "coLaideronnette",
+        "question_id": "519844",
+        "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-19T15:03:57Z",
         "answer_id": "519851",
@@ -3551,8 +3571,8 @@
         "link": "https://mathoverflow.net/a/519851",
         "owner": "Carlo Beenakker",
         "question_id": "519844",
-        "question_title": "Progress reports in producing humanly readable versions of AI-generated proofs",
-        "score": 10
+        "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
+        "score": 12
       },
       {
         "answer_created": "2026-12-05T08:57:23Z",
@@ -3622,7 +3642,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -3652,7 +3672,7 @@
         "owner": "alesia",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 19
+        "score": 21
       },
       {
         "answer_created": "2026-12-15T11:52:59Z",
@@ -3682,7 +3702,7 @@
         "owner": "Bogdan Grechuk",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-13T14:48:35Z",
@@ -3792,7 +3812,7 @@
         "owner": "Wojowu",
         "question_id": "519651",
         "question_title": "What are the most interesting 'counterfactual proofs'?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-12T23:23:42Z",
@@ -4212,7 +4232,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 53
+        "score": 55
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -4523,26 +4543,6 @@
         "question_id": "516241",
         "question_title": "Is this a counterexample to a theorem on total perfect codes?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-11-09T14:52:27Z",
-        "answer_id": "516804",
-        "first_seen": "2026-11-19T13:07:04.204405Z",
-        "link": "https://mathoverflow.net/a/516804",
-        "owner": "Andreas Lietz",
-        "question_id": "516748",
-        "question_title": "Subsets of $\\mathbb{R}$ with surjectivity index $>3$",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-17T21:28:53Z",
-        "answer_id": "516967",
-        "first_seen": "2026-11-19T03:27:43.171967Z",
-        "link": "https://mathoverflow.net/a/516967",
-        "owner": "OscarTheGrumpyGrouch",
-        "question_id": "516966",
-        "question_title": "Digits on a chessboard",
-        "score": 11
       }
     ],
     "known": {
@@ -5281,9 +5281,11 @@
       "519759": "2026-12-16T21:44:06.234594Z",
       "519828": "2026-12-18T18:54:46.502845Z",
       "519834": "2026-12-18T22:47:31.551823Z",
-      "519851": "2026-12-20T00:57:49.071577Z"
+      "519849": "2026-12-20T06:19:28.738290Z",
+      "519851": "2026-12-20T00:57:49.071577Z",
+      "519862": "2026-12-20T06:19:28.738290Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5444,7 +5446,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6598,7 +6600,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6649,7 +6651,7 @@
       "95040": "2026-10-08T09:32:23.155290Z",
       "95166": "2026-12-02T10:53:21.310261Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7850,7 +7852,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "space-high-score": {
     "entries": [
@@ -8396,7 +8398,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9798,6 +9800,6 @@
       "277313": "2026-12-19T18:25:45.934664Z",
       "277314": "2026-12-19T18:25:45.934664Z"
     },
-    "last_checked": "2026-12-20T00:57:49.071577Z"
+    "last_checked": "2026-12-20T06:19:28.738290Z"
   }
 }
