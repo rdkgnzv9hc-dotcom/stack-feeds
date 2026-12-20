@@ -5,13 +5,20 @@
     <link>https://physics.stackexchange.com</link>
     <description>Answers from physics that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:19:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:22:29 +0000</lastBuildDate>
     <item>
-      <title>What would happen to a potato if it was in outer space? — answer reached score 12</title>
+      <title>Visualising the Retrograde motion of Mars — answer reached score 10</title>
+      <link>https://physics.stackexchange.com/a/880252</link>
+      <guid isPermaLink="false">stackexchange:physics:answer:880252</guid>
+      <pubDate>Sun, 20 Dec 2026 18:22:29 +0000</pubDate>
+      <description>Answer by rob. Score when last checked: 10. Originally posted: 2026-12-13T22:02:18Z.</description>
+    </item>
+    <item>
+      <title>What would happen to a potato if it was in outer space? — answer reached score 13</title>
       <link>https://physics.stackexchange.com/a/880285</link>
       <guid isPermaLink="false">stackexchange:physics:answer:880285</guid>
       <pubDate>Fri, 18 Dec 2026 13:52:39 +0000</pubDate>
-      <description>Answer by joseph h. Score when last checked: 12. Originally posted: 2026-12-15T04:35:42Z.</description>
+      <description>Answer by joseph h. Score when last checked: 13. Originally posted: 2026-12-15T04:35:42Z.</description>
     </item>
     <item>
       <title>Statistical Mechanics of Soil Leaking Water — answer reached score 10</title>
@@ -21,18 +28,18 @@
       <description>Answer by Roger V.. Score when last checked: 10. Originally posted: 2026-11-16T10:57:20Z.</description>
     </item>
     <item>
-      <title>Why does heavy water have a smaller refractive index than light water? — answer reached score 18</title>
+      <title>Why does heavy water have a smaller refractive index than light water? — answer reached score 19</title>
       <link>https://physics.stackexchange.com/a/880318</link>
       <guid isPermaLink="false">stackexchange:physics:answer:880318</guid>
       <pubDate>Wed, 16 Dec 2026 21:44:06 +0000</pubDate>
-      <description>Answer by joseph h. Score when last checked: 18. Originally posted: 2026-12-16T05:20:58Z.</description>
+      <description>Answer by joseph h. Score when last checked: 19. Originally posted: 2026-12-16T05:20:58Z.</description>
     </item>
     <item>
-      <title>Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS? — answer reached score 46</title>
+      <title>Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS? — answer reached score 47</title>
       <link>https://physics.stackexchange.com/a/880309</link>
       <guid isPermaLink="false">stackexchange:physics:answer:880309</guid>
       <pubDate>Wed, 16 Dec 2026 12:24:21 +0000</pubDate>
-      <description>Answer by Anders Sandberg. Score when last checked: 46. Originally posted: 2026-12-15T20:01:38Z.</description>
+      <description>Answer by Anders Sandberg. Score when last checked: 47. Originally posted: 2026-12-15T20:01:38Z.</description>
     </item>
     <item>
       <title>A conductor with a rigid lattice consisting of negative charge carriers and free positive charge carriers? — answer reached score 10</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:physics:answer:875178</guid>
       <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
       <description>Answer by Anders Sandberg. Score when last checked: 13. Originally posted: 2026-08-19T07:58:26Z.</description>
-    </item>
-    <item>
-      <title>Can propellant be recycled in space propulsion? — answer reached score 15</title>
-      <link>https://physics.stackexchange.com/a/875159</link>
-      <guid isPermaLink="false">stackexchange:physics:answer:875159</guid>
-      <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
-      <description>Answer by RC_23. Score when last checked: 15. Originally posted: 2026-08-18T15:20:42Z.</description>
     </item>
   </channel>
 </rss>
