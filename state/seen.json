@@ -59,7 +59,7 @@
         "owner": "Buffy",
         "question_id": "229300",
         "question_title": "How can a young mathematics researcher gain access to genuine mathematical opportunities?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-11T16:32:11Z",
@@ -1185,7 +1185,7 @@
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "history-high-score": {
     "entries": [
@@ -1368,7 +1368,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1380,7 +1380,7 @@
         "owner": "njuffa",
         "question_id": "19779",
         "question_title": "Is \"Harry Burkill\" the same person as Gerd Edzard Harry Reuter?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-11-06T00:24:28Z",
@@ -1738,10 +1738,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-20T21:43:39Z",
+        "answer_id": "118182",
+        "first_seen": "2026-12-21T18:57:15.032703Z",
+        "link": "https://law.stackexchange.com/a/118182",
+        "owner": "Jen",
+        "question_id": "118181",
+        "question_title": "Can a public software license legally bar a specific named company from using or training AI on publicly hosted code? (i.e., is that enforceable?)",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-16T17:26:23Z",
         "answer_id": "118150",
@@ -2731,16 +2741,6 @@
         "question_id": "115193",
         "question_title": "Difference between prison and jail other than time served?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-07-31T17:16:16Z",
-        "answer_id": "115195",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115195",
-        "owner": "Nate Eldredge",
-        "question_id": "115193",
-        "question_title": "Difference between prison and jail other than time served?",
-        "score": 10
       }
     ],
     "known": {
@@ -2861,9 +2861,10 @@
       "117102": "2026-12-08T20:27:02.540258Z",
       "117117": "2026-12-10T09:37:48.965523Z",
       "118131": "2026-12-14T07:53:53.923189Z",
-      "118150": "2026-12-18T13:52:39.482328Z"
+      "118150": "2026-12-18T13:52:39.482328Z",
+      "118182": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "math-high-score": {
     "entries": [
@@ -3541,10 +3542,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-21T14:03:12Z",
+        "answer_id": "519900",
+        "first_seen": "2026-12-21T18:57:15.032703Z",
+        "link": "https://mathoverflow.net/a/519900",
+        "owner": "David White",
+        "question_id": "11502",
+        "question_title": "The current status of the Birch & Swinnerton-Dyer Conjecture",
+        "score": 13
+      },
+      {
+        "answer_created": "2026-12-21T02:02:23Z",
+        "answer_id": "519891",
+        "first_seen": "2026-12-21T18:57:15.032703Z",
+        "link": "https://mathoverflow.net/a/519891",
+        "owner": "Nikita Lvov",
+        "question_id": "519889",
+        "question_title": "BSD and finding a basis for rational solutions on an elliptic curve",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-17T09:20:42Z",
         "answer_id": "519780",
@@ -3553,7 +3574,7 @@
         "owner": "Wojowu",
         "question_id": "510733",
         "question_title": "Primality of the $\\operatorname{TREE}$ function",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-19T17:05:41Z",
@@ -3563,7 +3584,7 @@
         "owner": "Marty",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 17
+        "score": 21
       },
       {
         "answer_created": "2026-12-20T06:58:32Z",
@@ -3633,7 +3654,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518290",
         "question_title": "Does any classical Laver table have first-row period 32?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-18T12:32:40Z",
@@ -3643,7 +3664,7 @@
         "owner": "graham",
         "question_id": "519826",
         "question_title": "How many people never see a friend die?",
-        "score": 26
+        "score": 29
       },
       {
         "answer_created": "2026-12-14T17:39:37Z",
@@ -3683,7 +3704,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 27
+        "score": 29
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -3793,7 +3814,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519700",
         "question_title": "How can mathematicians protect thesis problems from being scooped by AI?",
-        "score": 26
+        "score": 27
       },
       {
         "answer_created": "2026-12-14T20:06:57Z",
@@ -4163,7 +4184,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 30
+        "score": 31
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -4273,7 +4294,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 57
+        "score": 59
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -4493,7 +4514,7 @@
         "owner": "darij grinberg",
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 25
+        "score": 26
       },
       {
         "answer_created": "2026-11-21T08:33:26Z",
@@ -4524,26 +4545,6 @@
         "question_id": "518048",
         "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-11-21T11:04:53Z",
-        "answer_id": "518052",
-        "first_seen": "2026-11-21T17:32:01.532145Z",
-        "link": "https://mathoverflow.net/a/518052",
-        "owner": "David White",
-        "question_id": "518048",
-        "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 50
-      },
-      {
-        "answer_created": "2026-11-21T02:17:31Z",
-        "answer_id": "518044",
-        "first_seen": "2026-11-21T17:32:01.532145Z",
-        "link": "https://mathoverflow.net/a/518044",
-        "owner": "Stanley Yao Xiao",
-        "question_id": "518033",
-        "question_title": "How to \"humanly understand\" enormous AI math output?",
-        "score": 19
       }
     ],
     "known": {
@@ -5288,9 +5289,11 @@
       "519854": "2026-12-20T22:23:55.282843Z",
       "519862": "2026-12-20T06:19:28.738290Z",
       "519864": "2026-12-20T13:19:23.776461Z",
-      "519867": "2026-12-20T18:22:29.071434Z"
+      "519867": "2026-12-20T18:22:29.071434Z",
+      "519891": "2026-12-21T18:57:15.032703Z",
+      "519900": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5451,7 +5454,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6606,7 +6609,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6668,7 +6671,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7869,7 +7872,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "space-high-score": {
     "entries": [
@@ -8415,10 +8418,40 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-19T17:13:35Z",
+        "answer_id": "277325",
+        "first_seen": "2026-12-21T18:57:15.032703Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277325",
+        "owner": "L.Dutch",
+        "question_id": "277324",
+        "question_title": "Why would dragons evolve to get longer?",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-18T18:01:30Z",
+        "answer_id": "277315",
+        "first_seen": "2026-12-21T18:57:15.032703Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277315",
+        "owner": "Nosajimiki",
+        "question_id": "277301",
+        "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-17T17:57:08Z",
+        "answer_id": "277302",
+        "first_seen": "2026-12-21T18:57:15.032703Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277302",
+        "owner": "L.Dutch",
+        "question_id": "277301",
+        "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
+        "score": 6
+      },
       {
         "answer_created": "2026-12-19T17:37:00Z",
         "answer_id": "277326",
@@ -8427,7 +8460,7 @@
         "owner": "g s",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-12-18T21:10:36Z",
@@ -8437,7 +8470,7 @@
         "owner": "John",
         "question_id": "277301",
         "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
-        "score": 8
+        "score": 12
       },
       {
         "answer_created": "2026-12-18T14:20:26Z",
@@ -9388,36 +9421,6 @@
         "question_id": "275032",
         "question_title": "Can my continental waterway system feasibly work?",
         "score": 20
-      },
-      {
-        "answer_created": "2026-11-09T08:03:50Z",
-        "answer_id": "274981",
-        "first_seen": "2026-11-14T17:08:02.160627Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274981",
-        "owner": "Ekaros",
-        "question_id": "274972",
-        "question_title": "How could a library be made to be the only place you can use Full Immersion Virtual reality?",
-        "score": 5
-      },
-      {
-        "answer_created": "2026-11-07T19:49:32Z",
-        "answer_id": "274964",
-        "first_seen": "2026-11-13T22:37:49.098737Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274964",
-        "owner": "RonJohn",
-        "question_id": "274953",
-        "question_title": "Could you navigate from Earth to Mars with no visible stars or planets?",
-        "score": 6
-      },
-      {
-        "answer_created": "2026-11-12T14:37:14Z",
-        "answer_id": "275018",
-        "first_seen": "2026-11-13T00:24:04.594875Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275018",
-        "owner": "Monty Wild",
-        "question_id": "275009",
-        "question_title": "How could I make sucrose dangerous to other aliens?",
-        "score": 7
       }
     ],
     "known": {
@@ -9811,14 +9814,17 @@
       "277294": "2026-12-17T16:34:54.227205Z",
       "277296": "2026-12-17T21:13:26.660177Z",
       "277299": "2026-12-18T06:35:37.383384Z",
+      "277302": "2026-12-21T18:57:15.032703Z",
       "277304": "2026-12-18T18:54:46.502845Z",
       "277306": "2026-12-18T13:52:39.482328Z",
       "277307": "2026-12-18T06:35:37.383384Z",
       "277313": "2026-12-19T18:25:45.934664Z",
       "277314": "2026-12-19T18:25:45.934664Z",
+      "277315": "2026-12-21T18:57:15.032703Z",
       "277319": "2026-12-20T22:23:55.282843Z",
+      "277325": "2026-12-21T18:57:15.032703Z",
       "277326": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T08:54:18.699590Z"
+    "last_checked": "2026-12-21T18:57:15.032703Z"
   }
 }
