@@ -1185,7 +1185,7 @@
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "history-high-score": {
     "entries": [
@@ -1368,7 +1368,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1738,7 +1738,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "law-high-score": {
     "entries": [
@@ -2863,7 +2863,7 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "math-high-score": {
     "entries": [
@@ -3541,10 +3541,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-17T09:20:42Z",
+        "answer_id": "519780",
+        "first_seen": "2026-12-21T08:54:18.699590Z",
+        "link": "https://mathoverflow.net/a/519780",
+        "owner": "Wojowu",
+        "question_id": "510733",
+        "question_title": "Primality of the $\\operatorname{TREE}$ function",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-19T17:05:41Z",
         "answer_id": "519854",
@@ -3553,7 +3563,7 @@
         "owner": "Marty",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-20T06:58:32Z",
@@ -3563,7 +3573,7 @@
         "owner": "Lucien Jaccon",
         "question_id": "270746",
         "question_title": "Recent progress toward Birch and Swinnerton-Dyer conjecture",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-20T00:41:32Z",
@@ -3673,7 +3683,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 26
+        "score": 27
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -4534,16 +4544,6 @@
         "question_id": "518033",
         "question_title": "How to \"humanly understand\" enormous AI math output?",
         "score": 19
-      },
-      {
-        "answer_created": "2026-11-20T12:44:47Z",
-        "answer_id": "517030",
-        "first_seen": "2026-11-21T02:14:51.512859Z",
-        "link": "https://mathoverflow.net/a/517030",
-        "owner": "KDQ",
-        "question_id": "128187",
-        "question_title": "Does a nonlinear additive function on R imply a Hamel basis of R?",
-        "score": 12
       }
     ],
     "known": {
@@ -5280,6 +5280,7 @@
       "519737": "2026-12-16T21:44:06.234594Z",
       "519748": "2026-12-16T21:44:06.234594Z",
       "519759": "2026-12-16T21:44:06.234594Z",
+      "519780": "2026-12-21T08:54:18.699590Z",
       "519828": "2026-12-18T18:54:46.502845Z",
       "519834": "2026-12-18T22:47:31.551823Z",
       "519849": "2026-12-20T06:19:28.738290Z",
@@ -5289,7 +5290,7 @@
       "519864": "2026-12-20T13:19:23.776461Z",
       "519867": "2026-12-20T18:22:29.071434Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5450,7 +5451,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6605,7 +6606,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6667,7 +6668,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7868,7 +7869,7 @@
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "space-high-score": {
     "entries": [
@@ -8414,7 +8415,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8436,7 +8437,7 @@
         "owner": "John",
         "question_id": "277301",
         "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
-        "score": 6
+        "score": 8
       },
       {
         "answer_created": "2026-12-18T14:20:26Z",
@@ -9818,6 +9819,6 @@
       "277319": "2026-12-20T22:23:55.282843Z",
       "277326": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T02:04:38.998223Z"
+    "last_checked": "2026-12-21T08:54:18.699590Z"
   }
 }

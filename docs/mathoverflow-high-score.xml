@@ -5,20 +5,27 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:04:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:54:18 +0000</lastBuildDate>
     <item>
-      <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 16</title>
+      <title>Primality of the $\operatorname{TREE}$ function — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/519780</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519780</guid>
+      <pubDate>Mon, 21 Dec 2026 08:54:18 +0000</pubDate>
+      <description>Answer by Wojowu. Score when last checked: 10. Originally posted: 2026-12-17T09:20:42Z.</description>
+    </item>
+    <item>
+      <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 17</title>
       <link>https://mathoverflow.net/a/519854</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519854</guid>
       <pubDate>Sun, 20 Dec 2026 22:23:55 +0000</pubDate>
-      <description>Answer by Marty. Score when last checked: 16. Originally posted: 2026-12-19T17:05:41Z.</description>
+      <description>Answer by Marty. Score when last checked: 17. Originally posted: 2026-12-19T17:05:41Z.</description>
     </item>
     <item>
-      <title>Recent progress toward Birch and Swinnerton-Dyer conjecture — answer reached score 18</title>
+      <title>Recent progress toward Birch and Swinnerton-Dyer conjecture — answer reached score 19</title>
       <link>https://mathoverflow.net/a/519867</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519867</guid>
       <pubDate>Sun, 20 Dec 2026 18:22:29 +0000</pubDate>
-      <description>Answer by Lucien Jaccon. Score when last checked: 18. Originally posted: 2026-12-20T06:58:32Z.</description>
+      <description>Answer by Lucien Jaccon. Score when last checked: 19. Originally posted: 2026-12-20T06:58:32Z.</description>
     </item>
     <item>
       <title>If a countable linear order has all initial segments non-isomorphic, must it be a well order? — answer reached score 14</title>
@@ -91,11 +98,11 @@
       <description>Answer by Peter Luschny. Score when last checked: 10. Originally posted: 2026-11-24T14:41:32Z.</description>
     </item>
     <item>
-      <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 26</title>
+      <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 27</title>
       <link>https://mathoverflow.net/a/519759</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519759</guid>
       <pubDate>Wed, 16 Dec 2026 21:44:06 +0000</pubDate>
-      <description>Answer by user202729. Score when last checked: 26. Originally posted: 2026-12-16T15:58:04Z.</description>
+      <description>Answer by user202729. Score when last checked: 27. Originally posted: 2026-12-16T15:58:04Z.</description>
     </item>
     <item>
       <title>Does the set of numbers appearing in the decimal expansion of $\pi$ have positive lower density? — answer reached score 11</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518044</guid>
       <pubDate>Sat, 21 Nov 2026 17:32:01 +0000</pubDate>
       <description>Answer by Stanley Yao Xiao. Score when last checked: 19. Originally posted: 2026-11-21T02:17:31Z.</description>
-    </item>
-    <item>
-      <title>Does a nonlinear additive function on R imply a Hamel basis of R? — answer reached score 12</title>
-      <link>https://mathoverflow.net/a/517030</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:517030</guid>
-      <pubDate>Sat, 21 Nov 2026 02:14:51 +0000</pubDate>
-      <description>Answer by KDQ. Score when last checked: 12. Originally posted: 2026-11-20T12:44:47Z.</description>
     </item>
   </channel>
 </rss>
