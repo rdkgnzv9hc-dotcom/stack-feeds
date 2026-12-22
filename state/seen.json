@@ -1185,7 +1185,7 @@
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "history-high-score": {
     "entries": [
@@ -1368,7 +1368,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1738,7 +1738,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "law-high-score": {
     "entries": [
@@ -1750,7 +1750,7 @@
         "owner": "Jen",
         "question_id": "118181",
         "question_title": "Can a public software license legally bar a specific named company from using or training AI on publicly hosted code? (i.e., is that enforceable?)",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-16T17:26:23Z",
@@ -2864,7 +2864,7 @@
       "118150": "2026-12-18T13:52:39.482328Z",
       "118182": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "math-high-score": {
     "entries": [
@@ -3542,10 +3542,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-21T10:27:10Z",
+        "answer_id": "519893",
+        "first_seen": "2026-12-22T01:25:24.291800Z",
+        "link": "https://mathoverflow.net/a/519893",
+        "owner": "grj040803",
+        "question_id": "509651",
+        "question_title": "Find the gcd of $n^{2} + 1$ and $n! + 1$",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-21T14:03:12Z",
         "answer_id": "519900",
@@ -3554,7 +3564,7 @@
         "owner": "David White",
         "question_id": "11502",
         "question_title": "The current status of the Birch & Swinnerton-Dyer Conjecture",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-12-21T02:02:23Z",
@@ -3564,7 +3574,7 @@
         "owner": "Nikita Lvov",
         "question_id": "519889",
         "question_title": "BSD and finding a basis for rational solutions on an elliptic curve",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-17T09:20:42Z",
@@ -3604,7 +3614,7 @@
         "owner": "Jason Zesheng Chen",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-19T21:30:30Z",
@@ -3614,7 +3624,7 @@
         "owner": "Connor W",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-19T14:26:48Z",
@@ -3624,7 +3634,7 @@
         "owner": "coLaideronnette",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-19T15:03:57Z",
@@ -3634,7 +3644,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-05T08:57:23Z",
@@ -3664,7 +3674,7 @@
         "owner": "graham",
         "question_id": "519826",
         "question_title": "How many people never see a friend die?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-12-14T17:39:37Z",
@@ -3704,7 +3714,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 29
+        "score": 30
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -3734,7 +3744,7 @@
         "owner": "alesia",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 23
+        "score": 24
       },
       {
         "answer_created": "2026-12-15T11:52:59Z",
@@ -3994,7 +4004,7 @@
         "owner": "Wojowu",
         "question_id": "516012",
         "question_title": "What is an example of a finite unit-distance graph that isn't 5-colorable?",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-08T19:30:30Z",
@@ -4535,16 +4545,6 @@
         "question_id": "518068",
         "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
         "score": 42
-      },
-      {
-        "answer_created": "2026-11-21T21:50:18Z",
-        "answer_id": "518062",
-        "first_seen": "2026-11-22T03:15:19.614794Z",
-        "link": "https://mathoverflow.net/a/518062",
-        "owner": "Bogdan Grechuk",
-        "question_id": "518048",
-        "question_title": "Should AI-assisted landmark results be awarded and recognized in the traditional way?",
-        "score": 10
       }
     ],
     "known": {
@@ -5291,9 +5291,10 @@
       "519864": "2026-12-20T13:19:23.776461Z",
       "519867": "2026-12-20T18:22:29.071434Z",
       "519891": "2026-12-21T18:57:15.032703Z",
+      "519893": "2026-12-22T01:25:24.291800Z",
       "519900": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5454,7 +5455,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5506,7 +5507,7 @@
         "owner": "Anders Sandberg",
         "question_id": "880303",
         "question_title": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
-        "score": 47
+        "score": 48
       },
       {
         "answer_created": "2026-12-13T16:29:37Z",
@@ -6609,7 +6610,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6671,10 +6672,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-21T12:30:28Z",
+        "answer_id": "308885",
+        "first_seen": "2026-12-22T01:25:24.291800Z",
+        "link": "https://scifi.stackexchange.com/a/308885",
+        "owner": "Valorum",
+        "question_id": "308882",
+        "question_title": "Who would have received the proceeds from the auction of Bilbo's things?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-17T18:50:55Z",
         "answer_id": "308835",
@@ -7664,16 +7675,6 @@
         "question_id": "305946",
         "question_title": "Does Newton make a pass at Daniel Waterhouse in Quicksilver?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-09-14T17:51:34Z",
-        "answer_id": "305954",
-        "first_seen": "2026-09-15T19:25:38.845347Z",
-        "link": "https://scifi.stackexchange.com/a/305954",
-        "owner": "Mustapha Mond",
-        "question_id": "305953",
-        "question_title": "Early- to mid-1960s story with a theme of world-wide communications and the beginning of AI where machines \"wake up\"",
-        "score": 24
       }
     ],
     "known": {
@@ -7870,9 +7871,10 @@
       "308815": "2026-12-16T21:44:06.234594Z",
       "308818": "2026-12-18T06:35:37.383384Z",
       "308824": "2026-12-17T16:34:54.227205Z",
-      "308835": "2026-12-18T13:52:39.482328Z"
+      "308835": "2026-12-18T13:52:39.482328Z",
+      "308885": "2026-12-22T01:25:24.291800Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "space-high-score": {
     "entries": [
@@ -8418,7 +8420,7 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8460,7 +8462,7 @@
         "owner": "g s",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-18T21:10:36Z",
@@ -8470,7 +8472,7 @@
         "owner": "John",
         "question_id": "277301",
         "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-18T14:20:26Z",
@@ -9825,6 +9827,6 @@
       "277325": "2026-12-21T18:57:15.032703Z",
       "277326": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-21T18:57:15.032703Z"
+    "last_checked": "2026-12-22T01:25:24.291800Z"
   }
 }
