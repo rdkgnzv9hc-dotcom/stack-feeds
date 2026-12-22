@@ -1185,7 +1185,7 @@
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "history-high-score": {
     "entries": [
@@ -1368,7 +1368,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1738,7 +1738,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "law-high-score": {
     "entries": [
@@ -1750,7 +1750,7 @@
         "owner": "Jen",
         "question_id": "118181",
         "question_title": "Can a public software license legally bar a specific named company from using or training AI on publicly hosted code? (i.e., is that enforceable?)",
-        "score": 14
+        "score": 16
       },
       {
         "answer_created": "2026-12-16T17:26:23Z",
@@ -2864,7 +2864,7 @@
       "118150": "2026-12-18T13:52:39.482328Z",
       "118182": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "math-high-score": {
     "entries": [
@@ -3542,7 +3542,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3554,7 +3554,7 @@
         "owner": "grj040803",
         "question_id": "509651",
         "question_title": "Find the gcd of $n^{2} + 1$ and $n! + 1$",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-21T14:03:12Z",
@@ -3594,7 +3594,7 @@
         "owner": "Marty",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-20T06:58:32Z",
@@ -3624,7 +3624,7 @@
         "owner": "Connor W",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 22
+        "score": 23
       },
       {
         "answer_created": "2026-12-19T14:26:48Z",
@@ -5294,7 +5294,7 @@
       "519893": "2026-12-22T01:25:24.291800Z",
       "519900": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5455,7 +5455,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6610,7 +6610,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6672,7 +6672,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6684,7 +6684,7 @@
         "owner": "Valorum",
         "question_id": "308882",
         "question_title": "Who would have received the proceeds from the auction of Bilbo's things?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-17T18:50:55Z",
@@ -7874,7 +7874,7 @@
       "308835": "2026-12-18T13:52:39.482328Z",
       "308885": "2026-12-22T01:25:24.291800Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "space-high-score": {
     "entries": [
@@ -8420,10 +8420,20 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-18T03:33:21Z",
+        "answer_id": "277309",
+        "first_seen": "2026-12-22T08:53:55.481090Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277309",
+        "owner": "g s",
+        "question_id": "277295",
+        "question_title": "Methods for Quickly Traversing an Orbital Ring",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-19T17:13:35Z",
         "answer_id": "277325",
@@ -8532,7 +8542,7 @@
         "owner": "JBH",
         "question_id": "277295",
         "question_title": "Methods for Quickly Traversing an Orbital Ring",
-        "score": 18
+        "score": 19
       },
       {
         "answer_created": "2026-12-17T13:26:28Z",
@@ -9413,16 +9423,6 @@
         "question_id": "275035",
         "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
         "score": 31
-      },
-      {
-        "answer_created": "2026-11-15T14:47:30Z",
-        "answer_id": "275034",
-        "first_seen": "2026-11-16T09:43:47.770369Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275034",
-        "owner": "John",
-        "question_id": "275032",
-        "question_title": "Can my continental waterway system feasibly work?",
-        "score": 20
       }
     ],
     "known": {
@@ -9820,6 +9820,7 @@
       "277304": "2026-12-18T18:54:46.502845Z",
       "277306": "2026-12-18T13:52:39.482328Z",
       "277307": "2026-12-18T06:35:37.383384Z",
+      "277309": "2026-12-22T08:53:55.481090Z",
       "277313": "2026-12-19T18:25:45.934664Z",
       "277314": "2026-12-19T18:25:45.934664Z",
       "277315": "2026-12-21T18:57:15.032703Z",
@@ -9827,6 +9828,6 @@
       "277325": "2026-12-21T18:57:15.032703Z",
       "277326": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-22T01:25:24.291800Z"
+    "last_checked": "2026-12-22T08:53:55.481090Z"
   }
 }
