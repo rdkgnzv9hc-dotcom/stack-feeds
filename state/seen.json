@@ -1185,7 +1185,7 @@
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "history-high-score": {
     "entries": [
@@ -1368,7 +1368,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1738,7 +1738,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "law-high-score": {
     "entries": [
@@ -1750,7 +1750,7 @@
         "owner": "Jen",
         "question_id": "118181",
         "question_title": "Can a public software license legally bar a specific named company from using or training AI on publicly hosted code? (i.e., is that enforceable?)",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-16T17:26:23Z",
@@ -2864,7 +2864,7 @@
       "118150": "2026-12-18T13:52:39.482328Z",
       "118182": "2026-12-21T18:57:15.032703Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "math-high-score": {
     "entries": [
@@ -3542,10 +3542,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-22T08:16:09Z",
+        "answer_id": "519914",
+        "first_seen": "2026-12-22T16:46:03.745688Z",
+        "link": "https://mathoverflow.net/a/519914",
+        "owner": "Mohammad Golshani",
+        "question_id": "269780",
+        "question_title": "The Ultimate L in a Nutshell: On Descriptive Articles",
+        "score": 14
+      },
       {
         "answer_created": "2026-12-21T10:27:10Z",
         "answer_id": "519893",
@@ -3594,7 +3604,7 @@
         "owner": "Marty",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 22
+        "score": 24
       },
       {
         "answer_created": "2026-12-20T06:58:32Z",
@@ -3614,7 +3624,7 @@
         "owner": "Jason Zesheng Chen",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 15
+        "score": 17
       },
       {
         "answer_created": "2026-12-19T21:30:30Z",
@@ -3624,7 +3634,7 @@
         "owner": "Connor W",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 23
+        "score": 25
       },
       {
         "answer_created": "2026-12-19T14:26:48Z",
@@ -3634,7 +3644,7 @@
         "owner": "coLaideronnette",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-19T15:03:57Z",
@@ -3644,7 +3654,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 19
+        "score": 21
       },
       {
         "answer_created": "2026-12-05T08:57:23Z",
@@ -3874,7 +3884,7 @@
         "owner": "Timothy Chow",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-13T08:18:18Z",
@@ -3894,7 +3904,7 @@
         "owner": "Francois Ziegler",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-12T23:15:44Z",
@@ -3904,7 +3914,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 33
+        "score": 34
       },
       {
         "answer_created": "2026-12-12T20:24:24Z",
@@ -3924,7 +3934,7 @@
         "owner": "Andr\u00e9 Henriques",
         "question_id": "519613",
         "question_title": "What exactly distinguishes a proof that establishes truth from one that provides understanding?",
-        "score": 35
+        "score": 36
       },
       {
         "answer_created": "2026-12-11T02:46:54Z",
@@ -4304,7 +4314,7 @@
         "owner": "Wojowu",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 59
+        "score": 60
       },
       {
         "answer_created": "2026-11-25T22:57:56Z",
@@ -4535,16 +4545,6 @@
         "question_id": "518045",
         "question_title": "Reference request: infinitary languages in the choiceless context",
         "score": 12
-      },
-      {
-        "answer_created": "2026-11-22T03:35:13Z",
-        "answer_id": "518072",
-        "first_seen": "2026-11-22T11:33:45.492857Z",
-        "link": "https://mathoverflow.net/a/518072",
-        "owner": "Lucia",
-        "question_id": "518068",
-        "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 42
       }
     ],
     "known": {
@@ -5292,9 +5292,10 @@
       "519867": "2026-12-20T18:22:29.071434Z",
       "519891": "2026-12-21T18:57:15.032703Z",
       "519893": "2026-12-22T01:25:24.291800Z",
-      "519900": "2026-12-21T18:57:15.032703Z"
+      "519900": "2026-12-21T18:57:15.032703Z",
+      "519914": "2026-12-22T16:46:03.745688Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5455,7 +5456,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5477,7 +5478,7 @@
         "owner": "joseph h",
         "question_id": "880282",
         "question_title": "What would happen to a potato if it was in outer space?",
-        "score": 13
+        "score": 15
       },
       {
         "answer_created": "2026-11-16T10:57:20Z",
@@ -6610,7 +6611,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6672,10 +6673,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-19T23:17:25Z",
+        "answer_id": "308873",
+        "first_seen": "2026-12-22T16:46:03.745688Z",
+        "link": "https://scifi.stackexchange.com/a/308873",
+        "owner": "Paulie_D",
+        "question_id": "308872",
+        "question_title": "Linguists coach an Insurance salesman to win elections in Australia;",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-21T12:30:28Z",
         "answer_id": "308885",
@@ -7665,16 +7676,6 @@
         "question_id": "305972",
         "question_title": "Why didn't Frodo even suspect the Black Riders were the Ringwraiths?",
         "score": 31
-      },
-      {
-        "answer_created": "2026-09-14T23:28:41Z",
-        "answer_id": "305956",
-        "first_seen": "2026-09-16T14:27:58.453451Z",
-        "link": "https://scifi.stackexchange.com/a/305956",
-        "owner": "gowenfawr",
-        "question_id": "305946",
-        "question_title": "Does Newton make a pass at Daniel Waterhouse in Quicksilver?",
-        "score": 12
       }
     ],
     "known": {
@@ -7872,9 +7873,10 @@
       "308818": "2026-12-18T06:35:37.383384Z",
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z",
+      "308873": "2026-12-22T16:46:03.745688Z",
       "308885": "2026-12-22T01:25:24.291800Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "space-high-score": {
     "entries": [
@@ -8420,10 +8422,20 @@
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-21T04:53:26Z",
+        "answer_id": "277336",
+        "first_seen": "2026-12-22T16:46:03.745688Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277336",
+        "owner": "Escaped dental patient.",
+        "question_id": "277335",
+        "question_title": "What can cause \"Don't shoot until you can see the whites of their eyes\" to be a standing order on both sides of a 'modern day' conflict?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-18T03:33:21Z",
         "answer_id": "277309",
@@ -8442,7 +8454,7 @@
         "owner": "L.Dutch",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-18T18:01:30Z",
@@ -8472,7 +8484,7 @@
         "owner": "g s",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 8
+        "score": 10
       },
       {
         "answer_created": "2026-12-18T21:10:36Z",
@@ -9413,16 +9425,6 @@
         "question_id": "275035",
         "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
         "score": 14
-      },
-      {
-        "answer_created": "2026-11-15T23:32:26Z",
-        "answer_id": "275039",
-        "first_seen": "2026-11-16T09:43:47.770369Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275039",
-        "owner": "Pneumosisotis",
-        "question_id": "275035",
-        "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 31
       }
     ],
     "known": {
@@ -9826,8 +9828,9 @@
       "277315": "2026-12-21T18:57:15.032703Z",
       "277319": "2026-12-20T22:23:55.282843Z",
       "277325": "2026-12-21T18:57:15.032703Z",
-      "277326": "2026-12-20T22:23:55.282843Z"
+      "277326": "2026-12-20T22:23:55.282843Z",
+      "277336": "2026-12-22T16:46:03.745688Z"
     },
-    "last_checked": "2026-12-22T08:53:55.481090Z"
+    "last_checked": "2026-12-22T16:46:03.745688Z"
   }
 }
