@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-22T03:43:17Z",
+        "answer_id": "229353",
+        "first_seen": "2026-12-22T21:57:54.636672Z",
+        "link": "https://academia.stackexchange.com/a/229353",
+        "owner": "Azor Ahai -him-",
+        "question_id": "229352",
+        "question_title": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
+        "score": 12
+      },
+      {
         "answer_created": "2026-12-17T16:00:29Z",
         "answer_id": "229323",
         "first_seen": "2026-12-20T22:23:55.282843Z",
@@ -990,16 +1000,6 @@
         "question_id": "227726",
         "question_title": "Equipment manufacturer acquired by a different company since fabrication, how to reference?",
         "score": 15
-      },
-      {
-        "answer_created": "2026-09-17T13:05:52Z",
-        "answer_id": "227705",
-        "first_seen": "2026-09-18T15:26:38.206317Z",
-        "link": "https://academia.stackexchange.com/a/227705",
-        "owner": "deee",
-        "question_id": "227703",
-        "question_title": "Getting into a maths masters from biology background",
-        "score": 15
       }
     ],
     "known": {
@@ -1183,9 +1183,10 @@
       "229307": "2026-12-16T01:11:26.109044Z",
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z",
-      "229323": "2026-12-20T22:23:55.282843Z"
+      "229323": "2026-12-20T22:23:55.282843Z",
+      "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "history-high-score": {
     "entries": [
@@ -1368,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1738,10 +1739,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-22T04:16:08Z",
+        "answer_id": "118193",
+        "first_seen": "2026-12-22T21:57:54.636672Z",
+        "link": "https://law.stackexchange.com/a/118193",
+        "owner": "Jen",
+        "question_id": "118192",
+        "question_title": "What possible crimes are committed by placing a tracking device on a game warden's car?",
+        "score": 13
+      },
       {
         "answer_created": "2026-12-20T21:43:39Z",
         "answer_id": "118182",
@@ -2731,16 +2742,6 @@
         "question_id": "115199",
         "question_title": "Do employees of a business have the right to expect that legal counsel provided by the company's lawyer is in their best interest?",
         "score": 21
-      },
-      {
-        "answer_created": "2026-07-31T21:23:30Z",
-        "answer_id": "115196",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115196",
-        "owner": "littleadv",
-        "question_id": "115193",
-        "question_title": "Difference between prison and jail other than time served?",
-        "score": 12
       }
     ],
     "known": {
@@ -2862,9 +2863,10 @@
       "117117": "2026-12-10T09:37:48.965523Z",
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z",
-      "118182": "2026-12-21T18:57:15.032703Z"
+      "118182": "2026-12-21T18:57:15.032703Z",
+      "118193": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "math-high-score": {
     "entries": [
@@ -3542,7 +3544,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3554,7 +3556,7 @@
         "owner": "Mohammad Golshani",
         "question_id": "269780",
         "question_title": "The Ultimate L in a Nutshell: On Descriptive Articles",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-21T10:27:10Z",
@@ -3654,7 +3656,7 @@
         "owner": "Carlo Beenakker",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2026-12-05T08:57:23Z",
@@ -3724,7 +3726,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 30
+        "score": 31
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -3754,7 +3756,7 @@
         "owner": "alesia",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-12-15T11:52:59Z",
@@ -4184,7 +4186,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-10-07T14:59:06Z",
@@ -4204,7 +4206,7 @@
         "owner": "Gerry Myerson",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-12-05T19:42:52Z",
@@ -4214,7 +4216,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 47
+        "score": 48
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -5295,7 +5297,7 @@
       "519900": "2026-12-21T18:57:15.032703Z",
       "519914": "2026-12-22T16:46:03.745688Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5456,7 +5458,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6611,7 +6613,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6673,7 +6675,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7876,10 +7878,20 @@
       "308873": "2026-12-22T16:46:03.745688Z",
       "308885": "2026-12-22T01:25:24.291800Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "space-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-21T11:25:36Z",
+        "answer_id": "70840",
+        "first_seen": "2026-12-22T21:57:54.636672Z",
+        "link": "https://space.stackexchange.com/a/70840",
+        "owner": "syzygy",
+        "question_id": "33190",
+        "question_title": "How far have astronauts been in space?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-07T15:44:18Z",
         "answer_id": "70822",
@@ -8420,12 +8432,23 @@
       "70798": "2026-11-12T02:59:03.196685Z",
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z",
-      "70822": "2026-12-08T07:42:34.043631Z"
+      "70822": "2026-12-08T07:42:34.043631Z",
+      "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-13T03:17:43Z",
+        "answer_id": "277238",
+        "first_seen": "2026-12-22T21:57:54.636672Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277238",
+        "owner": "JBH",
+        "question_id": "277233",
+        "question_title": "What can cause the LEFT-side to be the position of honour in a nation of RIGHT-handers?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-21T04:53:26Z",
         "answer_id": "277336",
@@ -8484,7 +8507,7 @@
         "owner": "g s",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-18T21:10:36Z",
@@ -9224,7 +9247,7 @@
         "owner": "MJ713",
         "question_id": "275035",
         "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-11-08T00:39:12Z",
@@ -9415,16 +9438,6 @@
         "question_id": "275035",
         "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-11-15T23:43:49Z",
-        "answer_id": "275040",
-        "first_seen": "2026-11-16T20:29:08.184367Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275040",
-        "owner": "flox",
-        "question_id": "275035",
-        "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 14
       }
     ],
     "known": {
@@ -9800,6 +9813,7 @@
       "277232": "2026-12-14T07:53:53.923189Z",
       "277234": "2026-12-15T05:07:27.944411Z",
       "277237": "2026-12-15T05:07:27.944411Z",
+      "277238": "2026-12-22T21:57:54.636672Z",
       "277239": "2026-12-13T17:42:52.419734Z",
       "277240": "2026-12-15T05:07:27.944411Z",
       "277241": "2026-12-13T17:42:52.419734Z",
@@ -9831,6 +9845,6 @@
       "277326": "2026-12-20T22:23:55.282843Z",
       "277336": "2026-12-22T16:46:03.745688Z"
     },
-    "last_checked": "2026-12-22T16:46:03.745688Z"
+    "last_checked": "2026-12-22T21:57:54.636672Z"
   }
 }
