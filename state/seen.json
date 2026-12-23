@@ -9,7 +9,7 @@
         "owner": "Azor Ahai -him-",
         "question_id": "229352",
         "question_title": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-17T16:00:29Z",
@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "law-high-score": {
     "entries": [
@@ -1751,7 +1751,7 @@
         "owner": "Jen",
         "question_id": "118192",
         "question_title": "What possible crimes are committed by placing a tracking device on a game warden's car?",
-        "score": 13
+        "score": 17
       },
       {
         "answer_created": "2026-12-20T21:43:39Z",
@@ -1761,7 +1761,7 @@
         "owner": "Jen",
         "question_id": "118181",
         "question_title": "Can a public software license legally bar a specific named company from using or training AI on publicly hosted code? (i.e., is that enforceable?)",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-16T17:26:23Z",
@@ -2866,7 +2866,7 @@
       "118182": "2026-12-21T18:57:15.032703Z",
       "118193": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "math-high-score": {
     "entries": [
@@ -3544,10 +3544,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-23T12:29:43Z",
+        "answer_id": "519939",
+        "first_seen": "2026-12-23T17:16:46.203083Z",
+        "link": "https://mathoverflow.net/a/519939",
+        "owner": "Will Sawin",
+        "question_id": "519908",
+        "question_title": "What the heck is arithmetic tensor geometry?",
+        "score": 27
+      },
       {
         "answer_created": "2026-12-22T08:16:09Z",
         "answer_id": "519914",
@@ -3556,7 +3566,7 @@
         "owner": "Mohammad Golshani",
         "question_id": "269780",
         "question_title": "The Ultimate L in a Nutshell: On Descriptive Articles",
-        "score": 18
+        "score": 20
       },
       {
         "answer_created": "2026-12-21T10:27:10Z",
@@ -3576,7 +3586,7 @@
         "owner": "David White",
         "question_id": "11502",
         "question_title": "The current status of the Birch & Swinnerton-Dyer Conjecture",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-21T02:02:23Z",
@@ -3676,7 +3686,7 @@
         "owner": "Adam P. Goucher",
         "question_id": "518290",
         "question_title": "Does any classical Laver table have first-row period 32?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-18T12:32:40Z",
@@ -3956,7 +3966,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 167
+        "score": 169
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -4537,16 +4547,6 @@
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
         "score": 26
-      },
-      {
-        "answer_created": "2026-11-21T08:33:26Z",
-        "answer_id": "518047",
-        "first_seen": "2026-11-22T19:40:04.479727Z",
-        "link": "https://mathoverflow.net/a/518047",
-        "owner": "godelian",
-        "question_id": "518045",
-        "question_title": "Reference request: infinitary languages in the choiceless context",
-        "score": 12
       }
     ],
     "known": {
@@ -5295,9 +5295,10 @@
       "519891": "2026-12-21T18:57:15.032703Z",
       "519893": "2026-12-22T01:25:24.291800Z",
       "519900": "2026-12-21T18:57:15.032703Z",
-      "519914": "2026-12-22T16:46:03.745688Z"
+      "519914": "2026-12-22T16:46:03.745688Z",
+      "519939": "2026-12-23T17:16:46.203083Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5458,7 +5459,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6613,7 +6614,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6675,7 +6676,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6707,7 +6708,7 @@
         "owner": "Valorum",
         "question_id": "308882",
         "question_title": "Who would have received the proceeds from the auction of Bilbo's things?",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-12-17T18:50:55Z",
@@ -7879,7 +7880,7 @@
       "308873": "2026-12-22T16:46:03.745688Z",
       "308885": "2026-12-22T01:25:24.291800Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "space-high-score": {
     "entries": [
@@ -8436,10 +8437,40 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-21T15:53:15Z",
+        "answer_id": "277339",
+        "first_seen": "2026-12-23T17:16:46.203083Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277339",
+        "owner": "Ted Wrigley",
+        "question_id": "277335",
+        "question_title": "What can cause \"Don't shoot until you can see the whites of their eyes\" to be a standing order on both sides of a 'modern day' conflict?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-20T12:41:46Z",
+        "answer_id": "277332",
+        "first_seen": "2026-12-23T17:16:46.203083Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277332",
+        "owner": "flox",
+        "question_id": "277324",
+        "question_title": "Why would dragons evolve to get longer?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-18T19:32:28Z",
+        "answer_id": "277318",
+        "first_seen": "2026-12-23T17:16:46.203083Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277318",
+        "owner": "Terminal Rust",
+        "question_id": "277301",
+        "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-13T03:17:43Z",
         "answer_id": "277238",
@@ -8458,7 +8489,7 @@
         "owner": "Escaped dental patient.",
         "question_id": "277335",
         "question_title": "What can cause \"Don't shoot until you can see the whites of their eyes\" to be a standing order on both sides of a 'modern day' conflict?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-18T03:33:21Z",
@@ -8478,7 +8509,7 @@
         "owner": "L.Dutch",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-18T18:01:30Z",
@@ -8508,7 +8539,7 @@
         "owner": "g s",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-18T21:10:36Z",
@@ -8518,7 +8549,7 @@
         "owner": "John",
         "question_id": "277301",
         "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-18T14:20:26Z",
@@ -8658,7 +8689,7 @@
         "owner": "AlexP",
         "question_id": "277269",
         "question_title": "Trying to find a suitable location for a tropical island inhabited mainly by English-speakers",
-        "score": 9
+        "score": 10
       },
       {
         "answer_created": "2026-12-14T10:15:47Z",
@@ -9409,36 +9440,6 @@
         "question_id": "275035",
         "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
         "score": 5
-      },
-      {
-        "answer_created": "2026-11-16T09:15:57Z",
-        "answer_id": "275043",
-        "first_seen": "2026-11-17T13:26:53.642253Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275043",
-        "owner": "user111403",
-        "question_id": "275035",
-        "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 7
-      },
-      {
-        "answer_created": "2026-11-16T16:41:52Z",
-        "answer_id": "275048",
-        "first_seen": "2026-11-17T03:53:49.093655Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275048",
-        "owner": "Christopher King",
-        "question_id": "275035",
-        "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 17
-      },
-      {
-        "answer_created": "2026-11-16T14:27:39Z",
-        "answer_id": "275047",
-        "first_seen": "2026-11-17T03:53:49.093655Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275047",
-        "owner": "Andr\u00e9 L F S Bacci",
-        "question_id": "275035",
-        "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 10
       }
     ],
     "known": {
@@ -9841,11 +9842,14 @@
       "277313": "2026-12-19T18:25:45.934664Z",
       "277314": "2026-12-19T18:25:45.934664Z",
       "277315": "2026-12-21T18:57:15.032703Z",
+      "277318": "2026-12-23T17:16:46.203083Z",
       "277319": "2026-12-20T22:23:55.282843Z",
       "277325": "2026-12-21T18:57:15.032703Z",
       "277326": "2026-12-20T22:23:55.282843Z",
-      "277336": "2026-12-22T16:46:03.745688Z"
+      "277332": "2026-12-23T17:16:46.203083Z",
+      "277336": "2026-12-22T16:46:03.745688Z",
+      "277339": "2026-12-23T17:16:46.203083Z"
     },
-    "last_checked": "2026-12-23T09:59:31.337142Z"
+    "last_checked": "2026-12-23T17:16:46.203083Z"
   }
 }

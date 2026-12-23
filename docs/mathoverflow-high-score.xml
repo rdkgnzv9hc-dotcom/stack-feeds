@@ -5,13 +5,20 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:59:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:16:46 +0000</lastBuildDate>
     <item>
-      <title>The Ultimate L in a Nutshell: On Descriptive Articles — answer reached score 18</title>
+      <title>What the heck is arithmetic tensor geometry? — answer reached score 27</title>
+      <link>https://mathoverflow.net/a/519939</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519939</guid>
+      <pubDate>Wed, 23 Dec 2026 17:16:46 +0000</pubDate>
+      <description>Answer by Will Sawin. Score when last checked: 27. Originally posted: 2026-12-23T12:29:43Z.</description>
+    </item>
+    <item>
+      <title>The Ultimate L in a Nutshell: On Descriptive Articles — answer reached score 20</title>
       <link>https://mathoverflow.net/a/519914</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519914</guid>
       <pubDate>Tue, 22 Dec 2026 16:46:03 +0000</pubDate>
-      <description>Answer by Mohammad Golshani. Score when last checked: 18. Originally posted: 2026-12-22T08:16:09Z.</description>
+      <description>Answer by Mohammad Golshani. Score when last checked: 20. Originally posted: 2026-12-22T08:16:09Z.</description>
     </item>
     <item>
       <title>Find the gcd of $n^{2} + 1$ and $n! + 1$ — answer reached score 14</title>
@@ -21,11 +28,11 @@
       <description>Answer by grj040803. Score when last checked: 14. Originally posted: 2026-12-21T10:27:10Z.</description>
     </item>
     <item>
-      <title>The current status of the Birch &amp; Swinnerton-Dyer Conjecture — answer reached score 15</title>
+      <title>The current status of the Birch &amp; Swinnerton-Dyer Conjecture — answer reached score 16</title>
       <link>https://mathoverflow.net/a/519900</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519900</guid>
       <pubDate>Mon, 21 Dec 2026 18:57:15 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 15. Originally posted: 2026-12-21T14:03:12Z.</description>
+      <description>Answer by David White. Score when last checked: 16. Originally posted: 2026-12-21T14:03:12Z.</description>
     </item>
     <item>
       <title>BSD and finding a basis for rational solutions on an elliptic curve — answer reached score 11</title>
@@ -91,11 +98,11 @@
       <description>Answer by hzy. Score when last checked: 10. Originally posted: 2026-12-05T08:57:23Z.</description>
     </item>
     <item>
-      <title>Does any classical Laver table have first-row period 32? — answer reached score 19</title>
+      <title>Does any classical Laver table have first-row period 32? — answer reached score 20</title>
       <link>https://mathoverflow.net/a/519834</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519834</guid>
       <pubDate>Fri, 18 Dec 2026 22:47:31 +0000</pubDate>
-      <description>Answer by Adam P. Goucher. Score when last checked: 19. Originally posted: 2026-12-18T17:14:21Z.</description>
+      <description>Answer by Adam P. Goucher. Score when last checked: 20. Originally posted: 2026-12-18T17:14:21Z.</description>
     </item>
     <item>
       <title>How many people never see a friend die? — answer reached score 30</title>
@@ -287,11 +294,11 @@
       <description>Answer by Timothy Chow. Score when last checked: 11. Originally posted: 2026-12-11T02:46:54Z.</description>
     </item>
     <item>
-      <title>Would a shtuka over $\operatorname{Spec}\Bbb Z$ prove effective results in number theory? — answer reached score 167</title>
+      <title>Would a shtuka over $\operatorname{Spec}\Bbb Z$ prove effective results in number theory? — answer reached score 169</title>
       <link>https://mathoverflow.net/a/519575</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519575</guid>
       <pubDate>Fri, 11 Dec 2026 03:27:41 +0000</pubDate>
-      <description>Answer by Peter Scholze. Score when last checked: 167. Originally posted: 2026-12-10T20:49:20Z.</description>
+      <description>Answer by Peter Scholze. Score when last checked: 169. Originally posted: 2026-12-10T20:49:20Z.</description>
     </item>
     <item>
       <title>The mathematics of the applications of AI to mathematics: any reference? — answer reached score 16</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518074</guid>
       <pubDate>Sun, 22 Nov 2026 19:40:04 +0000</pubDate>
       <description>Answer by darij grinberg. Score when last checked: 26. Originally posted: 2026-11-22T03:51:11Z.</description>
-    </item>
-    <item>
-      <title>Reference request: infinitary languages in the choiceless context — answer reached score 12</title>
-      <link>https://mathoverflow.net/a/518047</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518047</guid>
-      <pubDate>Sun, 22 Nov 2026 19:40:04 +0000</pubDate>
-      <description>Answer by godelian. Score when last checked: 12. Originally posted: 2026-11-21T08:33:26Z.</description>
     </item>
   </channel>
 </rss>
