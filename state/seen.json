@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "law-high-score": {
     "entries": [
@@ -2866,7 +2866,7 @@
       "118182": "2026-12-21T18:57:15.032703Z",
       "118193": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "math-high-score": {
     "entries": [
@@ -3544,7 +3544,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3556,7 +3556,7 @@
         "owner": "Mohammad Golshani",
         "question_id": "269780",
         "question_title": "The Ultimate L in a Nutshell: On Descriptive Articles",
-        "score": 16
+        "score": 18
       },
       {
         "answer_created": "2026-12-21T10:27:10Z",
@@ -5297,7 +5297,7 @@
       "519900": "2026-12-21T18:57:15.032703Z",
       "519914": "2026-12-22T16:46:03.745688Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5458,7 +5458,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5510,7 +5510,7 @@
         "owner": "Anders Sandberg",
         "question_id": "880303",
         "question_title": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
-        "score": 48
+        "score": 49
       },
       {
         "answer_created": "2026-12-13T16:29:37Z",
@@ -6613,7 +6613,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6675,10 +6675,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-19T08:47:14Z",
+        "answer_id": "308861",
+        "first_seen": "2026-12-23T09:59:31.337142Z",
+        "link": "https://scifi.stackexchange.com/a/308861",
+        "owner": "John Rennie",
+        "question_id": "308860",
+        "question_title": "Story about Manhattan being a Hong Kong-like enclave (the only foothold Europe got in the Americas); Native Americans flew aircraft called 'Eagles'",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-19T23:17:25Z",
         "answer_id": "308873",
@@ -7668,16 +7678,6 @@
         "question_id": "305972",
         "question_title": "Why didn't Frodo even suspect the Black Riders were the Ringwraiths?",
         "score": 55
-      },
-      {
-        "answer_created": "2026-09-17T08:59:08Z",
-        "answer_id": "305975",
-        "first_seen": "2026-09-17T12:33:23.825482Z",
-        "link": "https://scifi.stackexchange.com/a/305975",
-        "owner": "Michael",
-        "question_id": "305972",
-        "question_title": "Why didn't Frodo even suspect the Black Riders were the Ringwraiths?",
-        "score": 31
       }
     ],
     "known": {
@@ -7875,10 +7875,11 @@
       "308818": "2026-12-18T06:35:37.383384Z",
       "308824": "2026-12-17T16:34:54.227205Z",
       "308835": "2026-12-18T13:52:39.482328Z",
+      "308861": "2026-12-23T09:59:31.337142Z",
       "308873": "2026-12-22T16:46:03.745688Z",
       "308885": "2026-12-22T01:25:24.291800Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "space-high-score": {
     "entries": [
@@ -8435,7 +8436,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8507,7 +8508,7 @@
         "owner": "g s",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-18T21:10:36Z",
@@ -8527,7 +8528,7 @@
         "owner": "Thibe",
         "question_id": "277303",
         "question_title": "Terminal illness possibly resulting from repeated vampire bites over decades",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-18T13:59:45Z",
@@ -8687,7 +8688,7 @@
         "owner": "AlexP",
         "question_id": "277250",
         "question_title": "Are the tectonics on my world correct?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-13T16:34:25Z",
@@ -9845,6 +9846,6 @@
       "277326": "2026-12-20T22:23:55.282843Z",
       "277336": "2026-12-22T16:46:03.745688Z"
     },
-    "last_checked": "2026-12-23T02:20:17.940638Z"
+    "last_checked": "2026-12-23T09:59:31.337142Z"
   }
 }
