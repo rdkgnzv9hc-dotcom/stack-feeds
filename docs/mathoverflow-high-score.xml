@@ -5,20 +5,27 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:16:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:58:54 +0000</lastBuildDate>
     <item>
-      <title>What the heck is arithmetic tensor geometry? — answer reached score 27</title>
+      <title>Do LLMs have favorite mathematical techniques? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/519944</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519944</guid>
+      <pubDate>Wed, 23 Dec 2026 21:58:54 +0000</pubDate>
+      <description>Answer by kieransquared. Score when last checked: 10. Originally posted: 2026-12-23T15:53:37Z.</description>
+    </item>
+    <item>
+      <title>What the heck is arithmetic tensor geometry? — answer reached score 34</title>
       <link>https://mathoverflow.net/a/519939</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519939</guid>
       <pubDate>Wed, 23 Dec 2026 17:16:46 +0000</pubDate>
-      <description>Answer by Will Sawin. Score when last checked: 27. Originally posted: 2026-12-23T12:29:43Z.</description>
+      <description>Answer by Will Sawin. Score when last checked: 34. Originally posted: 2026-12-23T12:29:43Z.</description>
     </item>
     <item>
-      <title>The Ultimate L in a Nutshell: On Descriptive Articles — answer reached score 20</title>
+      <title>The Ultimate L in a Nutshell: On Descriptive Articles — answer reached score 21</title>
       <link>https://mathoverflow.net/a/519914</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519914</guid>
       <pubDate>Tue, 22 Dec 2026 16:46:03 +0000</pubDate>
-      <description>Answer by Mohammad Golshani. Score when last checked: 20. Originally posted: 2026-12-22T08:16:09Z.</description>
+      <description>Answer by Mohammad Golshani. Score when last checked: 21. Originally posted: 2026-12-22T08:16:09Z.</description>
     </item>
     <item>
       <title>Find the gcd of $n^{2} + 1$ and $n! + 1$ — answer reached score 14</title>
@@ -49,11 +56,11 @@
       <description>Answer by Wojowu. Score when last checked: 11. Originally posted: 2026-12-17T09:20:42Z.</description>
     </item>
     <item>
-      <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 24</title>
+      <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 25</title>
       <link>https://mathoverflow.net/a/519854</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519854</guid>
       <pubDate>Sun, 20 Dec 2026 22:23:55 +0000</pubDate>
-      <description>Answer by Marty. Score when last checked: 24. Originally posted: 2026-12-19T17:05:41Z.</description>
+      <description>Answer by Marty. Score when last checked: 25. Originally posted: 2026-12-19T17:05:41Z.</description>
     </item>
     <item>
       <title>Recent progress toward Birch and Swinnerton-Dyer conjecture — answer reached score 19</title>
@@ -189,11 +196,11 @@
       <description>Answer by Dmitriy Volynkin. Score when last checked: 11. Originally posted: 2026-12-13T14:48:35Z.</description>
     </item>
     <item>
-      <title>Polynomial bijection from $\mathbb Q\times\mathbb Q$ to $\mathbb Q$? — answer reached score 10</title>
+      <title>Polynomial bijection from $\mathbb Q\times\mathbb Q$ to $\mathbb Q$? — answer reached score 11</title>
       <link>https://mathoverflow.net/a/518513</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518513</guid>
       <pubDate>Wed, 16 Dec 2026 01:11:26 +0000</pubDate>
-      <description>Answer by Sam Hopkins. Score when last checked: 10. Originally posted: 2026-12-08T02:26:46Z.</description>
+      <description>Answer by Sam Hopkins. Score when last checked: 11. Originally posted: 2026-12-08T02:26:46Z.</description>
     </item>
     <item>
       <title>What are the consequences of resolution of singularities in positive characteristic? — answer reached score 11</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518079</guid>
       <pubDate>Sun, 22 Nov 2026 19:40:04 +0000</pubDate>
       <description>Answer by Jim Belk. Score when last checked: 41. Originally posted: 2026-11-22T09:42:40Z.</description>
-    </item>
-    <item>
-      <title>Are some fields of math (more) AI-resistant? — answer reached score 26</title>
-      <link>https://mathoverflow.net/a/518074</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518074</guid>
-      <pubDate>Sun, 22 Nov 2026 19:40:04 +0000</pubDate>
-      <description>Answer by darij grinberg. Score when last checked: 26. Originally posted: 2026-11-22T03:51:11Z.</description>
     </item>
   </channel>
 </rss>
