@@ -9,7 +9,7 @@
         "owner": "Azor Ahai -him-",
         "question_id": "229352",
         "question_title": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-17T16:00:29Z",
@@ -149,7 +149,7 @@
         "owner": "niemc",
         "question_id": "229241",
         "question_title": "How do I physically and mentally make myself sit down and study?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-02T01:47:05Z",
@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "law-high-score": {
     "entries": [
@@ -1751,7 +1751,7 @@
         "owner": "Jen",
         "question_id": "118192",
         "question_title": "What possible crimes are committed by placing a tracking device on a game warden's car?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-20T21:43:39Z",
@@ -2866,7 +2866,7 @@
       "118182": "2026-12-21T18:57:15.032703Z",
       "118193": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "math-high-score": {
     "entries": [
@@ -3544,7 +3544,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3556,7 +3556,7 @@
         "owner": "kieransquared",
         "question_id": "519930",
         "question_title": "Do LLMs have favorite mathematical techniques?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-23T12:29:43Z",
@@ -3826,7 +3826,7 @@
         "owner": "Sam Hopkins",
         "question_id": "21003",
         "question_title": "Polynomial bijection from $\\mathbb Q\\times\\mathbb Q$ to $\\mathbb Q$?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-07T13:48:17Z",
@@ -5299,7 +5299,7 @@
       "519939": "2026-12-23T17:16:46.203083Z",
       "519944": "2026-12-23T21:58:54.385859Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5460,7 +5460,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5482,7 +5482,7 @@
         "owner": "joseph h",
         "question_id": "880282",
         "question_title": "What would happen to a potato if it was in outer space?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-16T10:57:20Z",
@@ -6615,7 +6615,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6677,10 +6677,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-22T14:59:19Z",
+        "answer_id": "308905",
+        "first_seen": "2026-12-24T10:23:27.347778Z",
+        "link": "https://scifi.stackexchange.com/a/308905",
+        "owner": "Andrew",
+        "question_id": "308899",
+        "question_title": "Human interrogates Jovian defector via neural link",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-19T08:47:14Z",
         "answer_id": "308861",
@@ -7670,16 +7680,6 @@
         "question_id": "305970",
         "question_title": "Old story where there are no males left on Earth",
         "score": 17
-      },
-      {
-        "answer_created": "2026-09-17T09:04:11Z",
-        "answer_id": "305976",
-        "first_seen": "2026-09-17T12:33:23.825482Z",
-        "link": "https://scifi.stackexchange.com/a/305976",
-        "owner": "Rand al'Thor",
-        "question_id": "305972",
-        "question_title": "Why didn't Frodo even suspect the Black Riders were the Ringwraiths?",
-        "score": 55
       }
     ],
     "known": {
@@ -7879,9 +7879,10 @@
       "308835": "2026-12-18T13:52:39.482328Z",
       "308861": "2026-12-23T09:59:31.337142Z",
       "308873": "2026-12-22T16:46:03.745688Z",
-      "308885": "2026-12-22T01:25:24.291800Z"
+      "308885": "2026-12-22T01:25:24.291800Z",
+      "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "space-high-score": {
     "entries": [
@@ -8438,10 +8439,20 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-22T16:23:01Z",
+        "answer_id": "277350",
+        "first_seen": "2026-12-24T10:23:27.347778Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277350",
+        "owner": "30Keydet",
+        "question_id": "277345",
+        "question_title": "How can historians from the future only observe and report with a clear conscience?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-21T15:53:15Z",
         "answer_id": "277339",
@@ -8460,7 +8471,7 @@
         "owner": "flox",
         "question_id": "277324",
         "question_title": "Why would dragons evolve to get longer?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-18T19:32:28Z",
@@ -9431,16 +9442,6 @@
         "question_id": "274824",
         "question_title": "How would genetics of a species with a rainbow-variety of hair colors work?",
         "score": 6
-      },
-      {
-        "answer_created": "2026-11-16T03:07:24Z",
-        "answer_id": "275042",
-        "first_seen": "2026-11-17T22:24:06.476643Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275042",
-        "owner": "Kilisi",
-        "question_id": "275035",
-        "question_title": "Without the use of price-fixing, how can a increasingly high demand item with inconsistent production rates stay the same price?",
-        "score": 5
       }
     ],
     "known": {
@@ -9849,8 +9850,9 @@
       "277326": "2026-12-20T22:23:55.282843Z",
       "277332": "2026-12-23T17:16:46.203083Z",
       "277336": "2026-12-22T16:46:03.745688Z",
-      "277339": "2026-12-23T17:16:46.203083Z"
+      "277339": "2026-12-23T17:16:46.203083Z",
+      "277350": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-24T02:38:32.236158Z"
+    "last_checked": "2026-12-24T10:23:27.347778Z"
   }
 }
