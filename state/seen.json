@@ -9,7 +9,7 @@
         "owner": "Azor Ahai -him-",
         "question_id": "229352",
         "question_title": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-17T16:00:29Z",
@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,10 +1739,20 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "law-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-22T13:21:11Z",
+        "answer_id": "118196",
+        "first_seen": "2026-12-24T17:44:24.006239Z",
+        "link": "https://law.stackexchange.com/a/118196",
+        "owner": "30Keydet",
+        "question_id": "118192",
+        "question_title": "What possible crimes are committed by placing a tracking device on a game warden's car?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-22T04:16:08Z",
         "answer_id": "118193",
@@ -1751,7 +1761,7 @@
         "owner": "Jen",
         "question_id": "118192",
         "question_title": "What possible crimes are committed by placing a tracking device on a game warden's car?",
-        "score": 20
+        "score": 22
       },
       {
         "answer_created": "2026-12-20T21:43:39Z",
@@ -2732,16 +2742,6 @@
         "question_id": "115203",
         "question_title": "How can Fauci plead the fifth on something like tie color if it couldn't incriminate him?",
         "score": 16
-      },
-      {
-        "answer_created": "2026-08-01T12:13:41Z",
-        "answer_id": "115200",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://law.stackexchange.com/a/115200",
-        "owner": "Jen",
-        "question_id": "115199",
-        "question_title": "Do employees of a business have the right to expect that legal counsel provided by the company's lawyer is in their best interest?",
-        "score": 21
       }
     ],
     "known": {
@@ -2864,9 +2864,10 @@
       "118131": "2026-12-14T07:53:53.923189Z",
       "118150": "2026-12-18T13:52:39.482328Z",
       "118182": "2026-12-21T18:57:15.032703Z",
-      "118193": "2026-12-22T21:57:54.636672Z"
+      "118193": "2026-12-22T21:57:54.636672Z",
+      "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "math-high-score": {
     "entries": [
@@ -3544,10 +3545,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-24T15:55:11Z",
+        "answer_id": "519967",
+        "first_seen": "2026-12-24T17:44:24.006239Z",
+        "link": "https://mathoverflow.net/a/519967",
+        "owner": "David White",
+        "question_id": "519966",
+        "question_title": "Why is the journal Primary contacting mathematicians?",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-23T15:53:37Z",
         "answer_id": "519944",
@@ -3566,7 +3577,7 @@
         "owner": "Will Sawin",
         "question_id": "519908",
         "question_title": "What the heck is arithmetic tensor geometry?",
-        "score": 36
+        "score": 41
       },
       {
         "answer_created": "2026-12-22T08:16:09Z",
@@ -3746,7 +3757,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -4236,7 +4247,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 48
+        "score": 47
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -4537,16 +4548,6 @@
         "question_id": "517016",
         "question_title": "Online courses on infinite dimensional Lie algebras",
         "score": 11
-      },
-      {
-        "answer_created": "2026-11-22T09:42:40Z",
-        "answer_id": "518079",
-        "first_seen": "2026-11-22T19:40:04.479727Z",
-        "link": "https://mathoverflow.net/a/518079",
-        "owner": "Jim Belk",
-        "question_id": "518064",
-        "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 41
       }
     ],
     "known": {
@@ -5297,9 +5298,10 @@
       "519900": "2026-12-21T18:57:15.032703Z",
       "519914": "2026-12-22T16:46:03.745688Z",
       "519939": "2026-12-23T17:16:46.203083Z",
-      "519944": "2026-12-23T21:58:54.385859Z"
+      "519944": "2026-12-23T21:58:54.385859Z",
+      "519967": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5460,10 +5462,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-02T05:26:15Z",
+        "answer_id": "879067",
+        "first_seen": "2026-12-24T17:44:24.006239Z",
+        "link": "https://physics.stackexchange.com/a/879067",
+        "owner": "joseph h",
+        "question_id": "879066",
+        "question_title": "Why are there two $W$ bosons ($W^+$ and $W^-$) but only one photon, gluon, and $Z$ boson?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-13T22:02:18Z",
         "answer_id": "880252",
@@ -6453,16 +6465,6 @@
         "question_id": "875183",
         "question_title": "Why is the speed of sound not equal to the speed of the molecules?",
         "score": 15
-      },
-      {
-        "answer_created": "2026-08-19T07:58:26Z",
-        "answer_id": "875178",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/875178",
-        "owner": "Anders Sandberg",
-        "question_id": "875171",
-        "question_title": "How do two black holes collide?",
-        "score": 13
       }
     ],
     "known": {
@@ -6601,6 +6603,7 @@
       "879004": "2026-11-30T08:34:23.017759Z",
       "879024": "2026-12-03T13:25:22.999535Z",
       "879028": "2026-11-30T08:34:23.017759Z",
+      "879067": "2026-12-24T17:44:24.006239Z",
       "879141": "2026-12-06T23:22:19.728018Z",
       "879142": "2026-12-11T20:53:05.336273Z",
       "879171": "2026-12-11T03:27:41.477222Z",
@@ -6615,7 +6618,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6677,7 +6680,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7882,7 +7885,7 @@
       "308885": "2026-12-22T01:25:24.291800Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "space-high-score": {
     "entries": [
@@ -8439,10 +8442,20 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-23T20:30:17Z",
+        "answer_id": "277363",
+        "first_seen": "2026-12-24T17:44:24.006239Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277363",
+        "owner": "Robert Rapplean",
+        "question_id": "277361",
+        "question_title": "Can a society have income equality but still let people choose their job?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-22T16:23:01Z",
         "answer_id": "277350",
@@ -8451,7 +8464,7 @@
         "owner": "30Keydet",
         "question_id": "277345",
         "question_title": "How can historians from the future only observe and report with a clear conscience?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-21T15:53:15Z",
@@ -9432,16 +9445,6 @@
         "question_id": "274941",
         "question_title": "Logical way of hospital discovering infant abduction case of a teenager",
         "score": 6
-      },
-      {
-        "answer_created": "2026-10-27T13:02:37Z",
-        "answer_id": "274871",
-        "first_seen": "2026-11-18T04:21:13.942134Z",
-        "link": "https://worldbuilding.stackexchange.com/a/274871",
-        "owner": "vinzzz001",
-        "question_id": "274824",
-        "question_title": "How would genetics of a species with a rainbow-variety of hair colors work?",
-        "score": 6
       }
     ],
     "known": {
@@ -9851,8 +9854,9 @@
       "277332": "2026-12-23T17:16:46.203083Z",
       "277336": "2026-12-22T16:46:03.745688Z",
       "277339": "2026-12-23T17:16:46.203083Z",
-      "277350": "2026-12-24T10:23:27.347778Z"
+      "277350": "2026-12-24T10:23:27.347778Z",
+      "277363": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-24T10:23:27.347778Z"
+    "last_checked": "2026-12-24T17:44:24.006239Z"
   }
 }
