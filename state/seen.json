@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "law-high-score": {
     "entries": [
@@ -2867,7 +2867,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "math-high-score": {
     "entries": [
@@ -3545,10 +3545,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-23T14:54:55Z",
+        "answer_id": "519941",
+        "first_seen": "2026-12-25T22:55:04.119178Z",
+        "link": "https://mathoverflow.net/a/519941",
+        "owner": "Gabe K",
+        "question_id": "519930",
+        "question_title": "Do LLMs have favorite mathematical techniques?",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-21T16:22:58Z",
+        "answer_id": "519903",
+        "first_seen": "2026-12-25T22:55:04.119178Z",
+        "link": "https://mathoverflow.net/a/519903",
+        "owner": "Wojowu",
+        "question_id": "519841",
+        "question_title": "$\\pi(x)-\\operatorname{li}(x)=o(\\sqrt{x} \\log x)$ is true?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-24T15:55:11Z",
         "answer_id": "519967",
@@ -4528,26 +4548,6 @@
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
         "score": 18
-      },
-      {
-        "answer_created": "2026-11-22T11:58:19Z",
-        "answer_id": "518086",
-        "first_seen": "2026-11-23T00:53:16.126047Z",
-        "link": "https://mathoverflow.net/a/518086",
-        "owner": "Bogdan Grechuk",
-        "question_id": "518077",
-        "question_title": "Advice for third-world mathematicians in the age of AI",
-        "score": 12
-      },
-      {
-        "answer_created": "2026-11-19T22:18:30Z",
-        "answer_id": "517021",
-        "first_seen": "2026-11-23T00:53:16.126047Z",
-        "link": "https://mathoverflow.net/a/517021",
-        "owner": "Carlo Beenakker",
-        "question_id": "517016",
-        "question_title": "Online courses on infinite dimensional Lie algebras",
-        "score": 11
       }
     ],
     "known": {
@@ -5296,12 +5296,14 @@
       "519891": "2026-12-21T18:57:15.032703Z",
       "519893": "2026-12-22T01:25:24.291800Z",
       "519900": "2026-12-21T18:57:15.032703Z",
+      "519903": "2026-12-25T22:55:04.119178Z",
       "519914": "2026-12-22T16:46:03.745688Z",
       "519939": "2026-12-23T17:16:46.203083Z",
+      "519941": "2026-12-25T22:55:04.119178Z",
       "519944": "2026-12-23T21:58:54.385859Z",
       "519967": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5462,7 +5464,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6618,7 +6620,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6680,7 +6682,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7886,7 +7888,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "space-high-score": {
     "entries": [
@@ -8443,7 +8445,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8465,7 +8467,7 @@
         "owner": "dspeyer",
         "question_id": "277361",
         "question_title": "Can a society have income equality but still let people choose their job?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-23T20:30:17Z",
@@ -9860,6 +9862,6 @@
       "277368": "2026-12-25T03:06:37.248448Z",
       "277380": "2026-12-25T17:45:47.478279Z"
     },
-    "last_checked": "2026-12-25T17:45:47.478279Z"
+    "last_checked": "2026-12-25T22:55:04.119178Z"
   }
 }

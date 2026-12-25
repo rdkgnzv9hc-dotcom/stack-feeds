@@ -5,7 +5,21 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:45:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:55:04 +0000</lastBuildDate>
+    <item>
+      <title>Do LLMs have favorite mathematical techniques? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/519941</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519941</guid>
+      <pubDate>Fri, 25 Dec 2026 22:55:04 +0000</pubDate>
+      <description>Answer by Gabe K. Score when last checked: 10. Originally posted: 2026-12-23T14:54:55Z.</description>
+    </item>
+    <item>
+      <title>$\pi(x)-\operatorname{li}(x)=o(\sqrt{x} \log x)$ is true? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/519903</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519903</guid>
+      <pubDate>Fri, 25 Dec 2026 22:55:04 +0000</pubDate>
+      <description>Answer by Wojowu. Score when last checked: 10. Originally posted: 2026-12-21T16:22:58Z.</description>
+    </item>
     <item>
       <title>Why is the journal Primary contacting mathematicians? — answer reached score 45</title>
       <link>https://mathoverflow.net/a/519967</link>
@@ -691,20 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518089</guid>
       <pubDate>Mon, 23 Nov 2026 00:53:16 +0000</pubDate>
       <description>Answer by Yiftach Barnea. Score when last checked: 18. Originally posted: 2026-11-22T13:25:21Z.</description>
-    </item>
-    <item>
-      <title>Advice for third-world mathematicians in the age of AI — answer reached score 12</title>
-      <link>https://mathoverflow.net/a/518086</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518086</guid>
-      <pubDate>Mon, 23 Nov 2026 00:53:16 +0000</pubDate>
-      <description>Answer by Bogdan Grechuk. Score when last checked: 12. Originally posted: 2026-11-22T11:58:19Z.</description>
-    </item>
-    <item>
-      <title>Online courses on infinite dimensional Lie algebras — answer reached score 11</title>
-      <link>https://mathoverflow.net/a/517021</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:517021</guid>
-      <pubDate>Mon, 23 Nov 2026 00:53:16 +0000</pubDate>
-      <description>Answer by Carlo Beenakker. Score when last checked: 11. Originally posted: 2026-11-19T22:18:30Z.</description>
     </item>
   </channel>
 </rss>
