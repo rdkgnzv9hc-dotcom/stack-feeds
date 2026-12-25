@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "law-high-score": {
     "entries": [
@@ -2867,7 +2867,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "math-high-score": {
     "entries": [
@@ -3545,7 +3545,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3557,7 +3557,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 40
+        "score": 45
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -3577,7 +3577,7 @@
         "owner": "Will Sawin",
         "question_id": "519908",
         "question_title": "What the heck is arithmetic tensor geometry?",
-        "score": 47
+        "score": 48
       },
       {
         "answer_created": "2026-12-22T08:16:09Z",
@@ -5301,7 +5301,7 @@
       "519944": "2026-12-23T21:58:54.385859Z",
       "519967": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5462,7 +5462,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6618,7 +6618,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6680,7 +6680,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7886,7 +7886,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "space-high-score": {
     "entries": [
@@ -7958,7 +7958,7 @@
         "owner": "GdD",
         "question_id": "70797",
         "question_title": "What was the \u201clarge fabric ball\u201d used in STS astronaut-candidate testing",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-11-04T14:26:08Z",
@@ -8443,10 +8443,20 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-25T00:21:46Z",
+        "answer_id": "277380",
+        "first_seen": "2026-12-25T17:45:47.478279Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277380",
+        "owner": "g s",
+        "question_id": "277372",
+        "question_title": "How to build a trap that last the ages submerged in water?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-24T08:31:43Z",
         "answer_id": "277368",
@@ -9436,16 +9446,6 @@
         "question_id": "275055",
         "question_title": "Do These Sky Mongol Arrows Meant for High Winds Work?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-11-17T13:59:30Z",
-        "answer_id": "275057",
-        "first_seen": "2026-11-18T04:21:13.942134Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275057",
-        "owner": "KerrAvon2055",
-        "question_id": "275055",
-        "question_title": "Do These Sky Mongol Arrows Meant for High Winds Work?",
-        "score": 10
       }
     ],
     "known": {
@@ -9857,8 +9857,9 @@
       "277339": "2026-12-23T17:16:46.203083Z",
       "277350": "2026-12-24T10:23:27.347778Z",
       "277363": "2026-12-24T17:44:24.006239Z",
-      "277368": "2026-12-25T03:06:37.248448Z"
+      "277368": "2026-12-25T03:06:37.248448Z",
+      "277380": "2026-12-25T17:45:47.478279Z"
     },
-    "last_checked": "2026-12-25T10:32:29.900164Z"
+    "last_checked": "2026-12-25T17:45:47.478279Z"
   }
 }
