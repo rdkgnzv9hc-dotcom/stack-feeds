@@ -9,7 +9,7 @@
         "owner": "Azor Ahai -him-",
         "question_id": "229352",
         "question_title": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-17T16:00:29Z",
@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "law-high-score": {
     "entries": [
@@ -2867,7 +2867,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "math-high-score": {
     "entries": [
@@ -3545,7 +3545,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3557,7 +3557,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 35
+        "score": 40
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -3567,7 +3567,7 @@
         "owner": "kieransquared",
         "question_id": "519930",
         "question_title": "Do LLMs have favorite mathematical techniques?",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-23T12:29:43Z",
@@ -3577,7 +3577,7 @@
         "owner": "Will Sawin",
         "question_id": "519908",
         "question_title": "What the heck is arithmetic tensor geometry?",
-        "score": 45
+        "score": 47
       },
       {
         "answer_created": "2026-12-22T08:16:09Z",
@@ -3757,7 +3757,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 32
+        "score": 33
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -5301,7 +5301,7 @@
       "519944": "2026-12-23T21:58:54.385859Z",
       "519967": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5462,7 +5462,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6618,7 +6618,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6680,7 +6680,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6692,7 +6692,7 @@
         "owner": "Valorum",
         "question_id": "308901",
         "question_title": "YA novel with astronaut candidate test: throwing little balls into a bottle",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-22T14:59:19Z",
@@ -7886,7 +7886,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "space-high-score": {
     "entries": [
@@ -8443,7 +8443,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9859,6 +9859,6 @@
       "277363": "2026-12-24T17:44:24.006239Z",
       "277368": "2026-12-25T03:06:37.248448Z"
     },
-    "last_checked": "2026-12-25T03:06:37.248448Z"
+    "last_checked": "2026-12-25T10:32:29.900164Z"
   }
 }
