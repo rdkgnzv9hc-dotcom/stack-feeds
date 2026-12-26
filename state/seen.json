@@ -2,6 +2,26 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-23T21:29:28Z",
+        "answer_id": "229364",
+        "first_seen": "2026-12-26T16:24:51.967726Z",
+        "link": "https://academia.stackexchange.com/a/229364",
+        "owner": "Bryan Krause",
+        "question_id": "229362",
+        "question_title": "Confused by a recent PhD application experience",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-23T21:22:45Z",
+        "answer_id": "229363",
+        "first_seen": "2026-12-26T16:24:51.967726Z",
+        "link": "https://academia.stackexchange.com/a/229363",
+        "owner": "Buffy",
+        "question_id": "229362",
+        "question_title": "Confused by a recent PhD application experience",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-24T07:27:27Z",
         "answer_id": "229367",
         "first_seen": "2026-12-26T09:58:39.161152Z",
@@ -980,26 +1000,6 @@
         "question_id": "227741",
         "question_title": "Citing a paper that uses a similar concept but a different measure",
         "score": 14
-      },
-      {
-        "answer_created": "2026-09-25T19:24:09Z",
-        "answer_id": "227739",
-        "first_seen": "2026-09-27T19:24:31.989837Z",
-        "link": "https://academia.stackexchange.com/a/227739",
-        "owner": "Bryan Krause",
-        "question_id": "227738",
-        "question_title": "What is a \"study\" really?",
-        "score": 16
-      },
-      {
-        "answer_created": "2026-09-25T14:47:59Z",
-        "answer_id": "227732",
-        "first_seen": "2026-09-27T00:35:33.752095Z",
-        "link": "https://academia.stackexchange.com/a/227732",
-        "owner": "Bryan Krause",
-        "question_id": "227731",
-        "question_title": "Labmate doing others' work with AI",
-        "score": 21
       }
     ],
     "known": {
@@ -1185,9 +1185,11 @@
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z",
+      "229363": "2026-12-26T16:24:51.967726Z",
+      "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "history-high-score": {
     "entries": [
@@ -1199,7 +1201,7 @@
         "owner": "ccprog",
         "question_id": "81508",
         "question_title": "How did Romans calculate how long daytime was?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-04T16:56:47Z",
@@ -1370,10 +1372,20 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "hsm-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-19T20:13:28Z",
+        "answer_id": "20803",
+        "first_seen": "2026-12-26T16:24:51.967726Z",
+        "link": "https://hsm.stackexchange.com/a/20803",
+        "owner": "terry-s",
+        "question_id": "20802",
+        "question_title": "Studying Newton's Principia",
+        "score": 10
+      },
       {
         "answer_created": "2026-11-25T03:51:45Z",
         "answer_id": "19780",
@@ -1738,9 +1750,10 @@
       "19759": "2026-11-05T20:40:06.100743Z",
       "19761": "2026-11-05T20:40:06.100743Z",
       "19763": "2026-11-10T17:50:58.550845Z",
-      "19780": "2026-11-25T22:32:16.327433Z"
+      "19780": "2026-11-25T22:32:16.327433Z",
+      "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "law-high-score": {
     "entries": [
@@ -2868,7 +2881,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "math-high-score": {
     "entries": [
@@ -3546,7 +3559,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3598,7 +3611,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 46
+        "score": 49
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -3618,7 +3631,7 @@
         "owner": "Will Sawin",
         "question_id": "519908",
         "question_title": "What the heck is arithmetic tensor geometry?",
-        "score": 48
+        "score": 49
       },
       {
         "answer_created": "2026-12-22T08:16:09Z",
@@ -3778,7 +3791,7 @@
         "owner": "Alexandre Eremenko",
         "question_id": "514463",
         "question_title": "Examples of problems that current AI models fail to solve but people can",
-        "score": 10
+        "score": 13
       },
       {
         "answer_created": "2026-11-24T14:41:32Z",
@@ -5306,7 +5319,7 @@
       "519967": "2026-12-24T17:44:24.006239Z",
       "519978": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5467,7 +5480,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "physics-high-score": {
     "entries": [
@@ -5479,7 +5492,7 @@
         "owner": "Cort Ammon",
         "question_id": "880442",
         "question_title": "Why cannot the solar panels simply control the voltage by putting an UV filter on top of them?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-02T05:26:15Z",
@@ -6624,7 +6637,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6686,7 +6699,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7892,7 +7905,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "space-high-score": {
     "entries": [
@@ -8014,7 +8027,7 @@
         "owner": "Mark Foskey",
         "question_id": "70700",
         "question_title": "Are there stable orbits of point masses around a massive cylindrical object?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-10-22T23:08:40Z",
@@ -8449,7 +8462,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8571,7 +8584,7 @@
         "owner": "Escaped dental patient.",
         "question_id": "277335",
         "question_title": "What can cause \"Don't shoot until you can see the whites of their eyes\" to be a standing order on both sides of a 'modern day' conflict?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-18T03:33:21Z",
@@ -9869,6 +9882,6 @@
       "277380": "2026-12-25T17:45:47.478279Z",
       "277381": "2026-12-26T02:59:57.526354Z"
     },
-    "last_checked": "2026-12-26T09:58:39.161152Z"
+    "last_checked": "2026-12-26T16:24:51.967726Z"
   }
 }
