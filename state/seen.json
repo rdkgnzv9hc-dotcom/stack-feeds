@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-24T07:27:27Z",
+        "answer_id": "229367",
+        "first_seen": "2026-12-26T09:58:39.161152Z",
+        "link": "https://academia.stackexchange.com/a/229367",
+        "owner": "cag51",
+        "question_id": "229366",
+        "question_title": "How do you detach your mind from your research when you are not working on it?",
+        "score": 10
+      },
+      {
         "answer_created": "2026-12-22T03:43:17Z",
         "answer_id": "229353",
         "first_seen": "2026-12-22T21:57:54.636672Z",
@@ -990,16 +1000,6 @@
         "question_id": "227731",
         "question_title": "Labmate doing others' work with AI",
         "score": 21
-      },
-      {
-        "answer_created": "2026-09-24T14:42:53Z",
-        "answer_id": "227727",
-        "first_seen": "2026-09-25T11:27:26.729103Z",
-        "link": "https://academia.stackexchange.com/a/227727",
-        "owner": "Anyon",
-        "question_id": "227726",
-        "question_title": "Equipment manufacturer acquired by a different company since fabrication, how to reference?",
-        "score": 15
       }
     ],
     "known": {
@@ -1184,9 +1184,10 @@
       "229309": "2026-12-16T01:11:26.109044Z",
       "229311": "2026-12-17T16:34:54.227205Z",
       "229323": "2026-12-20T22:23:55.282843Z",
-      "229353": "2026-12-22T21:57:54.636672Z"
+      "229353": "2026-12-22T21:57:54.636672Z",
+      "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1370,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1401,7 +1402,7 @@
         "owner": "sand1",
         "question_id": "19758",
         "question_title": "When did mathematics separate from astronomy and music?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-11-02T14:00:38Z",
@@ -1411,7 +1412,7 @@
         "owner": "Alexandre Eremenko",
         "question_id": "19758",
         "question_title": "When did mathematics separate from astronomy and music?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-09-01T17:01:36Z",
@@ -1739,7 +1740,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "law-high-score": {
     "entries": [
@@ -2867,7 +2868,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "math-high-score": {
     "entries": [
@@ -3545,10 +3546,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-25T06:38:57Z",
+        "answer_id": "519978",
+        "first_seen": "2026-12-26T09:58:39.161152Z",
+        "link": "https://mathoverflow.net/a/519978",
+        "owner": "Takashi Suzuki",
+        "question_id": "519976",
+        "question_title": "Why does OpenAI's proof of Birch-Swinnerton-Dyer over function fields avoid Kato-Trihan?",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-19T17:34:46Z",
         "answer_id": "519855",
@@ -3587,7 +3598,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 45
+        "score": 46
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -3697,7 +3708,7 @@
         "owner": "Connor W",
         "question_id": "519861",
         "question_title": "If a countable linear order has all initial segments non-isomorphic, must it be a well order?",
-        "score": 26
+        "score": 27
       },
       {
         "answer_created": "2026-12-19T14:26:48Z",
@@ -4538,16 +4549,6 @@
         "question_id": "518064",
         "question_title": "Are some fields of math (more) AI-resistant?",
         "score": 18
-      },
-      {
-        "answer_created": "2026-11-22T18:32:03Z",
-        "answer_id": "518103",
-        "first_seen": "2026-11-23T00:53:16.126047Z",
-        "link": "https://mathoverflow.net/a/518103",
-        "owner": "Stanley Yao Xiao",
-        "question_id": "518095",
-        "question_title": "Post-RH analytic number theory",
-        "score": 20
       }
     ],
     "known": {
@@ -5302,9 +5303,10 @@
       "519939": "2026-12-23T17:16:46.203083Z",
       "519941": "2026-12-25T22:55:04.119178Z",
       "519944": "2026-12-23T21:58:54.385859Z",
-      "519967": "2026-12-24T17:44:24.006239Z"
+      "519967": "2026-12-24T17:44:24.006239Z",
+      "519978": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5465,10 +5467,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-23T17:19:17Z",
+        "answer_id": "880444",
+        "first_seen": "2026-12-26T09:58:39.161152Z",
+        "link": "https://physics.stackexchange.com/a/880444",
+        "owner": "Cort Ammon",
+        "question_id": "880442",
+        "question_title": "Why cannot the solar panels simply control the voltage by putting an UV filter on top of them?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-02T05:26:15Z",
         "answer_id": "879067",
@@ -6458,16 +6470,6 @@
         "question_id": "875244",
         "question_title": "Can a blackbody's peak wavelength reach zero? What happens to its visible glow?",
         "score": 12
-      },
-      {
-        "answer_created": "2026-08-20T09:06:19Z",
-        "answer_id": "875208",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/875208",
-        "owner": "AnoE",
-        "question_id": "875183",
-        "question_title": "Why is the speed of sound not equal to the speed of the molecules?",
-        "score": 15
       }
     ],
     "known": {
@@ -6619,9 +6621,10 @@
       "880252": "2026-12-20T18:22:29.071434Z",
       "880285": "2026-12-18T13:52:39.482328Z",
       "880309": "2026-12-16T12:24:21.526963Z",
-      "880318": "2026-12-16T21:44:06.234594Z"
+      "880318": "2026-12-16T21:44:06.234594Z",
+      "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6683,7 +6686,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7889,7 +7892,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "space-high-score": {
     "entries": [
@@ -8446,10 +8449,20 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-23T20:30:34Z",
+        "answer_id": "277364",
+        "first_seen": "2026-12-26T09:58:39.161152Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277364",
+        "owner": "syzygy",
+        "question_id": "277361",
+        "question_title": "Can a society have income equality but still let people choose their job?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-25T01:08:13Z",
         "answer_id": "277381",
@@ -8458,7 +8471,7 @@
         "owner": "JBH",
         "question_id": "277375",
         "question_title": "Would all species\u2019 uncrewed space probes look identical given technology optimization?",
-        "score": 5
+        "score": 7
       },
       {
         "answer_created": "2026-12-24T22:16:43Z",
@@ -8468,7 +8481,7 @@
         "owner": "Cort Ammon",
         "question_id": "277375",
         "question_title": "Would all species\u2019 uncrewed space probes look identical given technology optimization?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-25T00:21:46Z",
@@ -8478,7 +8491,7 @@
         "owner": "g s",
         "question_id": "277372",
         "question_title": "How to build a trap that last the ages submerged in water?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-24T08:31:43Z",
@@ -8488,7 +8501,7 @@
         "owner": "dspeyer",
         "question_id": "277361",
         "question_title": "Can a society have income equality but still let people choose their job?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-23T20:30:17Z",
@@ -9439,16 +9452,6 @@
         "question_id": "275063",
         "question_title": "How to get U.S. residency or citizenship for a kitsune from another world?",
         "score": 8
-      },
-      {
-        "answer_created": "2026-11-17T18:30:54Z",
-        "answer_id": "275061",
-        "first_seen": "2026-11-18T13:58:15.986529Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275061",
-        "owner": "JBH",
-        "question_id": "275055",
-        "question_title": "Do These Sky Mongol Arrows Meant for High Winds Work?",
-        "score": 13
       }
     ],
     "known": {
@@ -9860,11 +9863,12 @@
       "277339": "2026-12-23T17:16:46.203083Z",
       "277350": "2026-12-24T10:23:27.347778Z",
       "277363": "2026-12-24T17:44:24.006239Z",
+      "277364": "2026-12-26T09:58:39.161152Z",
       "277368": "2026-12-25T03:06:37.248448Z",
       "277377": "2026-12-26T02:59:57.526354Z",
       "277380": "2026-12-25T17:45:47.478279Z",
       "277381": "2026-12-26T02:59:57.526354Z"
     },
-    "last_checked": "2026-12-26T02:59:57.526354Z"
+    "last_checked": "2026-12-26T09:58:39.161152Z"
   }
 }

@@ -5,7 +5,14 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:59:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:58:39 +0000</lastBuildDate>
+    <item>
+      <title>Why does OpenAI's proof of Birch-Swinnerton-Dyer over function fields avoid Kato-Trihan? — answer reached score 11</title>
+      <link>https://mathoverflow.net/a/519978</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519978</guid>
+      <pubDate>Sat, 26 Dec 2026 09:58:39 +0000</pubDate>
+      <description>Answer by Takashi Suzuki. Score when last checked: 11. Originally posted: 2026-12-25T06:38:57Z.</description>
+    </item>
     <item>
       <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 10</title>
       <link>https://mathoverflow.net/a/519855</link>
@@ -28,11 +35,11 @@
       <description>Answer by Wojowu. Score when last checked: 11. Originally posted: 2026-12-21T16:22:58Z.</description>
     </item>
     <item>
-      <title>Why is the journal Primary contacting mathematicians? — answer reached score 45</title>
+      <title>Why is the journal Primary contacting mathematicians? — answer reached score 46</title>
       <link>https://mathoverflow.net/a/519967</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519967</guid>
       <pubDate>Thu, 24 Dec 2026 17:44:24 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 45. Originally posted: 2026-12-24T15:55:11Z.</description>
+      <description>Answer by David White. Score when last checked: 46. Originally posted: 2026-12-24T15:55:11Z.</description>
     </item>
     <item>
       <title>Do LLMs have favorite mathematical techniques? — answer reached score 17</title>
@@ -105,11 +112,11 @@
       <description>Answer by Jason Zesheng Chen. Score when last checked: 18. Originally posted: 2026-12-20T00:41:32Z.</description>
     </item>
     <item>
-      <title>If a countable linear order has all initial segments non-isomorphic, must it be a well order? — answer reached score 26</title>
+      <title>If a countable linear order has all initial segments non-isomorphic, must it be a well order? — answer reached score 27</title>
       <link>https://mathoverflow.net/a/519862</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519862</guid>
       <pubDate>Sun, 20 Dec 2026 06:19:28 +0000</pubDate>
-      <description>Answer by Connor W. Score when last checked: 26. Originally posted: 2026-12-19T21:30:30Z.</description>
+      <description>Answer by Connor W. Score when last checked: 27. Originally posted: 2026-12-19T21:30:30Z.</description>
     </item>
     <item>
       <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 15</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518110</guid>
       <pubDate>Mon, 23 Nov 2026 09:05:37 +0000</pubDate>
       <description>Answer by David White. Score when last checked: 18. Originally posted: 2026-11-22T21:34:26Z.</description>
-    </item>
-    <item>
-      <title>Post-RH analytic number theory — answer reached score 20</title>
-      <link>https://mathoverflow.net/a/518103</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518103</guid>
-      <pubDate>Mon, 23 Nov 2026 00:53:16 +0000</pubDate>
-      <description>Answer by Stanley Yao Xiao. Score when last checked: 20. Originally posted: 2026-11-22T18:32:03Z.</description>
     </item>
   </channel>
 </rss>
