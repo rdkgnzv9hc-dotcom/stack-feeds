@@ -1186,7 +1186,7 @@
       "229323": "2026-12-20T22:23:55.282843Z",
       "229353": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "history-high-score": {
     "entries": [
@@ -1369,7 +1369,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1739,7 +1739,7 @@
       "19763": "2026-11-10T17:50:58.550845Z",
       "19780": "2026-11-25T22:32:16.327433Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "law-high-score": {
     "entries": [
@@ -2867,7 +2867,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "math-high-score": {
     "entries": [
@@ -3545,10 +3545,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-19T17:34:46Z",
+        "answer_id": "519855",
+        "first_seen": "2026-12-26T02:59:57.526354Z",
+        "link": "https://mathoverflow.net/a/519855",
+        "owner": "Sam Hopkins",
+        "question_id": "519844",
+        "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-23T14:54:55Z",
         "answer_id": "519941",
@@ -3567,7 +3577,7 @@
         "owner": "Wojowu",
         "question_id": "519841",
         "question_title": "$\\pi(x)-\\operatorname{li}(x)=o(\\sqrt{x} \\log x)$ is true?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-24T15:55:11Z",
@@ -4538,16 +4548,6 @@
         "question_id": "518095",
         "question_title": "Post-RH analytic number theory",
         "score": 20
-      },
-      {
-        "answer_created": "2026-11-22T13:25:21Z",
-        "answer_id": "518089",
-        "first_seen": "2026-11-23T00:53:16.126047Z",
-        "link": "https://mathoverflow.net/a/518089",
-        "owner": "Yiftach Barnea",
-        "question_id": "518064",
-        "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 18
       }
     ],
     "known": {
@@ -5290,6 +5290,7 @@
       "519849": "2026-12-20T06:19:28.738290Z",
       "519851": "2026-12-20T00:57:49.071577Z",
       "519854": "2026-12-20T22:23:55.282843Z",
+      "519855": "2026-12-26T02:59:57.526354Z",
       "519862": "2026-12-20T06:19:28.738290Z",
       "519864": "2026-12-20T13:19:23.776461Z",
       "519867": "2026-12-20T18:22:29.071434Z",
@@ -5303,7 +5304,7 @@
       "519944": "2026-12-23T21:58:54.385859Z",
       "519967": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5464,7 +5465,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6620,7 +6621,7 @@
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6682,7 +6683,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7888,7 +7889,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "space-high-score": {
     "entries": [
@@ -8445,10 +8446,30 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-25T01:08:13Z",
+        "answer_id": "277381",
+        "first_seen": "2026-12-26T02:59:57.526354Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277381",
+        "owner": "JBH",
+        "question_id": "277375",
+        "question_title": "Would all species\u2019 uncrewed space probes look identical given technology optimization?",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-24T22:16:43Z",
+        "answer_id": "277377",
+        "first_seen": "2026-12-26T02:59:57.526354Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277377",
+        "owner": "Cort Ammon",
+        "question_id": "277375",
+        "question_title": "Would all species\u2019 uncrewed space probes look identical given technology optimization?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-25T00:21:46Z",
         "answer_id": "277380",
@@ -9428,26 +9449,6 @@
         "question_id": "275055",
         "question_title": "Do These Sky Mongol Arrows Meant for High Winds Work?",
         "score": 13
-      },
-      {
-        "answer_created": "2026-11-17T17:17:50Z",
-        "answer_id": "275060",
-        "first_seen": "2026-11-18T13:58:15.986529Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275060",
-        "owner": "30Keydet",
-        "question_id": "275055",
-        "question_title": "Do These Sky Mongol Arrows Meant for High Winds Work?",
-        "score": 6
-      },
-      {
-        "answer_created": "2026-11-17T17:07:06Z",
-        "answer_id": "275059",
-        "first_seen": "2026-11-18T04:21:13.942134Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275059",
-        "owner": "g s",
-        "question_id": "275055",
-        "question_title": "Do These Sky Mongol Arrows Meant for High Winds Work?",
-        "score": 10
       }
     ],
     "known": {
@@ -9860,8 +9861,10 @@
       "277350": "2026-12-24T10:23:27.347778Z",
       "277363": "2026-12-24T17:44:24.006239Z",
       "277368": "2026-12-25T03:06:37.248448Z",
-      "277380": "2026-12-25T17:45:47.478279Z"
+      "277377": "2026-12-26T02:59:57.526354Z",
+      "277380": "2026-12-25T17:45:47.478279Z",
+      "277381": "2026-12-26T02:59:57.526354Z"
     },
-    "last_checked": "2026-12-25T22:55:04.119178Z"
+    "last_checked": "2026-12-26T02:59:57.526354Z"
   }
 }

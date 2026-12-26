@@ -5,7 +5,14 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:55:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:59:57 +0000</lastBuildDate>
+    <item>
+      <title>Progress reports in de-slopification efforts for AI-generated proofs — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/519855</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519855</guid>
+      <pubDate>Sat, 26 Dec 2026 02:59:57 +0000</pubDate>
+      <description>Answer by Sam Hopkins. Score when last checked: 10. Originally posted: 2026-12-19T17:34:46Z.</description>
+    </item>
     <item>
       <title>Do LLMs have favorite mathematical techniques? — answer reached score 10</title>
       <link>https://mathoverflow.net/a/519941</link>
@@ -14,11 +21,11 @@
       <description>Answer by Gabe K. Score when last checked: 10. Originally posted: 2026-12-23T14:54:55Z.</description>
     </item>
     <item>
-      <title>$\pi(x)-\operatorname{li}(x)=o(\sqrt{x} \log x)$ is true? — answer reached score 10</title>
+      <title>$\pi(x)-\operatorname{li}(x)=o(\sqrt{x} \log x)$ is true? — answer reached score 11</title>
       <link>https://mathoverflow.net/a/519903</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519903</guid>
       <pubDate>Fri, 25 Dec 2026 22:55:04 +0000</pubDate>
-      <description>Answer by Wojowu. Score when last checked: 10. Originally posted: 2026-12-21T16:22:58Z.</description>
+      <description>Answer by Wojowu. Score when last checked: 11. Originally posted: 2026-12-21T16:22:58Z.</description>
     </item>
     <item>
       <title>Why is the journal Primary contacting mathematicians? — answer reached score 45</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518103</guid>
       <pubDate>Mon, 23 Nov 2026 00:53:16 +0000</pubDate>
       <description>Answer by Stanley Yao Xiao. Score when last checked: 20. Originally posted: 2026-11-22T18:32:03Z.</description>
-    </item>
-    <item>
-      <title>Are some fields of math (more) AI-resistant? — answer reached score 18</title>
-      <link>https://mathoverflow.net/a/518089</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518089</guid>
-      <pubDate>Mon, 23 Nov 2026 00:53:16 +0000</pubDate>
-      <description>Answer by Yiftach Barnea. Score when last checked: 18. Originally posted: 2026-11-22T13:25:21Z.</description>
     </item>
   </channel>
 </rss>
