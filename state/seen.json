@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "law-high-score": {
     "entries": [
@@ -2881,7 +2881,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "math-high-score": {
     "entries": [
@@ -2913,7 +2913,7 @@
         "owner": "Greg Martin",
         "question_id": "5154594",
         "question_title": "Prove $\\left(1+\\frac{1}{1+2}\\right)\\left(1+\\frac{1}{1+2+3}\\right) \\cdots\\left(1+\\frac{1}{1+2+\\cdots+n}\\right)<3 $",
-        "score": 31
+        "score": 32
       },
       {
         "answer_created": "2026-10-29T07:33:49Z",
@@ -3559,10 +3559,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-25T01:13:27Z",
+        "answer_id": "519973",
+        "first_seen": "2026-12-27T23:54:17.877397Z",
+        "link": "https://mathoverflow.net/a/519973",
+        "owner": "Joel David Hamkins",
+        "question_id": "519972",
+        "question_title": "Semantics of set theory",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-26T13:37:14Z",
         "answer_id": "520011",
@@ -3571,7 +3581,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "520007",
         "question_title": "What are \"The Three Laws of Logic\"?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-27T03:22:53Z",
@@ -4552,16 +4562,6 @@
         "question_id": "518104",
         "question_title": "Estimated length for reasonable presentation of proof of the Riemann hypothesis",
         "score": 15
-      },
-      {
-        "answer_created": "2026-11-22T15:57:18Z",
-        "answer_id": "518097",
-        "first_seen": "2026-11-23T21:25:08.981891Z",
-        "link": "https://mathoverflow.net/a/518097",
-        "owner": "Amir",
-        "question_id": "518064",
-        "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 14
       }
     ],
     "known": {
@@ -5317,12 +5317,13 @@
       "519941": "2026-12-25T22:55:04.119178Z",
       "519944": "2026-12-23T21:58:54.385859Z",
       "519967": "2026-12-24T17:44:24.006239Z",
+      "519973": "2026-12-27T23:54:17.877397Z",
       "519978": "2026-12-26T09:58:39.161152Z",
       "520011": "2026-12-27T19:46:54.353821Z",
       "520013": "2026-12-27T07:15:18.557599Z",
       "520021": "2026-12-27T14:37:47.119169Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5483,7 +5484,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6640,7 +6641,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6702,7 +6703,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7908,7 +7909,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "space-high-score": {
     "entries": [
@@ -8465,7 +8466,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8627,7 +8628,7 @@
         "owner": "L.Dutch",
         "question_id": "277301",
         "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-19T17:37:00Z",
@@ -8647,7 +8648,7 @@
         "owner": "John",
         "question_id": "277301",
         "question_title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-18T14:20:26Z",
@@ -9885,6 +9886,6 @@
       "277380": "2026-12-25T17:45:47.478279Z",
       "277381": "2026-12-26T02:59:57.526354Z"
     },
-    "last_checked": "2026-12-27T19:46:54.353821Z"
+    "last_checked": "2026-12-27T23:54:17.877397Z"
   }
 }
