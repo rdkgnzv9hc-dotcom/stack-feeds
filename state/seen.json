@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "law-high-score": {
     "entries": [
@@ -2881,7 +2881,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "math-high-score": {
     "entries": [
@@ -3559,10 +3559,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-26T14:31:28Z",
+        "answer_id": "520013",
+        "first_seen": "2026-12-27T07:15:18.557599Z",
+        "link": "https://mathoverflow.net/a/520013",
+        "owner": "Douglas Yenson",
+        "question_id": "379693",
+        "question_title": "What are the known implications of \u201cThere exists a Berkeley cardinal\u201d?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-25T06:38:57Z",
         "answer_id": "519978",
@@ -3601,7 +3611,7 @@
         "owner": "Wojowu",
         "question_id": "519841",
         "question_title": "$\\pi(x)-\\operatorname{li}(x)=o(\\sqrt{x} \\log x)$ is true?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-24T15:55:11Z",
@@ -3641,7 +3651,7 @@
         "owner": "Mohammad Golshani",
         "question_id": "269780",
         "question_title": "The Ultimate L in a Nutshell: On Descriptive Articles",
-        "score": 22
+        "score": 21
       },
       {
         "answer_created": "2026-12-21T10:27:10Z",
@@ -4221,7 +4231,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 37
+        "score": 38
       },
       {
         "answer_created": "2026-12-07T05:53:07Z",
@@ -4552,16 +4562,6 @@
         "question_id": "518109",
         "question_title": "After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
         "score": 35
-      },
-      {
-        "answer_created": "2026-11-22T21:34:26Z",
-        "answer_id": "518110",
-        "first_seen": "2026-11-23T09:05:37.629012Z",
-        "link": "https://mathoverflow.net/a/518110",
-        "owner": "David White",
-        "question_id": "518064",
-        "question_title": "Are some fields of math (more) AI-resistant?",
-        "score": 18
       }
     ],
     "known": {
@@ -5317,9 +5317,10 @@
       "519941": "2026-12-25T22:55:04.119178Z",
       "519944": "2026-12-23T21:58:54.385859Z",
       "519967": "2026-12-24T17:44:24.006239Z",
-      "519978": "2026-12-26T09:58:39.161152Z"
+      "519978": "2026-12-26T09:58:39.161152Z",
+      "520013": "2026-12-27T07:15:18.557599Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5480,7 +5481,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6637,7 +6638,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6699,7 +6700,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7905,7 +7906,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "space-high-score": {
     "entries": [
@@ -8462,7 +8463,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9882,6 +9883,6 @@
       "277380": "2026-12-25T17:45:47.478279Z",
       "277381": "2026-12-26T02:59:57.526354Z"
     },
-    "last_checked": "2026-12-27T00:48:43.083784Z"
+    "last_checked": "2026-12-27T07:15:18.557599Z"
   }
 }

@@ -5,7 +5,14 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:48:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:15:18 +0000</lastBuildDate>
+    <item>
+      <title>What are the known implications of “There exists a Berkeley cardinal”? — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/520013</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:520013</guid>
+      <pubDate>Sun, 27 Dec 2026 07:15:18 +0000</pubDate>
+      <description>Answer by Douglas Yenson. Score when last checked: 10. Originally posted: 2026-12-26T14:31:28Z.</description>
+    </item>
     <item>
       <title>Why does OpenAI's proof of Birch-Swinnerton-Dyer over function fields avoid Kato-Trihan? — answer reached score 12</title>
       <link>https://mathoverflow.net/a/519978</link>
@@ -28,11 +35,11 @@
       <description>Answer by Gabe K. Score when last checked: 10. Originally posted: 2026-12-23T14:54:55Z.</description>
     </item>
     <item>
-      <title>$\pi(x)-\operatorname{li}(x)=o(\sqrt{x} \log x)$ is true? — answer reached score 11</title>
+      <title>$\pi(x)-\operatorname{li}(x)=o(\sqrt{x} \log x)$ is true? — answer reached score 12</title>
       <link>https://mathoverflow.net/a/519903</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519903</guid>
       <pubDate>Fri, 25 Dec 2026 22:55:04 +0000</pubDate>
-      <description>Answer by Wojowu. Score when last checked: 11. Originally posted: 2026-12-21T16:22:58Z.</description>
+      <description>Answer by Wojowu. Score when last checked: 12. Originally posted: 2026-12-21T16:22:58Z.</description>
     </item>
     <item>
       <title>Why is the journal Primary contacting mathematicians? — answer reached score 53</title>
@@ -56,11 +63,11 @@
       <description>Answer by Will Sawin. Score when last checked: 49. Originally posted: 2026-12-23T12:29:43Z.</description>
     </item>
     <item>
-      <title>The Ultimate L in a Nutshell: On Descriptive Articles — answer reached score 22</title>
+      <title>The Ultimate L in a Nutshell: On Descriptive Articles — answer reached score 21</title>
       <link>https://mathoverflow.net/a/519914</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519914</guid>
       <pubDate>Tue, 22 Dec 2026 16:46:03 +0000</pubDate>
-      <description>Answer by Mohammad Golshani. Score when last checked: 22. Originally posted: 2026-12-22T08:16:09Z.</description>
+      <description>Answer by Mohammad Golshani. Score when last checked: 21. Originally posted: 2026-12-22T08:16:09Z.</description>
     </item>
     <item>
       <title>Find the gcd of $n^{2} + 1$ and $n! + 1$ — answer reached score 14</title>
@@ -462,11 +469,11 @@
       <description>Answer by Arkadaş. Score when last checked: 22. Originally posted: 2026-12-07T10:50:57Z.</description>
     </item>
     <item>
-      <title>How should a mathematician respond to AI-generated claims about errors in their work? — answer reached score 37</title>
+      <title>How should a mathematician respond to AI-generated claims about errors in their work? — answer reached score 38</title>
       <link>https://mathoverflow.net/a/518488</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518488</guid>
       <pubDate>Mon, 07 Dec 2026 21:53:46 +0000</pubDate>
-      <description>Answer by Joshua P. Swanson. Score when last checked: 37. Originally posted: 2026-12-07T08:41:32Z.</description>
+      <description>Answer by Joshua P. Swanson. Score when last checked: 38. Originally posted: 2026-12-07T08:41:32Z.</description>
     </item>
     <item>
       <title>How should a mathematician respond to AI-generated claims about errors in their work? — answer reached score 38</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518113</guid>
       <pubDate>Mon, 23 Nov 2026 09:05:37 +0000</pubDate>
       <description>Answer by Miroslav Olšák. Score when last checked: 35. Originally posted: 2026-11-23T01:13:49Z.</description>
-    </item>
-    <item>
-      <title>Are some fields of math (more) AI-resistant? — answer reached score 18</title>
-      <link>https://mathoverflow.net/a/518110</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518110</guid>
-      <pubDate>Mon, 23 Nov 2026 09:05:37 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 18. Originally posted: 2026-11-22T21:34:26Z.</description>
     </item>
   </channel>
 </rss>
