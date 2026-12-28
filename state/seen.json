@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "law-high-score": {
     "entries": [
@@ -2881,7 +2881,7 @@
       "118193": "2026-12-22T21:57:54.636672Z",
       "118196": "2026-12-24T17:44:24.006239Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "math-high-score": {
     "entries": [
@@ -3559,7 +3559,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3571,7 +3571,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "519972",
         "question_title": "Semantics of set theory",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-26T13:37:14Z",
@@ -3581,7 +3581,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "520007",
         "question_title": "What are \"The Three Laws of Logic\"?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-27T03:22:53Z",
@@ -3591,7 +3591,7 @@
         "owner": "Mohammad Golshani",
         "question_id": "449825",
         "question_title": "What is the evidence for and against the HOD conjecture?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-26T14:31:28Z",
@@ -3611,7 +3611,7 @@
         "owner": "Takashi Suzuki",
         "question_id": "519976",
         "question_title": "Why does OpenAI's proof of Birch-Swinnerton-Dyer over function fields avoid Kato-Trihan?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-19T17:34:46Z",
@@ -3701,7 +3701,7 @@
         "owner": "David White",
         "question_id": "11502",
         "question_title": "The current status of the Birch & Swinnerton-Dyer Conjecture",
-        "score": 18
+        "score": 20
       },
       {
         "answer_created": "2026-12-21T02:02:23Z",
@@ -3731,7 +3731,7 @@
         "owner": "Marty",
         "question_id": "519844",
         "question_title": "Progress reports in de-slopification efforts for AI-generated proofs",
-        "score": 25
+        "score": 26
       },
       {
         "answer_created": "2026-12-20T06:58:32Z",
@@ -5323,7 +5323,7 @@
       "520013": "2026-12-27T07:15:18.557599Z",
       "520021": "2026-12-27T14:37:47.119169Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5484,7 +5484,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6641,7 +6641,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6703,7 +6703,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7909,7 +7909,7 @@
       "308902": "2026-12-25T03:06:37.248448Z",
       "308905": "2026-12-24T10:23:27.347778Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "space-high-score": {
     "entries": [
@@ -8466,7 +8466,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8498,7 +8498,7 @@
         "owner": "Cort Ammon",
         "question_id": "277375",
         "question_title": "Would all species\u2019 uncrewed space probes look identical given technology optimization?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-25T00:21:46Z",
@@ -9886,6 +9886,6 @@
       "277380": "2026-12-25T17:45:47.478279Z",
       "277381": "2026-12-26T02:59:57.526354Z"
     },
-    "last_checked": "2026-12-27T23:54:17.877397Z"
+    "last_checked": "2026-12-28T06:33:04.459694Z"
   }
 }
