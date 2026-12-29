@@ -5,13 +5,27 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:54:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:35:59 +0000</lastBuildDate>
     <item>
-      <title>What to do when we know a published paper is seriously flawed, in the age of AI — answer reached score 18</title>
+      <title>Formalising Spinoza's Ethics — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/521069</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:521069</guid>
+      <pubDate>Tue, 29 Dec 2026 09:35:59 +0000</pubDate>
+      <description>Answer by Rs.Ph. Score when last checked: 10. Originally posted: 2026-12-29T00:54:52Z.</description>
+    </item>
+    <item>
+      <title>Semantics of set theory — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/519993</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519993</guid>
+      <pubDate>Tue, 29 Dec 2026 09:35:59 +0000</pubDate>
+      <description>Answer by Timothy Chow. Score when last checked: 10. Originally posted: 2026-12-25T15:51:16Z.</description>
+    </item>
+    <item>
+      <title>What to do when we know a published paper is seriously flawed, in the age of AI — answer reached score 20</title>
       <link>https://mathoverflow.net/a/521050</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521050</guid>
       <pubDate>Mon, 28 Dec 2026 17:49:31 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 18. Originally posted: 2026-12-28T14:13:13Z.</description>
+      <description>Answer by David White. Score when last checked: 20. Originally posted: 2026-12-28T14:13:13Z.</description>
     </item>
     <item>
       <title>Semantics of set theory — answer reached score 12</title>
@@ -231,11 +245,11 @@
       <description>Answer by Timothy Chow. Score when last checked: 15. Originally posted: 2026-12-15T23:04:22Z.</description>
     </item>
     <item>
-      <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 26</title>
+      <title>What is the main new idea in “Euclidean geometry in the asymptotic spectrum of tensors”? — answer reached score 28</title>
       <link>https://mathoverflow.net/a/519733</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519733</guid>
       <pubDate>Wed, 16 Dec 2026 21:44:06 +0000</pubDate>
-      <description>Answer by alesia. Score when last checked: 26. Originally posted: 2026-12-15T19:16:31Z.</description>
+      <description>Answer by alesia. Score when last checked: 28. Originally posted: 2026-12-15T19:16:31Z.</description>
     </item>
     <item>
       <title>What defines "good" questions for PhD theses in 2027? — answer reached score 12</title>
@@ -691,20 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518085</guid>
       <pubDate>Tue, 24 Nov 2026 17:44:45 +0000</pubDate>
       <description>Answer by Bogdan Grechuk. Score when last checked: 14. Originally posted: 2026-11-22T11:44:50Z.</description>
-    </item>
-    <item>
-      <title>After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author? — answer reached score 19</title>
-      <link>https://mathoverflow.net/a/518119</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518119</guid>
-      <pubDate>Tue, 24 Nov 2026 06:03:23 +0000</pubDate>
-      <description>Answer by Timothy Chow. Score when last checked: 19. Originally posted: 2026-11-23T06:04:13Z.</description>
-    </item>
-    <item>
-      <title>Known cases, with physically motivated function regularity, where Navier-Stokes are solvable — answer reached score 10</title>
-      <link>https://mathoverflow.net/a/515133</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:515133</guid>
-      <pubDate>Tue, 24 Nov 2026 06:03:23 +0000</pubDate>
-      <description>Answer by Daniele Tampieri. Score when last checked: 10. Originally posted: 2026-09-11T10:10:06Z.</description>
     </item>
   </channel>
 </rss>

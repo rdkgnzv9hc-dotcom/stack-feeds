@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "law-high-score": {
     "entries": [
@@ -1765,7 +1765,7 @@
         "owner": "James K",
         "question_id": "118223",
         "question_title": "Why doesn't OSHA have jurisdiction over professional football players? They appear to have quite a lot of jobsite injuries",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-22T13:21:11Z",
@@ -2882,7 +2882,7 @@
       "118196": "2026-12-24T17:44:24.006239Z",
       "118224": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "math-high-score": {
     "entries": [
@@ -2914,7 +2914,7 @@
         "owner": "Greg Martin",
         "question_id": "5154594",
         "question_title": "Prove $\\left(1+\\frac{1}{1+2}\\right)\\left(1+\\frac{1}{1+2+3}\\right) \\cdots\\left(1+\\frac{1}{1+2+\\cdots+n}\\right)<3 $",
-        "score": 35
+        "score": 36
       },
       {
         "answer_created": "2026-10-29T07:33:49Z",
@@ -3560,10 +3560,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-29T00:54:52Z",
+        "answer_id": "521069",
+        "first_seen": "2026-12-29T09:35:59.975595Z",
+        "link": "https://mathoverflow.net/a/521069",
+        "owner": "Rs.Ph",
+        "question_id": "521060",
+        "question_title": "Formalising Spinoza's Ethics",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-25T15:51:16Z",
+        "answer_id": "519993",
+        "first_seen": "2026-12-29T09:35:59.975595Z",
+        "link": "https://mathoverflow.net/a/519993",
+        "owner": "Timothy Chow",
+        "question_id": "519972",
+        "question_title": "Semantics of set theory",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-28T14:13:13Z",
         "answer_id": "521050",
@@ -3572,7 +3592,7 @@
         "owner": "David White",
         "question_id": "521046",
         "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
-        "score": 18
+        "score": 20
       },
       {
         "answer_created": "2026-12-25T01:13:27Z",
@@ -3892,7 +3912,7 @@
         "owner": "alesia",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 26
+        "score": 28
       },
       {
         "answer_created": "2026-12-15T11:52:59Z",
@@ -4543,26 +4563,6 @@
         "question_id": "518077",
         "question_title": "Advice for third-world mathematicians in the age of AI",
         "score": 14
-      },
-      {
-        "answer_created": "2026-11-23T06:04:13Z",
-        "answer_id": "518119",
-        "first_seen": "2026-11-24T06:03:23.635804Z",
-        "link": "https://mathoverflow.net/a/518119",
-        "owner": "Timothy Chow",
-        "question_id": "518109",
-        "question_title": "After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
-        "score": 19
-      },
-      {
-        "answer_created": "2026-09-11T10:10:06Z",
-        "answer_id": "515133",
-        "first_seen": "2026-11-24T06:03:23.635804Z",
-        "link": "https://mathoverflow.net/a/515133",
-        "owner": "Daniele Tampieri",
-        "question_id": "515115",
-        "question_title": "Known cases, with physically motivated function regularity, where Navier-Stokes are solvable",
-        "score": 10
       }
     ],
     "known": {
@@ -5320,12 +5320,14 @@
       "519967": "2026-12-24T17:44:24.006239Z",
       "519973": "2026-12-27T23:54:17.877397Z",
       "519978": "2026-12-26T09:58:39.161152Z",
+      "519993": "2026-12-29T09:35:59.975595Z",
       "520011": "2026-12-27T19:46:54.353821Z",
       "520013": "2026-12-27T07:15:18.557599Z",
       "520021": "2026-12-27T14:37:47.119169Z",
-      "521050": "2026-12-28T17:49:31.852118Z"
+      "521050": "2026-12-28T17:49:31.852118Z",
+      "521069": "2026-12-29T09:35:59.975595Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5486,7 +5488,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6643,7 +6645,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6705,7 +6707,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6737,7 +6739,7 @@
         "owner": "umopapisdn",
         "question_id": "308940",
         "question_title": "SF book where main character shares a meal with a hobo, and heats a spoon to clean it",
-        "score": 21
+        "score": 24
       },
       {
         "answer_created": "2026-12-22T13:18:29Z",
@@ -6757,7 +6759,7 @@
         "owner": "Andrew",
         "question_id": "308899",
         "question_title": "Human interrogates Jovian defector via neural link",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-12-19T08:47:14Z",
@@ -7914,7 +7916,7 @@
       "309965": "2026-12-29T01:54:01.094531Z",
       "309969": "2026-12-29T01:54:01.094531Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "space-high-score": {
     "entries": [
@@ -8471,7 +8473,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8483,7 +8485,7 @@
         "owner": "David R",
         "question_id": "277387",
         "question_title": "Can a desert emit some fuel, so annual fires can sustain in it, fuel not kill humans? If yes, how long could it last for, given Earth conditions?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-23T20:30:34Z",
@@ -9892,6 +9894,6 @@
       "277381": "2026-12-26T02:59:57.526354Z",
       "277392": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-29T01:54:01.094531Z"
+    "last_checked": "2026-12-29T09:35:59.975595Z"
   }
 }
