@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "law-high-score": {
     "entries": [
@@ -2882,7 +2882,7 @@
       "118196": "2026-12-24T17:44:24.006239Z",
       "118224": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "math-high-score": {
     "entries": [
@@ -3560,10 +3560,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-28T18:31:03Z",
+        "answer_id": "521058",
+        "first_seen": "2026-12-29T23:38:11.775156Z",
+        "link": "https://mathoverflow.net/a/521058",
+        "owner": "darij grinberg",
+        "question_id": "521046",
+        "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
+        "score": 10
+      },
+      {
+        "answer_created": "2026-12-20T10:05:07Z",
+        "answer_id": "519869",
+        "first_seen": "2026-12-29T23:38:11.775156Z",
+        "link": "https://mathoverflow.net/a/519869",
+        "owner": "usul",
+        "question_id": "519866",
+        "question_title": "Computational complexity as a refinement of the pigeonhole principle",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-29T00:54:52Z",
         "answer_id": "521069",
@@ -3572,7 +3592,7 @@
         "owner": "Rs.Ph",
         "question_id": "521060",
         "question_title": "Formalising Spinoza's Ethics",
-        "score": 11
+        "score": 13
       },
       {
         "answer_created": "2026-12-25T15:51:16Z",
@@ -3592,7 +3612,7 @@
         "owner": "David White",
         "question_id": "521046",
         "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
-        "score": 22
+        "score": 24
       },
       {
         "answer_created": "2026-12-25T01:13:27Z",
@@ -3662,7 +3682,7 @@
         "owner": "Gabe K",
         "question_id": "519930",
         "question_title": "Do LLMs have favorite mathematical techniques?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-21T16:22:58Z",
@@ -3682,7 +3702,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 55
+        "score": 56
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -3692,7 +3712,7 @@
         "owner": "kieransquared",
         "question_id": "519930",
         "question_title": "Do LLMs have favorite mathematical techniques?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-23T12:29:43Z",
@@ -4112,7 +4132,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 172
+        "score": 173
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -4543,26 +4563,6 @@
         "question_id": "518147",
         "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
         "score": 37
-      },
-      {
-        "answer_created": "2026-11-23T14:16:54Z",
-        "answer_id": "518127",
-        "first_seen": "2026-11-25T02:28:41.549626Z",
-        "link": "https://mathoverflow.net/a/518127",
-        "owner": "Timothy Chow",
-        "question_id": "518068",
-        "question_title": "Where to begin understanding the proof of the Riemann Hypothesis",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-22T11:44:50Z",
-        "answer_id": "518085",
-        "first_seen": "2026-11-24T17:44:45.817521Z",
-        "link": "https://mathoverflow.net/a/518085",
-        "owner": "Bogdan Grechuk",
-        "question_id": "518077",
-        "question_title": "Advice for third-world mathematicians in the age of AI",
-        "score": 14
       }
     ],
     "known": {
@@ -5309,6 +5309,7 @@
       "519862": "2026-12-20T06:19:28.738290Z",
       "519864": "2026-12-20T13:19:23.776461Z",
       "519867": "2026-12-20T18:22:29.071434Z",
+      "519869": "2026-12-29T23:38:11.775156Z",
       "519891": "2026-12-21T18:57:15.032703Z",
       "519893": "2026-12-22T01:25:24.291800Z",
       "519900": "2026-12-21T18:57:15.032703Z",
@@ -5325,9 +5326,10 @@
       "520013": "2026-12-27T07:15:18.557599Z",
       "520021": "2026-12-27T14:37:47.119169Z",
       "521050": "2026-12-28T17:49:31.852118Z",
+      "521058": "2026-12-29T23:38:11.775156Z",
       "521069": "2026-12-29T09:35:59.975595Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5488,7 +5490,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6645,7 +6647,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6707,7 +6709,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6749,7 +6751,7 @@
         "owner": "Valorum",
         "question_id": "308901",
         "question_title": "YA novel with astronaut candidate test: throwing little balls into a bottle",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-22T14:59:19Z",
@@ -7916,7 +7918,7 @@
       "309965": "2026-12-29T01:54:01.094531Z",
       "309969": "2026-12-29T01:54:01.094531Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "space-high-score": {
     "entries": [
@@ -8473,7 +8475,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9895,6 +9897,6 @@
       "277389": "2026-12-29T18:00:57.707362Z",
       "277392": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-29T18:00:57.707362Z"
+    "last_checked": "2026-12-29T23:38:11.775156Z"
   }
 }

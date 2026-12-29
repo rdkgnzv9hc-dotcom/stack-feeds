@@ -5,13 +5,27 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:00:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:38:11 +0000</lastBuildDate>
     <item>
-      <title>Formalising Spinoza's Ethics — answer reached score 11</title>
+      <title>What to do when we know a published paper is seriously flawed, in the age of AI — answer reached score 10</title>
+      <link>https://mathoverflow.net/a/521058</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:521058</guid>
+      <pubDate>Tue, 29 Dec 2026 23:38:11 +0000</pubDate>
+      <description>Answer by darij grinberg. Score when last checked: 10. Originally posted: 2026-12-28T18:31:03Z.</description>
+    </item>
+    <item>
+      <title>Computational complexity as a refinement of the pigeonhole principle — answer reached score 11</title>
+      <link>https://mathoverflow.net/a/519869</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:519869</guid>
+      <pubDate>Tue, 29 Dec 2026 23:38:11 +0000</pubDate>
+      <description>Answer by usul. Score when last checked: 11. Originally posted: 2026-12-20T10:05:07Z.</description>
+    </item>
+    <item>
+      <title>Formalising Spinoza's Ethics — answer reached score 13</title>
       <link>https://mathoverflow.net/a/521069</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521069</guid>
       <pubDate>Tue, 29 Dec 2026 09:35:59 +0000</pubDate>
-      <description>Answer by Rs.Ph. Score when last checked: 11. Originally posted: 2026-12-29T00:54:52Z.</description>
+      <description>Answer by Rs.Ph. Score when last checked: 13. Originally posted: 2026-12-29T00:54:52Z.</description>
     </item>
     <item>
       <title>Semantics of set theory — answer reached score 10</title>
@@ -21,11 +35,11 @@
       <description>Answer by Timothy Chow. Score when last checked: 10. Originally posted: 2026-12-25T15:51:16Z.</description>
     </item>
     <item>
-      <title>What to do when we know a published paper is seriously flawed, in the age of AI — answer reached score 22</title>
+      <title>What to do when we know a published paper is seriously flawed, in the age of AI — answer reached score 24</title>
       <link>https://mathoverflow.net/a/521050</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521050</guid>
       <pubDate>Mon, 28 Dec 2026 17:49:31 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 22. Originally posted: 2026-12-28T14:13:13Z.</description>
+      <description>Answer by David White. Score when last checked: 24. Originally posted: 2026-12-28T14:13:13Z.</description>
     </item>
     <item>
       <title>Semantics of set theory — answer reached score 13</title>
@@ -70,11 +84,11 @@
       <description>Answer by Sam Hopkins. Score when last checked: 10. Originally posted: 2026-12-19T17:34:46Z.</description>
     </item>
     <item>
-      <title>Do LLMs have favorite mathematical techniques? — answer reached score 10</title>
+      <title>Do LLMs have favorite mathematical techniques? — answer reached score 11</title>
       <link>https://mathoverflow.net/a/519941</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519941</guid>
       <pubDate>Fri, 25 Dec 2026 22:55:04 +0000</pubDate>
-      <description>Answer by Gabe K. Score when last checked: 10. Originally posted: 2026-12-23T14:54:55Z.</description>
+      <description>Answer by Gabe K. Score when last checked: 11. Originally posted: 2026-12-23T14:54:55Z.</description>
     </item>
     <item>
       <title>$\pi(x)-\operatorname{li}(x)=o(\sqrt{x} \log x)$ is true? — answer reached score 12</title>
@@ -84,18 +98,18 @@
       <description>Answer by Wojowu. Score when last checked: 12. Originally posted: 2026-12-21T16:22:58Z.</description>
     </item>
     <item>
-      <title>Why is the journal Primary contacting mathematicians? — answer reached score 55</title>
+      <title>Why is the journal Primary contacting mathematicians? — answer reached score 56</title>
       <link>https://mathoverflow.net/a/519967</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519967</guid>
       <pubDate>Thu, 24 Dec 2026 17:44:24 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 55. Originally posted: 2026-12-24T15:55:11Z.</description>
+      <description>Answer by David White. Score when last checked: 56. Originally posted: 2026-12-24T15:55:11Z.</description>
     </item>
     <item>
-      <title>Do LLMs have favorite mathematical techniques? — answer reached score 17</title>
+      <title>Do LLMs have favorite mathematical techniques? — answer reached score 18</title>
       <link>https://mathoverflow.net/a/519944</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519944</guid>
       <pubDate>Wed, 23 Dec 2026 21:58:54 +0000</pubDate>
-      <description>Answer by kieransquared. Score when last checked: 17. Originally posted: 2026-12-23T15:53:37Z.</description>
+      <description>Answer by kieransquared. Score when last checked: 18. Originally posted: 2026-12-23T15:53:37Z.</description>
     </item>
     <item>
       <title>What the heck is arithmetic tensor geometry? — answer reached score 53</title>
@@ -385,11 +399,11 @@
       <description>Answer by Timothy Chow. Score when last checked: 11. Originally posted: 2026-12-11T02:46:54Z.</description>
     </item>
     <item>
-      <title>Would a shtuka over $\operatorname{Spec}\Bbb Z$ prove effective results in number theory? — answer reached score 172</title>
+      <title>Would a shtuka over $\operatorname{Spec}\Bbb Z$ prove effective results in number theory? — answer reached score 173</title>
       <link>https://mathoverflow.net/a/519575</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:519575</guid>
       <pubDate>Fri, 11 Dec 2026 03:27:41 +0000</pubDate>
-      <description>Answer by Peter Scholze. Score when last checked: 172. Originally posted: 2026-12-10T20:49:20Z.</description>
+      <description>Answer by Peter Scholze. Score when last checked: 173. Originally posted: 2026-12-10T20:49:20Z.</description>
     </item>
     <item>
       <title>The mathematics of the applications of AI to mathematics: any reference? — answer reached score 16</title>
@@ -691,20 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518149</guid>
       <pubDate>Wed, 25 Nov 2026 02:28:41 +0000</pubDate>
       <description>Answer by Jonny Evans. Score when last checked: 37. Originally posted: 2026-11-24T10:05:14Z.</description>
-    </item>
-    <item>
-      <title>Where to begin understanding the proof of the Riemann Hypothesis — answer reached score 10</title>
-      <link>https://mathoverflow.net/a/518127</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518127</guid>
-      <pubDate>Wed, 25 Nov 2026 02:28:41 +0000</pubDate>
-      <description>Answer by Timothy Chow. Score when last checked: 10. Originally posted: 2026-11-23T14:16:54Z.</description>
-    </item>
-    <item>
-      <title>Advice for third-world mathematicians in the age of AI — answer reached score 14</title>
-      <link>https://mathoverflow.net/a/518085</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518085</guid>
-      <pubDate>Tue, 24 Nov 2026 17:44:45 +0000</pubDate>
-      <description>Answer by Bogdan Grechuk. Score when last checked: 14. Originally posted: 2026-11-22T11:44:50Z.</description>
     </item>
   </channel>
 </rss>
