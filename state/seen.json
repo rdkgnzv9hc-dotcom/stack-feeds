@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "law-high-score": {
     "entries": [
@@ -2882,7 +2882,7 @@
       "118196": "2026-12-24T17:44:24.006239Z",
       "118224": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "math-high-score": {
     "entries": [
@@ -3560,7 +3560,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3572,7 +3572,7 @@
         "owner": "darij grinberg",
         "question_id": "521046",
         "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-20T10:05:07Z",
@@ -3722,7 +3722,7 @@
         "owner": "Will Sawin",
         "question_id": "519908",
         "question_title": "What the heck is arithmetic tensor geometry?",
-        "score": 53
+        "score": 54
       },
       {
         "answer_created": "2026-12-22T08:16:09Z",
@@ -3902,7 +3902,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 33
+        "score": 34
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -4032,7 +4032,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "519685",
         "question_title": "Publication and priority in mathematics in the age of generative AI",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-14T10:51:26Z",
@@ -4132,7 +4132,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 173
+        "score": 174
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -4312,7 +4312,7 @@
         "owner": "Joshua P. Swanson",
         "question_id": "518481",
         "question_title": "How should a mathematician respond to AI-generated claims about errors in their work?",
-        "score": 38
+        "score": 39
       },
       {
         "answer_created": "2026-12-07T05:53:07Z",
@@ -5329,7 +5329,7 @@
       "521058": "2026-12-29T23:38:11.775156Z",
       "521069": "2026-12-29T09:35:59.975595Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5490,7 +5490,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6647,7 +6647,7 @@
       "880318": "2026-12-16T21:44:06.234594Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6709,7 +6709,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6741,7 +6741,7 @@
         "owner": "umopapisdn",
         "question_id": "308940",
         "question_title": "SF book where main character shares a meal with a hobo, and heats a spoon to clean it",
-        "score": 25
+        "score": 26
       },
       {
         "answer_created": "2026-12-22T13:18:29Z",
@@ -7918,7 +7918,7 @@
       "309965": "2026-12-29T01:54:01.094531Z",
       "309969": "2026-12-29T01:54:01.094531Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "space-high-score": {
     "entries": [
@@ -8475,7 +8475,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8537,7 +8537,7 @@
         "owner": "g s",
         "question_id": "277372",
         "question_title": "How to build a trap that last the ages submerged in water?",
-        "score": 6
+        "score": 7
       },
       {
         "answer_created": "2026-12-24T08:31:43Z",
@@ -9897,6 +9897,6 @@
       "277389": "2026-12-29T18:00:57.707362Z",
       "277392": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-29T23:38:11.775156Z"
+    "last_checked": "2026-12-30T06:26:52.691686Z"
   }
 }
