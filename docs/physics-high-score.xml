@@ -5,7 +5,14 @@
     <link>https://physics.stackexchange.com</link>
     <description>Answers from physics that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:26:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:10:10 +0000</lastBuildDate>
+    <item>
+      <title>For an AC circuit with an inductor what tells the current its direction when the voltage of the source is zero? — answer reached score 10</title>
+      <link>https://physics.stackexchange.com/a/880356</link>
+      <guid isPermaLink="false">stackexchange:physics:answer:880356</guid>
+      <pubDate>Wed, 30 Dec 2026 15:10:10 +0000</pubDate>
+      <description>Answer by Dale. Score when last checked: 10. Originally posted: 2026-12-18T15:28:35Z.</description>
+    </item>
     <item>
       <title>Why cannot the solar panels simply control the voltage by putting an UV filter on top of them? — answer reached score 11</title>
       <link>https://physics.stackexchange.com/a/880444</link>
@@ -140,11 +147,11 @@
       <description>Answer by Dale. Score when last checked: 14. Originally posted: 2026-11-29T17:40:34Z.</description>
     </item>
     <item>
-      <title>Why is it so hard to lift a wet bar of soap off a smooth tiled floor? — answer reached score 17</title>
+      <title>Why is it so hard to lift a wet bar of soap off a smooth tiled floor? — answer reached score 18</title>
       <link>https://physics.stackexchange.com/a/879004</link>
       <guid isPermaLink="false">stackexchange:physics:answer:879004</guid>
       <pubDate>Mon, 30 Nov 2026 08:34:23 +0000</pubDate>
-      <description>Answer by controlgroup. Score when last checked: 17. Originally posted: 2026-11-28T18:24:53Z.</description>
+      <description>Answer by controlgroup. Score when last checked: 18. Originally posted: 2026-11-28T18:24:53Z.</description>
     </item>
     <item>
       <title>Is Yang–Mills theory a model or a framework? — answer reached score 10</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">stackexchange:physics:answer:875318</guid>
       <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
       <description>Answer by Michael Seifert. Score when last checked: 20. Originally posted: 2026-08-24T11:57:13Z.</description>
-    </item>
-    <item>
-      <title>Can a blackbody's peak wavelength reach zero? What happens to its visible glow? — answer reached score 12</title>
-      <link>https://physics.stackexchange.com/a/875248</link>
-      <guid isPermaLink="false">stackexchange:physics:answer:875248</guid>
-      <pubDate>Fri, 11 Sep 2026 17:35:15 +0000</pubDate>
-      <description>Answer by Thomas Fritsch. Score when last checked: 12. Originally posted: 2026-08-21T18:55:34Z.</description>
     </item>
   </channel>
 </rss>

@@ -59,7 +59,7 @@
         "owner": "pyrochlor",
         "question_id": "229302",
         "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-14T22:51:28Z",
@@ -79,7 +79,7 @@
         "owner": "cag51",
         "question_id": "229302",
         "question_title": "How to weigh the pros/cons of a math post-doc in the face of AI?",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-12-14T16:14:51Z",
@@ -1189,7 +1189,7 @@
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "history-high-score": {
     "entries": [
@@ -1372,7 +1372,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1384,7 +1384,7 @@
         "owner": "terry-s",
         "question_id": "20802",
         "question_title": "Studying Newton's Principia",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-11-25T03:51:45Z",
@@ -1753,7 +1753,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "law-high-score": {
     "entries": [
@@ -1765,7 +1765,7 @@
         "owner": "James K",
         "question_id": "118223",
         "question_title": "Why doesn't OSHA have jurisdiction over professional football players? They appear to have quite a lot of jobsite injuries",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-22T13:21:11Z",
@@ -2882,7 +2882,7 @@
       "118196": "2026-12-24T17:44:24.006239Z",
       "118224": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "math-high-score": {
     "entries": [
@@ -3560,10 +3560,30 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-30T09:15:23Z",
+        "answer_id": "521112",
+        "first_seen": "2026-12-30T15:10:10.707786Z",
+        "link": "https://mathoverflow.net/a/521112",
+        "owner": "Federico Poloni",
+        "question_id": "521100",
+        "question_title": "What's the appropriate response to people claiming AI-generated improvements of your papers?",
+        "score": 12
+      },
+      {
+        "answer_created": "2026-12-30T00:20:35Z",
+        "answer_id": "521101",
+        "first_seen": "2026-12-30T15:10:10.707786Z",
+        "link": "https://mathoverflow.net/a/521101",
+        "owner": "David White",
+        "question_id": "521100",
+        "question_title": "What's the appropriate response to people claiming AI-generated improvements of your papers?",
+        "score": 12
+      },
       {
         "answer_created": "2026-12-28T18:31:03Z",
         "answer_id": "521058",
@@ -3572,7 +3592,7 @@
         "owner": "darij grinberg",
         "question_id": "521046",
         "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-20T10:05:07Z",
@@ -3582,7 +3602,7 @@
         "owner": "usul",
         "question_id": "519866",
         "question_title": "Computational complexity as a refinement of the pigeonhole principle",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-29T00:54:52Z",
@@ -3592,7 +3612,7 @@
         "owner": "Rs.Ph",
         "question_id": "521060",
         "question_title": "Formalising Spinoza's Ethics",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-25T15:51:16Z",
@@ -3602,7 +3622,7 @@
         "owner": "Timothy Chow",
         "question_id": "519972",
         "question_title": "Semantics of set theory",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-28T14:13:13Z",
@@ -3612,7 +3632,7 @@
         "owner": "David White",
         "question_id": "521046",
         "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
-        "score": 24
+        "score": 25
       },
       {
         "answer_created": "2026-12-25T01:13:27Z",
@@ -3702,7 +3722,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 56
+        "score": 58
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -3722,7 +3742,7 @@
         "owner": "Will Sawin",
         "question_id": "519908",
         "question_title": "What the heck is arithmetic tensor geometry?",
-        "score": 54
+        "score": 55
       },
       {
         "answer_created": "2026-12-22T08:16:09Z",
@@ -3902,7 +3922,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 34
+        "score": 35
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -4132,7 +4152,7 @@
         "owner": "Peter Scholze",
         "question_id": "518553",
         "question_title": "Would a shtuka over $\\operatorname{Spec}\\Bbb Z$ prove effective results in number theory?",
-        "score": 174
+        "score": 177
       },
       {
         "answer_created": "2026-12-10T12:32:42Z",
@@ -4543,26 +4563,6 @@
         "question_id": "518156",
         "question_title": "Is there an established community errata list for mathematics textbooks?",
         "score": 16
-      },
-      {
-        "answer_created": "2026-11-24T10:42:30Z",
-        "answer_id": "518153",
-        "first_seen": "2026-11-25T02:28:41.549626Z",
-        "link": "https://mathoverflow.net/a/518153",
-        "owner": "Alessandro Della Corte",
-        "question_id": "518147",
-        "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
-        "score": 30
-      },
-      {
-        "answer_created": "2026-11-24T10:05:14Z",
-        "answer_id": "518149",
-        "first_seen": "2026-11-25T02:28:41.549626Z",
-        "link": "https://mathoverflow.net/a/518149",
-        "owner": "Jonny Evans",
-        "question_id": "518147",
-        "question_title": "To what extent should the prospective mathematician engage with mathematics at this point?",
-        "score": 37
       }
     ],
     "known": {
@@ -5327,9 +5327,11 @@
       "520021": "2026-12-27T14:37:47.119169Z",
       "521050": "2026-12-28T17:49:31.852118Z",
       "521058": "2026-12-29T23:38:11.775156Z",
-      "521069": "2026-12-29T09:35:59.975595Z"
+      "521069": "2026-12-29T09:35:59.975595Z",
+      "521101": "2026-12-30T15:10:10.707786Z",
+      "521112": "2026-12-30T15:10:10.707786Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5490,10 +5492,20 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "physics-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-18T15:28:35Z",
+        "answer_id": "880356",
+        "first_seen": "2026-12-30T15:10:10.707786Z",
+        "link": "https://physics.stackexchange.com/a/880356",
+        "owner": "Dale",
+        "question_id": "880355",
+        "question_title": "For an AC circuit with an inductor what tells the current its direction when the voltage of the source is zero?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-23T17:19:17Z",
         "answer_id": "880444",
@@ -5692,7 +5704,7 @@
         "owner": "controlgroup",
         "question_id": "879000",
         "question_title": "Why is it so hard to lift a wet bar of soap off a smooth tiled floor?",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-11-16T17:22:30Z",
@@ -6483,16 +6495,6 @@
         "question_id": "875316",
         "question_title": "How is the black disc of a black hole visible?",
         "score": 20
-      },
-      {
-        "answer_created": "2026-08-21T18:55:34Z",
-        "answer_id": "875248",
-        "first_seen": "2026-09-11T17:35:15.780317Z",
-        "link": "https://physics.stackexchange.com/a/875248",
-        "owner": "Thomas Fritsch",
-        "question_id": "875244",
-        "question_title": "Can a blackbody's peak wavelength reach zero? What happens to its visible glow?",
-        "score": 12
       }
     ],
     "known": {
@@ -6645,9 +6647,10 @@
       "880285": "2026-12-18T13:52:39.482328Z",
       "880309": "2026-12-16T12:24:21.526963Z",
       "880318": "2026-12-16T21:44:06.234594Z",
+      "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6709,10 +6712,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-29T12:02:52Z",
+        "answer_id": "309993",
+        "first_seen": "2026-12-30T15:10:10.707786Z",
+        "link": "https://scifi.stackexchange.com/a/309993",
+        "owner": "Andrew",
+        "question_id": "309992",
+        "question_title": "Novel about a man reborn on the same day after dying, with a secret club of others like him",
+        "score": 17
+      },
       {
         "answer_created": "2026-12-28T07:04:10Z",
         "answer_id": "309969",
@@ -6731,7 +6744,7 @@
         "owner": "Valorum",
         "question_id": "309960",
         "question_title": "Do we ever see a pocket calculator in Star Wars?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-26T21:46:32Z",
@@ -6761,7 +6774,7 @@
         "owner": "Andrew",
         "question_id": "308899",
         "question_title": "Human interrogates Jovian defector via neural link",
-        "score": 16
+        "score": 17
       },
       {
         "answer_created": "2026-12-19T08:47:14Z",
@@ -6981,7 +6994,7 @@
         "owner": "Taladris",
         "question_id": "307678",
         "question_title": "What movies and TV shows should I watch before Avengers: Doomsday?",
-        "score": 15
+        "score": 16
       },
       {
         "answer_created": "2026-11-29T03:27:22Z",
@@ -7702,16 +7715,6 @@
         "question_id": "305997",
         "question_title": "Engineer's Report on the Death Star",
         "score": 20
-      },
-      {
-        "answer_created": "2026-09-19T04:56:40Z",
-        "answer_id": "305996",
-        "first_seen": "2026-09-21T10:27:01.647407Z",
-        "link": "https://scifi.stackexchange.com/a/305996",
-        "owner": "cometaryorbit",
-        "question_id": "305957",
-        "question_title": "What powers of the One Ring would be usable in warfare?",
-        "score": 17
       }
     ],
     "known": {
@@ -7916,9 +7919,10 @@
       "308905": "2026-12-24T10:23:27.347778Z",
       "308941": "2026-12-28T17:49:31.852118Z",
       "309965": "2026-12-29T01:54:01.094531Z",
-      "309969": "2026-12-29T01:54:01.094531Z"
+      "309969": "2026-12-29T01:54:01.094531Z",
+      "309993": "2026-12-30T15:10:10.707786Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "space-high-score": {
     "entries": [
@@ -8475,7 +8479,7 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9897,6 +9901,6 @@
       "277389": "2026-12-29T18:00:57.707362Z",
       "277392": "2026-12-28T17:49:31.852118Z"
     },
-    "last_checked": "2026-12-30T06:26:52.691686Z"
+    "last_checked": "2026-12-30T15:10:10.707786Z"
   }
 }
