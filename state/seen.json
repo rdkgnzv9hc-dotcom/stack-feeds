@@ -9,7 +9,7 @@
         "owner": "Buffy",
         "question_id": "229382",
         "question_title": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university position?",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-23T21:29:28Z",
@@ -1190,7 +1190,7 @@
       "229367": "2026-12-26T09:58:39.161152Z",
       "229384": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "history-high-score": {
     "entries": [
@@ -1373,7 +1373,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1754,7 +1754,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "law-high-score": {
     "entries": [
@@ -2884,7 +2884,7 @@
       "118224": "2026-12-28T17:49:31.852118Z",
       "118227": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "math-high-score": {
     "entries": [
@@ -3562,7 +3562,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3614,7 +3614,7 @@
         "owner": "Jake Levinson",
         "question_id": "521100",
         "question_title": "What's the appropriate response to people claiming AI-generated improvements of your papers?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-29T17:27:19Z",
@@ -3624,7 +3624,7 @@
         "owner": "David White",
         "question_id": "521087",
         "question_title": "What have been the significant applications of Lean?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-28T18:16:05Z",
@@ -3724,7 +3724,7 @@
         "owner": "David White",
         "question_id": "521046",
         "question_title": "What to do when we know a published paper is seriously flawed, in the age of AI",
-        "score": 27
+        "score": 28
       },
       {
         "answer_created": "2026-12-25T01:13:27Z",
@@ -5342,7 +5342,7 @@
       "521122": "2026-12-31T10:55:18.567214Z",
       "521125": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5503,7 +5503,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6661,7 +6661,7 @@
       "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6723,10 +6723,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-22T13:20:05Z",
+        "answer_id": "308903",
+        "first_seen": "2026-12-31T18:45:23.260580Z",
+        "link": "https://scifi.stackexchange.com/a/308903",
+        "owner": "Shawn",
+        "question_id": "308901",
+        "question_title": "YA novel with astronaut candidate test: throwing little balls into a bottle",
+        "score": 15
+      },
       {
         "answer_created": "2026-12-29T12:02:52Z",
         "answer_id": "309993",
@@ -6775,7 +6785,7 @@
         "owner": "Valorum",
         "question_id": "308901",
         "question_title": "YA novel with astronaut candidate test: throwing little balls into a bottle",
-        "score": 17
+        "score": 18
       },
       {
         "answer_created": "2026-12-22T14:59:19Z",
@@ -7716,16 +7726,6 @@
         "question_id": "306007",
         "question_title": "Detective/spy novel set in an alternate present with magic",
         "score": 22
-      },
-      {
-        "answer_created": "2026-09-19T12:48:07Z",
-        "answer_id": "305999",
-        "first_seen": "2026-09-21T12:30:08.304335Z",
-        "link": "https://scifi.stackexchange.com/a/305999",
-        "owner": "FuzzyBoots",
-        "question_id": "305997",
-        "question_title": "Engineer's Report on the Death Star",
-        "score": 20
       }
     ],
     "known": {
@@ -7927,13 +7927,14 @@
       "308873": "2026-12-22T16:46:03.745688Z",
       "308885": "2026-12-22T01:25:24.291800Z",
       "308902": "2026-12-25T03:06:37.248448Z",
+      "308903": "2026-12-31T18:45:23.260580Z",
       "308905": "2026-12-24T10:23:27.347778Z",
       "308941": "2026-12-28T17:49:31.852118Z",
       "309965": "2026-12-29T01:54:01.094531Z",
       "309969": "2026-12-29T01:54:01.094531Z",
       "309993": "2026-12-30T15:10:10.707786Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "space-high-score": {
     "entries": [
@@ -8490,10 +8491,20 @@
       "70822": "2026-12-08T07:42:34.043631Z",
       "70840": "2026-12-22T21:57:54.636672Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-31T04:47:20Z",
+        "answer_id": "277404",
+        "first_seen": "2026-12-31T18:45:23.260580Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277404",
+        "owner": "L.Dutch",
+        "question_id": "277402",
+        "question_title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
+        "score": 6
+      },
       {
         "answer_created": "2026-12-29T19:52:50Z",
         "answer_id": "277396",
@@ -9483,16 +9494,6 @@
         "question_id": "275063",
         "question_title": "How to get U.S. residency or citizenship for a kitsune from another world?",
         "score": 6
-      },
-      {
-        "answer_created": "2026-11-18T08:05:17Z",
-        "answer_id": "275066",
-        "first_seen": "2026-11-19T21:34:08.158133Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275066",
-        "owner": "user111403",
-        "question_id": "275063",
-        "question_title": "How to get U.S. residency or citizenship for a kitsune from another world?",
-        "score": 5
       }
     ],
     "known": {
@@ -9911,8 +9912,9 @@
       "277381": "2026-12-26T02:59:57.526354Z",
       "277389": "2026-12-29T18:00:57.707362Z",
       "277392": "2026-12-28T17:49:31.852118Z",
-      "277396": "2026-12-31T10:55:18.567214Z"
+      "277396": "2026-12-31T10:55:18.567214Z",
+      "277404": "2026-12-31T18:45:23.260580Z"
     },
-    "last_checked": "2026-12-31T10:55:18.567214Z"
+    "last_checked": "2026-12-31T18:45:23.260580Z"
   }
 }
