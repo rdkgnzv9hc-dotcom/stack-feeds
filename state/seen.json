@@ -1190,7 +1190,7 @@
       "229367": "2026-12-26T09:58:39.161152Z",
       "229384": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "history-high-score": {
     "entries": [
@@ -1373,7 +1373,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1754,7 +1754,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "law-high-score": {
     "entries": [
@@ -2884,7 +2884,7 @@
       "118224": "2026-12-28T17:49:31.852118Z",
       "118227": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "math-high-score": {
     "entries": [
@@ -3562,7 +3562,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3814,7 +3814,7 @@
         "owner": "David White",
         "question_id": "519966",
         "question_title": "Why is the journal Primary contacting mathematicians?",
-        "score": 58
+        "score": 59
       },
       {
         "answer_created": "2026-12-23T15:53:37Z",
@@ -5342,7 +5342,7 @@
       "521122": "2026-12-31T10:55:18.567214Z",
       "521125": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5503,7 +5503,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6661,7 +6661,7 @@
       "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6723,7 +6723,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6745,7 +6745,7 @@
         "owner": "Andrew",
         "question_id": "309992",
         "question_title": "Novel about a man reborn on the same day after dying, with a secret club of others like him",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-28T07:04:10Z",
@@ -7934,10 +7934,20 @@
       "309969": "2026-12-29T01:54:01.094531Z",
       "309993": "2026-12-30T15:10:10.707786Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "space-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-27T03:16:23Z",
+        "answer_id": "70847",
+        "first_seen": "2027-01-01T00:35:27.079096Z",
+        "link": "https://space.stackexchange.com/a/70847",
+        "owner": "controlgroup",
+        "question_id": "70846",
+        "question_title": "Can \u201cdogleg\u201d maneuvers explain the Starship payload shortfall?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-21T11:25:36Z",
         "answer_id": "70840",
@@ -8489,9 +8499,10 @@
       "70800": "2026-11-14T03:15:22.211193Z",
       "70817": "2026-12-03T13:25:22.999535Z",
       "70822": "2026-12-08T07:42:34.043631Z",
-      "70840": "2026-12-22T21:57:54.636672Z"
+      "70840": "2026-12-22T21:57:54.636672Z",
+      "70847": "2027-01-01T00:35:27.079096Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8503,7 +8514,7 @@
         "owner": "L.Dutch",
         "question_id": "277402",
         "question_title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
-        "score": 6
+        "score": 8
       },
       {
         "answer_created": "2026-12-29T19:52:50Z",
@@ -8553,7 +8564,7 @@
         "owner": "JBH",
         "question_id": "277375",
         "question_title": "Would all species\u2019 uncrewed space probes look identical given technology optimization?",
-        "score": 7
+        "score": 8
       },
       {
         "answer_created": "2026-12-24T22:16:43Z",
@@ -9915,6 +9926,6 @@
       "277396": "2026-12-31T10:55:18.567214Z",
       "277404": "2026-12-31T18:45:23.260580Z"
     },
-    "last_checked": "2026-12-31T18:45:23.260580Z"
+    "last_checked": "2027-01-01T00:35:27.079096Z"
   }
 }
