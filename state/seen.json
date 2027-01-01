@@ -9,7 +9,7 @@
         "owner": "Buffy",
         "question_id": "229382",
         "question_title": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university position?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-23T21:29:28Z",
@@ -1190,7 +1190,7 @@
       "229367": "2026-12-26T09:58:39.161152Z",
       "229384": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "history-high-score": {
     "entries": [
@@ -1373,7 +1373,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1754,7 +1754,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "law-high-score": {
     "entries": [
@@ -2884,7 +2884,7 @@
       "118224": "2026-12-28T17:49:31.852118Z",
       "118227": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "math-high-score": {
     "entries": [
@@ -3562,10 +3562,20 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-31T19:21:22Z",
+        "answer_id": "521140",
+        "first_seen": "2027-01-01T08:19:22.947091Z",
+        "link": "https://mathoverflow.net/a/521140",
+        "owner": "James E Hanson",
+        "question_id": "521138",
+        "question_title": "Can the Riemann Hypothesis proof be finitized",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-30T22:33:29Z",
         "answer_id": "521125",
@@ -3574,7 +3584,7 @@
         "owner": "Andreas Lietz",
         "question_id": "521118",
         "question_title": "Things that we cannot construct",
-        "score": 10
+        "score": 11
       },
       {
         "answer_created": "2026-12-30T19:32:27Z",
@@ -3604,7 +3614,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "521118",
         "question_title": "Things that we cannot construct",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-30T05:32:22Z",
@@ -3664,7 +3674,7 @@
         "owner": "Federico Poloni",
         "question_id": "521100",
         "question_title": "What's the appropriate response to people claiming AI-generated improvements of your papers?",
-        "score": 19
+        "score": 20
       },
       {
         "answer_created": "2026-12-30T00:20:35Z",
@@ -3714,7 +3724,7 @@
         "owner": "Timothy Chow",
         "question_id": "519972",
         "question_title": "Semantics of set theory",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-28T14:13:13Z",
@@ -4094,7 +4104,7 @@
         "owner": "Sam Hopkins",
         "question_id": "21003",
         "question_title": "Polynomial bijection from $\\mathbb Q\\times\\mathbb Q$ to $\\mathbb Q$?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-07T13:48:17Z",
@@ -4555,16 +4565,6 @@
         "question_id": "518347",
         "question_title": "Belief in some fragment of ZFC but not its entirety",
         "score": 25
-      },
-      {
-        "answer_created": "2026-11-30T02:07:59Z",
-        "answer_id": "518316",
-        "first_seen": "2026-12-01T11:50:57.123782Z",
-        "link": "https://mathoverflow.net/a/518316",
-        "owner": "Joel David Hamkins",
-        "question_id": "312656",
-        "question_title": "Is there a set $S\\subseteq [0,1]$ with $|S|=2^{\\aleph_0}$ and distinct pairwise distances?",
-        "score": 11
       }
     ],
     "known": {
@@ -5340,9 +5340,10 @@
       "521117": "2026-12-31T10:55:18.567214Z",
       "521119": "2026-12-31T02:42:15.788799Z",
       "521122": "2026-12-31T10:55:18.567214Z",
-      "521125": "2026-12-31T10:55:18.567214Z"
+      "521125": "2026-12-31T10:55:18.567214Z",
+      "521140": "2027-01-01T08:19:22.947091Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5503,7 +5504,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6661,7 +6662,7 @@
       "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6723,7 +6724,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -7934,7 +7935,7 @@
       "309969": "2026-12-29T01:54:01.094531Z",
       "309993": "2026-12-30T15:10:10.707786Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "space-high-score": {
     "entries": [
@@ -8502,10 +8503,40 @@
       "70840": "2026-12-22T21:57:54.636672Z",
       "70847": "2027-01-01T00:35:27.079096Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   },
   "worldbuilding-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-31T21:18:30Z",
+        "answer_id": "277410",
+        "first_seen": "2027-01-01T08:19:22.947091Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277410",
+        "owner": "Nosajimiki",
+        "question_id": "277409",
+        "question_title": "What Type of Vocalizations Would Work Well in 4D?",
+        "score": 6
+      },
+      {
+        "answer_created": "2026-12-31T04:43:46Z",
+        "answer_id": "277403",
+        "first_seen": "2027-01-01T08:19:22.947091Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277403",
+        "owner": "Trish",
+        "question_id": "277402",
+        "question_title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
+        "score": 5
+      },
+      {
+        "answer_created": "2026-12-27T09:28:53Z",
+        "answer_id": "277390",
+        "first_seen": "2027-01-01T08:19:22.947091Z",
+        "link": "https://worldbuilding.stackexchange.com/a/277390",
+        "owner": "L.Dutch",
+        "question_id": "277387",
+        "question_title": "Can a desert emit some fuel, so annual fires can sustain in it, fuel not kill humans? If yes, how long could it last for, given Earth conditions?",
+        "score": 5
+      },
       {
         "answer_created": "2026-12-31T04:47:20Z",
         "answer_id": "277404",
@@ -8514,7 +8545,7 @@
         "owner": "L.Dutch",
         "question_id": "277402",
         "question_title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-29T19:52:50Z",
@@ -8534,7 +8565,7 @@
         "owner": "Dale M",
         "question_id": "277387",
         "question_title": "Can a desert emit some fuel, so annual fires can sustain in it, fuel not kill humans? If yes, how long could it last for, given Earth conditions?",
-        "score": 5
+        "score": 6
       },
       {
         "answer_created": "2026-12-27T15:52:57Z",
@@ -8544,7 +8575,7 @@
         "owner": "David R",
         "question_id": "277387",
         "question_title": "Can a desert emit some fuel, so annual fires can sustain in it, fuel not kill humans? If yes, how long could it last for, given Earth conditions?",
-        "score": 8
+        "score": 9
       },
       {
         "answer_created": "2026-12-23T20:30:34Z",
@@ -9475,36 +9506,6 @@
         "question_id": "275075",
         "question_title": "How do Ballooning Sky Mongols with Lower Technology (year 1100-ish) who Can't Afford to Vent Gas and Can't Use Ballast Control Their Altitude?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-11-19T16:30:33Z",
-        "answer_id": "275088",
-        "first_seen": "2026-11-19T21:34:08.158133Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275088",
-        "owner": "Nosajimiki",
-        "question_id": "275083",
-        "question_title": "Caseless ammo and costs",
-        "score": 19
-      },
-      {
-        "answer_created": "2026-11-19T01:33:50Z",
-        "answer_id": "275079",
-        "first_seen": "2026-11-19T21:34:08.158133Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275079",
-        "owner": "Escaped dental patient.",
-        "question_id": "275075",
-        "question_title": "How do Ballooning Sky Mongols with Lower Technology (year 1100-ish) who Can't Afford to Vent Gas and Can't Use Ballast Control Their Altitude?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-11-18T15:50:22Z",
-        "answer_id": "275071",
-        "first_seen": "2026-11-19T21:34:08.158133Z",
-        "link": "https://worldbuilding.stackexchange.com/a/275071",
-        "owner": "Anketam",
-        "question_id": "275063",
-        "question_title": "How to get U.S. residency or citizenship for a kitsune from another world?",
-        "score": 6
       }
     ],
     "known": {
@@ -9922,10 +9923,13 @@
       "277380": "2026-12-25T17:45:47.478279Z",
       "277381": "2026-12-26T02:59:57.526354Z",
       "277389": "2026-12-29T18:00:57.707362Z",
+      "277390": "2027-01-01T08:19:22.947091Z",
       "277392": "2026-12-28T17:49:31.852118Z",
       "277396": "2026-12-31T10:55:18.567214Z",
-      "277404": "2026-12-31T18:45:23.260580Z"
+      "277403": "2027-01-01T08:19:22.947091Z",
+      "277404": "2026-12-31T18:45:23.260580Z",
+      "277410": "2027-01-01T08:19:22.947091Z"
     },
-    "last_checked": "2027-01-01T00:35:27.079096Z"
+    "last_checked": "2027-01-01T08:19:22.947091Z"
   }
 }
