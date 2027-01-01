@@ -5,13 +5,34 @@
     <link>https://mathoverflow.net</link>
     <description>Answers from mathoverflow that reached a score of 10 or more.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:24:48 +0000</lastBuildDate>
     <item>
-      <title>Can the Riemann Hypothesis proof be finitized — answer reached score 11</title>
+      <title>What do you do with your questions? — answer reached score 11</title>
+      <link>https://mathoverflow.net/a/521160</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:521160</guid>
+      <pubDate>Fri, 01 Jan 2027 17:24:48 +0000</pubDate>
+      <description>Answer by Dominic van der Zypen. Score when last checked: 11. Originally posted: 2027-01-01T12:38:29Z.</description>
+    </item>
+    <item>
+      <title>What do you do with your questions? — answer reached score 15</title>
+      <link>https://mathoverflow.net/a/521156</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:521156</guid>
+      <pubDate>Fri, 01 Jan 2027 17:24:48 +0000</pubDate>
+      <description>Answer by Andrej Bauer. Score when last checked: 15. Originally posted: 2027-01-01T10:14:25Z.</description>
+    </item>
+    <item>
+      <title>What do you do with your questions? — answer reached score 16</title>
+      <link>https://mathoverflow.net/a/521152</link>
+      <guid isPermaLink="false">stackexchange:mathoverflow:answer:521152</guid>
+      <pubDate>Fri, 01 Jan 2027 17:24:48 +0000</pubDate>
+      <description>Answer by David White. Score when last checked: 16. Originally posted: 2027-01-01T07:37:37Z.</description>
+    </item>
+    <item>
+      <title>Can the Riemann Hypothesis proof be finitized — answer reached score 12</title>
       <link>https://mathoverflow.net/a/521140</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521140</guid>
       <pubDate>Fri, 01 Jan 2027 08:19:22 +0000</pubDate>
-      <description>Answer by James E Hanson. Score when last checked: 11. Originally posted: 2026-12-31T19:21:22Z.</description>
+      <description>Answer by James E Hanson. Score when last checked: 12. Originally posted: 2026-12-31T19:21:22Z.</description>
     </item>
     <item>
       <title>Things that we cannot construct — answer reached score 11</title>
@@ -21,11 +42,11 @@
       <description>Answer by Andreas Lietz. Score when last checked: 11. Originally posted: 2026-12-30T22:33:29Z.</description>
     </item>
     <item>
-      <title>Things that we cannot construct — answer reached score 11</title>
+      <title>Things that we cannot construct — answer reached score 10</title>
       <link>https://mathoverflow.net/a/521122</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521122</guid>
       <pubDate>Thu, 31 Dec 2026 10:55:18 +0000</pubDate>
-      <description>Answer by Wojowu. Score when last checked: 11. Originally posted: 2026-12-30T19:32:27Z.</description>
+      <description>Answer by Wojowu. Score when last checked: 10. Originally posted: 2026-12-30T19:32:27Z.</description>
     </item>
     <item>
       <title>How important are interactive theorem provers for training LLMs to be good at math? — answer reached score 10</title>
@@ -35,11 +56,11 @@
       <description>Answer by Sam Hopkins. Score when last checked: 10. Originally posted: 2026-12-30T14:59:07Z.</description>
     </item>
     <item>
-      <title>Things that we cannot construct — answer reached score 14</title>
+      <title>Things that we cannot construct — answer reached score 15</title>
       <link>https://mathoverflow.net/a/521119</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521119</guid>
       <pubDate>Thu, 31 Dec 2026 02:42:15 +0000</pubDate>
-      <description>Answer by Joel David Hamkins. Score when last checked: 14. Originally posted: 2026-12-30T17:10:47Z.</description>
+      <description>Answer by Joel David Hamkins. Score when last checked: 15. Originally posted: 2026-12-30T17:10:47Z.</description>
     </item>
     <item>
       <title>What's the appropriate response to people claiming AI-generated improvements of your papers? — answer reached score 12</title>
@@ -77,18 +98,18 @@
       <description>Answer by Timothy Chow. Score when last checked: 10. Originally posted: 2026-12-14T04:01:57Z.</description>
     </item>
     <item>
-      <title>What's the appropriate response to people claiming AI-generated improvements of your papers? — answer reached score 20</title>
+      <title>What's the appropriate response to people claiming AI-generated improvements of your papers? — answer reached score 21</title>
       <link>https://mathoverflow.net/a/521112</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521112</guid>
       <pubDate>Wed, 30 Dec 2026 15:10:10 +0000</pubDate>
-      <description>Answer by Federico Poloni. Score when last checked: 20. Originally posted: 2026-12-30T09:15:23Z.</description>
+      <description>Answer by Federico Poloni. Score when last checked: 21. Originally posted: 2026-12-30T09:15:23Z.</description>
     </item>
     <item>
-      <title>What's the appropriate response to people claiming AI-generated improvements of your papers? — answer reached score 13</title>
+      <title>What's the appropriate response to people claiming AI-generated improvements of your papers? — answer reached score 14</title>
       <link>https://mathoverflow.net/a/521101</link>
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:521101</guid>
       <pubDate>Wed, 30 Dec 2026 15:10:10 +0000</pubDate>
-      <description>Answer by David White. Score when last checked: 13. Originally posted: 2026-12-30T00:20:35Z.</description>
+      <description>Answer by David White. Score when last checked: 14. Originally posted: 2026-12-30T00:20:35Z.</description>
     </item>
     <item>
       <title>What to do when we know a published paper is seriously flawed, in the age of AI — answer reached score 15</title>
@@ -684,27 +705,6 @@
       <guid isPermaLink="false">stackexchange:mathoverflow:answer:518402</guid>
       <pubDate>Fri, 04 Dec 2026 08:37:30 +0000</pubDate>
       <description>Answer by Adam P. Goucher. Score when last checked: 22. Originally posted: 2026-12-03T20:16:58Z.</description>
-    </item>
-    <item>
-      <title>PhD dissertations that solve an established open problem — answer reached score 11</title>
-      <link>https://mathoverflow.net/a/514167</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:514167</guid>
-      <pubDate>Fri, 04 Dec 2026 08:37:30 +0000</pubDate>
-      <description>Answer by Zhenhua Liu. Score when last checked: 11. Originally posted: 2026-08-12T03:12:22Z.</description>
-    </item>
-    <item>
-      <title>What is the general feeling for Hilbert's 10th problem for Q? — answer reached score 10</title>
-      <link>https://mathoverflow.net/a/515781</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:515781</guid>
-      <pubDate>Thu, 03 Dec 2026 13:25:22 +0000</pubDate>
-      <description>Answer by Hodge-Tate. Score when last checked: 10. Originally posted: 2026-10-06T23:03:17Z.</description>
-    </item>
-    <item>
-      <title>Belief in some fragment of ZFC but not its entirety — answer reached score 25</title>
-      <link>https://mathoverflow.net/a/518351</link>
-      <guid isPermaLink="false">stackexchange:mathoverflow:answer:518351</guid>
-      <pubDate>Wed, 02 Dec 2026 10:53:21 +0000</pubDate>
-      <description>Answer by Joel David Hamkins. Score when last checked: 25. Originally posted: 2026-12-01T15:44:29Z.</description>
     </item>
   </channel>
 </rss>

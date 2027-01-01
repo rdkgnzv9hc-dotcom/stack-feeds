@@ -19,7 +19,7 @@
         "owner": "Bryan Krause",
         "question_id": "229362",
         "question_title": "Confused by a recent PhD application experience",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-23T21:22:45Z",
@@ -1190,7 +1190,7 @@
       "229367": "2026-12-26T09:58:39.161152Z",
       "229384": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "history-high-score": {
     "entries": [
@@ -1373,7 +1373,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1754,7 +1754,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "law-high-score": {
     "entries": [
@@ -2884,7 +2884,7 @@
       "118224": "2026-12-28T17:49:31.852118Z",
       "118227": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "math-high-score": {
     "entries": [
@@ -3562,10 +3562,40 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "mathoverflow-high-score": {
     "entries": [
+      {
+        "answer_created": "2027-01-01T12:38:29Z",
+        "answer_id": "521160",
+        "first_seen": "2027-01-01T17:24:48.628656Z",
+        "link": "https://mathoverflow.net/a/521160",
+        "owner": "Dominic van der Zypen",
+        "question_id": "521151",
+        "question_title": "What do you do with your questions?",
+        "score": 11
+      },
+      {
+        "answer_created": "2027-01-01T10:14:25Z",
+        "answer_id": "521156",
+        "first_seen": "2027-01-01T17:24:48.628656Z",
+        "link": "https://mathoverflow.net/a/521156",
+        "owner": "Andrej Bauer",
+        "question_id": "521151",
+        "question_title": "What do you do with your questions?",
+        "score": 15
+      },
+      {
+        "answer_created": "2027-01-01T07:37:37Z",
+        "answer_id": "521152",
+        "first_seen": "2027-01-01T17:24:48.628656Z",
+        "link": "https://mathoverflow.net/a/521152",
+        "owner": "David White",
+        "question_id": "521151",
+        "question_title": "What do you do with your questions?",
+        "score": 16
+      },
       {
         "answer_created": "2026-12-31T19:21:22Z",
         "answer_id": "521140",
@@ -3574,7 +3604,7 @@
         "owner": "James E Hanson",
         "question_id": "521138",
         "question_title": "Can the Riemann Hypothesis proof be finitized",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-30T22:33:29Z",
@@ -3594,7 +3624,7 @@
         "owner": "Wojowu",
         "question_id": "521118",
         "question_title": "Things that we cannot construct",
-        "score": 11
+        "score": 10
       },
       {
         "answer_created": "2026-12-30T14:59:07Z",
@@ -3614,7 +3644,7 @@
         "owner": "Joel David Hamkins",
         "question_id": "521118",
         "question_title": "Things that we cannot construct",
-        "score": 14
+        "score": 15
       },
       {
         "answer_created": "2026-12-30T05:32:22Z",
@@ -3674,7 +3704,7 @@
         "owner": "Federico Poloni",
         "question_id": "521100",
         "question_title": "What's the appropriate response to people claiming AI-generated improvements of your papers?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-30T00:20:35Z",
@@ -3684,7 +3714,7 @@
         "owner": "David White",
         "question_id": "521100",
         "question_title": "What's the appropriate response to people claiming AI-generated improvements of your papers?",
-        "score": 13
+        "score": 14
       },
       {
         "answer_created": "2026-12-28T18:31:03Z",
@@ -4535,36 +4565,6 @@
         "question_id": "518288",
         "question_title": "Is the order type of the Bashicu Matrix System the proof-theoretic ordinal of $Z_2$?",
         "score": 22
-      },
-      {
-        "answer_created": "2026-08-12T03:12:22Z",
-        "answer_id": "514167",
-        "first_seen": "2026-12-04T08:37:30.051901Z",
-        "link": "https://mathoverflow.net/a/514167",
-        "owner": "Zhenhua Liu",
-        "question_id": "298600",
-        "question_title": "PhD dissertations that solve an established open problem",
-        "score": 11
-      },
-      {
-        "answer_created": "2026-10-06T23:03:17Z",
-        "answer_id": "515781",
-        "first_seen": "2026-12-03T13:25:22.999535Z",
-        "link": "https://mathoverflow.net/a/515781",
-        "owner": "Hodge-Tate",
-        "question_id": "158514",
-        "question_title": "What is the general feeling for Hilbert's 10th problem for Q?",
-        "score": 10
-      },
-      {
-        "answer_created": "2026-12-01T15:44:29Z",
-        "answer_id": "518351",
-        "first_seen": "2026-12-02T10:53:21.310261Z",
-        "link": "https://mathoverflow.net/a/518351",
-        "owner": "Joel David Hamkins",
-        "question_id": "518347",
-        "question_title": "Belief in some fragment of ZFC but not its entirety",
-        "score": 25
       }
     ],
     "known": {
@@ -5341,9 +5341,12 @@
       "521119": "2026-12-31T02:42:15.788799Z",
       "521122": "2026-12-31T10:55:18.567214Z",
       "521125": "2026-12-31T10:55:18.567214Z",
-      "521140": "2027-01-01T08:19:22.947091Z"
+      "521140": "2027-01-01T08:19:22.947091Z",
+      "521152": "2027-01-01T17:24:48.628656Z",
+      "521156": "2027-01-01T17:24:48.628656Z",
+      "521160": "2027-01-01T17:24:48.628656Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5504,7 +5507,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6662,7 +6665,7 @@
       "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6724,10 +6727,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2026-12-31T18:01:33Z",
+        "answer_id": "310016",
+        "first_seen": "2027-01-01T17:24:48.628656Z",
+        "link": "https://scifi.stackexchange.com/a/310016",
+        "owner": "Valorum",
+        "question_id": "310015",
+        "question_title": "In Dune: Part Three, why did they not just steal a baby worm?",
+        "score": 11
+      },
       {
         "answer_created": "2026-12-22T13:20:05Z",
         "answer_id": "308903",
@@ -7717,16 +7730,6 @@
         "question_id": "305957",
         "question_title": "What powers of the One Ring would be usable in warfare?",
         "score": 10
-      },
-      {
-        "answer_created": "2026-09-20T22:47:13Z",
-        "answer_id": "306008",
-        "first_seen": "2026-09-21T16:27:51.911434Z",
-        "link": "https://scifi.stackexchange.com/a/306008",
-        "owner": "Andrew",
-        "question_id": "306007",
-        "question_title": "Detective/spy novel set in an alternate present with magic",
-        "score": 22
       }
     ],
     "known": {
@@ -7933,9 +7936,10 @@
       "308941": "2026-12-28T17:49:31.852118Z",
       "309965": "2026-12-29T01:54:01.094531Z",
       "309969": "2026-12-29T01:54:01.094531Z",
-      "309993": "2026-12-30T15:10:10.707786Z"
+      "309993": "2026-12-30T15:10:10.707786Z",
+      "310016": "2027-01-01T17:24:48.628656Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "space-high-score": {
     "entries": [
@@ -8503,7 +8507,7 @@
       "70840": "2026-12-22T21:57:54.636672Z",
       "70847": "2027-01-01T00:35:27.079096Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8545,7 +8549,7 @@
         "owner": "L.Dutch",
         "question_id": "277402",
         "question_title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
-        "score": 9
+        "score": 12
       },
       {
         "answer_created": "2026-12-29T19:52:50Z",
@@ -9930,6 +9934,6 @@
       "277404": "2026-12-31T18:45:23.260580Z",
       "277410": "2027-01-01T08:19:22.947091Z"
     },
-    "last_checked": "2027-01-01T08:19:22.947091Z"
+    "last_checked": "2027-01-01T17:24:48.628656Z"
   }
 }
