@@ -2,6 +2,16 @@
   "academia-high-score": {
     "entries": [
       {
+        "answer_created": "2026-12-31T01:22:29Z",
+        "answer_id": "229388",
+        "first_seen": "2027-01-01T23:37:39.244345Z",
+        "link": "https://academia.stackexchange.com/a/229388",
+        "owner": "ZeroTheHero",
+        "question_id": "229382",
+        "question_title": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university position?",
+        "score": 11
+      },
+      {
         "answer_created": "2026-12-30T12:40:50Z",
         "answer_id": "229384",
         "first_seen": "2026-12-31T10:55:18.567214Z",
@@ -9,7 +19,7 @@
         "owner": "Buffy",
         "question_id": "229382",
         "question_title": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university position?",
-        "score": 12
+        "score": 15
       },
       {
         "answer_created": "2026-12-23T21:29:28Z",
@@ -49,7 +59,7 @@
         "owner": "Azor Ahai -him-",
         "question_id": "229352",
         "question_title": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-        "score": 20
+        "score": 21
       },
       {
         "answer_created": "2026-12-17T16:00:29Z",
@@ -990,16 +1000,6 @@
         "question_id": "227755",
         "question_title": "I fell out with my PhD advisor and want to omit his reference when applying for faculty positions after postdoc",
         "score": 30
-      },
-      {
-        "answer_created": "2026-09-27T10:41:15Z",
-        "answer_id": "227747",
-        "first_seen": "2026-09-28T22:26:56.527428Z",
-        "link": "https://academia.stackexchange.com/a/227747",
-        "owner": "Peter Flom",
-        "question_id": "227746",
-        "question_title": "Are reviews seen as lesser publications than primary research?",
-        "score": 13
       }
     ],
     "known": {
@@ -1188,9 +1188,10 @@
       "229363": "2026-12-26T16:24:51.967726Z",
       "229364": "2026-12-26T16:24:51.967726Z",
       "229367": "2026-12-26T09:58:39.161152Z",
-      "229384": "2026-12-31T10:55:18.567214Z"
+      "229384": "2026-12-31T10:55:18.567214Z",
+      "229388": "2027-01-01T23:37:39.244345Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "history-high-score": {
     "entries": [
@@ -1373,7 +1374,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1754,7 +1755,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "law-high-score": {
     "entries": [
@@ -2884,7 +2885,7 @@
       "118224": "2026-12-28T17:49:31.852118Z",
       "118227": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "math-high-score": {
     "entries": [
@@ -3562,7 +3563,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3574,7 +3575,7 @@
         "owner": "Dominic van der Zypen",
         "question_id": "521151",
         "question_title": "What do you do with your questions?",
-        "score": 11
+        "score": 17
       },
       {
         "answer_created": "2027-01-01T10:14:25Z",
@@ -3584,7 +3585,7 @@
         "owner": "Andrej Bauer",
         "question_id": "521151",
         "question_title": "What do you do with your questions?",
-        "score": 15
+        "score": 21
       },
       {
         "answer_created": "2027-01-01T07:37:37Z",
@@ -3594,7 +3595,7 @@
         "owner": "David White",
         "question_id": "521151",
         "question_title": "What do you do with your questions?",
-        "score": 16
+        "score": 21
       },
       {
         "answer_created": "2026-12-31T19:21:22Z",
@@ -3604,7 +3605,7 @@
         "owner": "James E Hanson",
         "question_id": "521138",
         "question_title": "Can the Riemann Hypothesis proof be finitized",
-        "score": 12
+        "score": 14
       },
       {
         "answer_created": "2026-12-30T22:33:29Z",
@@ -4054,7 +4055,7 @@
         "owner": "user202729",
         "question_id": "518206",
         "question_title": "What is the main new idea in \u201cEuclidean geometry in the asymptotic spectrum of tensors\u201d?",
-        "score": 35
+        "score": 36
       },
       {
         "answer_created": "2026-12-16T07:51:13Z",
@@ -5346,7 +5347,7 @@
       "521156": "2027-01-01T17:24:48.628656Z",
       "521160": "2027-01-01T17:24:48.628656Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5507,7 +5508,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6665,7 +6666,7 @@
       "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6727,7 +6728,7 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "scifi-high-score": {
     "entries": [
@@ -6739,7 +6740,7 @@
         "owner": "Valorum",
         "question_id": "310015",
         "question_title": "In Dune: Part Three, why did they not just steal a baby worm?",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-22T13:20:05Z",
@@ -7939,7 +7940,7 @@
       "309993": "2026-12-30T15:10:10.707786Z",
       "310016": "2027-01-01T17:24:48.628656Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "space-high-score": {
     "entries": [
@@ -8507,7 +8508,7 @@
       "70840": "2026-12-22T21:57:54.636672Z",
       "70847": "2027-01-01T00:35:27.079096Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -8519,7 +8520,7 @@
         "owner": "Nosajimiki",
         "question_id": "277409",
         "question_title": "What Type of Vocalizations Would Work Well in 4D?",
-        "score": 6
+        "score": 5
       },
       {
         "answer_created": "2026-12-31T04:43:46Z",
@@ -8549,7 +8550,7 @@
         "owner": "L.Dutch",
         "question_id": "277402",
         "question_title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
-        "score": 12
+        "score": 16
       },
       {
         "answer_created": "2026-12-29T19:52:50Z",
@@ -9934,6 +9935,6 @@
       "277404": "2026-12-31T18:45:23.260580Z",
       "277410": "2027-01-01T08:19:22.947091Z"
     },
-    "last_checked": "2027-01-01T17:24:48.628656Z"
+    "last_checked": "2027-01-01T23:37:39.244345Z"
   }
 }
