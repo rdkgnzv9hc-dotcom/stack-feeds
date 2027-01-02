@@ -1191,7 +1191,7 @@
       "229384": "2026-12-31T10:55:18.567214Z",
       "229388": "2027-01-01T23:37:39.244345Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "history-high-score": {
     "entries": [
@@ -1374,7 +1374,7 @@
       "81497": "2026-12-07T21:53:46.330292Z",
       "81509": "2026-12-11T20:53:05.336273Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "hsm-high-score": {
     "entries": [
@@ -1755,7 +1755,7 @@
       "19780": "2026-11-25T22:32:16.327433Z",
       "20803": "2026-12-26T16:24:51.967726Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "law-high-score": {
     "entries": [
@@ -2885,7 +2885,7 @@
       "118224": "2026-12-28T17:49:31.852118Z",
       "118227": "2026-12-31T10:55:18.567214Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "math-high-score": {
     "entries": [
@@ -3563,7 +3563,7 @@
       "5154755": "2026-11-22T11:33:45.492857Z",
       "5158448": "2026-12-15T05:07:27.944411Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "mathoverflow-high-score": {
     "entries": [
@@ -3575,7 +3575,7 @@
         "owner": "Dominic van der Zypen",
         "question_id": "521151",
         "question_title": "What do you do with your questions?",
-        "score": 17
+        "score": 16
       },
       {
         "answer_created": "2027-01-01T10:14:25Z",
@@ -3585,7 +3585,7 @@
         "owner": "Andrej Bauer",
         "question_id": "521151",
         "question_title": "What do you do with your questions?",
-        "score": 21
+        "score": 22
       },
       {
         "answer_created": "2027-01-01T07:37:37Z",
@@ -3595,7 +3595,7 @@
         "owner": "David White",
         "question_id": "521151",
         "question_title": "What do you do with your questions?",
-        "score": 21
+        "score": 23
       },
       {
         "answer_created": "2026-12-31T19:21:22Z",
@@ -3615,7 +3615,7 @@
         "owner": "Andreas Lietz",
         "question_id": "521118",
         "question_title": "Things that we cannot construct",
-        "score": 11
+        "score": 12
       },
       {
         "answer_created": "2026-12-30T19:32:27Z",
@@ -4545,7 +4545,7 @@
         "owner": "Philip Weiss",
         "question_id": "518451",
         "question_title": "Which algebraic structures have surprisingly complicated identity elements?",
-        "score": 51
+        "score": 52
       },
       {
         "answer_created": "2026-12-02T20:15:11Z",
@@ -5347,7 +5347,7 @@
       "521156": "2027-01-01T17:24:48.628656Z",
       "521160": "2027-01-01T17:24:48.628656Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "philosophy-high-score": {
     "entries": [
@@ -5508,7 +5508,7 @@
       "143198": "2026-11-13T22:37:49.098737Z",
       "144986": "2026-12-05T17:59:05.204852Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "physics-high-score": {
     "entries": [
@@ -6666,7 +6666,7 @@
       "880356": "2026-12-30T15:10:10.707786Z",
       "880444": "2026-12-26T09:58:39.161152Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "politics-high-score": {
     "entries": [
@@ -6728,10 +6728,20 @@
       "95166": "2026-12-02T10:53:21.310261Z",
       "95213": "2026-12-20T22:23:55.282843Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "scifi-high-score": {
     "entries": [
+      {
+        "answer_created": "2027-01-01T12:12:33Z",
+        "answer_id": "310029",
+        "first_seen": "2027-01-02T06:15:15.830651Z",
+        "link": "https://scifi.stackexchange.com/a/310029",
+        "owner": "Valorum",
+        "question_id": "310027",
+        "question_title": "Who are the slain gods shown in the distress calls in Thor: Love and Thunder?",
+        "score": 10
+      },
       {
         "answer_created": "2026-12-31T18:01:33Z",
         "answer_id": "310016",
@@ -6740,7 +6750,7 @@
         "owner": "Valorum",
         "question_id": "310015",
         "question_title": "In Dune: Part Three, why did they not just steal a baby worm?",
-        "score": 12
+        "score": 13
       },
       {
         "answer_created": "2026-12-22T13:20:05Z",
@@ -7721,16 +7731,6 @@
         "question_id": "143653",
         "question_title": "Was the Rancor handler able to go into the enclosure unprotected?",
         "score": 11
-      },
-      {
-        "answer_created": "2026-09-19T14:49:20Z",
-        "answer_id": "306001",
-        "first_seen": "2026-09-23T06:33:07.982785Z",
-        "link": "https://scifi.stackexchange.com/a/306001",
-        "owner": "Gh0stFish",
-        "question_id": "305957",
-        "question_title": "What powers of the One Ring would be usable in warfare?",
-        "score": 10
       }
     ],
     "known": {
@@ -7938,9 +7938,10 @@
       "309965": "2026-12-29T01:54:01.094531Z",
       "309969": "2026-12-29T01:54:01.094531Z",
       "309993": "2026-12-30T15:10:10.707786Z",
-      "310016": "2027-01-01T17:24:48.628656Z"
+      "310016": "2027-01-01T17:24:48.628656Z",
+      "310029": "2027-01-02T06:15:15.830651Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "space-high-score": {
     "entries": [
@@ -8508,7 +8509,7 @@
       "70840": "2026-12-22T21:57:54.636672Z",
       "70847": "2027-01-01T00:35:27.079096Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   },
   "worldbuilding-high-score": {
     "entries": [
@@ -9935,6 +9936,6 @@
       "277404": "2026-12-31T18:45:23.260580Z",
       "277410": "2027-01-01T08:19:22.947091Z"
     },
-    "last_checked": "2027-01-01T23:37:39.244345Z"
+    "last_checked": "2027-01-02T06:15:15.830651Z"
   }
 }
